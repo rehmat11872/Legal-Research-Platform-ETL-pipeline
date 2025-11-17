@@ -1,0 +1,65 @@
+{
+  "id": 8530671,
+  "name": "C. P. Chamberlin v. Ocie Winn",
+  "name_abbreviation": "Chamberlin v. Winn",
+  "decision_date": "1890-05-28",
+  "docket_number": "No. 546",
+  "first_page": "259",
+  "last_page": "259",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 259"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 72,
+    "char_count": 597,
+    "ocr_confidence": 0.46,
+    "sha256": "e6315e4bb938c8b4eb28f6d65a1648c0a517c247ade61c04e2fe3ac6cd87f54d",
+    "simhash": "1:1549527ce2f50839",
+    "word_count": 98
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Stiles and Hoyt, JJ., concur.",
+      "Anders, C. J., and Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "C. P. Chamberlin v. Ocie Winn."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nScott, J.\nUpon the re-argument of this cause, which was allowed by the territorial supreme court, a constitutional majority of this court have not become satisfied that the judgment heretofore last rendered, reversing the lower court, is wrong.\nIt is, therefore, allowed to stand, and a remittitur is directed.\nStiles and Hoyt, JJ., concur.\nAnders, C. J., and Dunbar, J., not sitting.",
+        "type": "majority",
+        "author": "Scott, J."
+      }
+    ],
+    "attorneys": [
+      "P. C. Sullivan, for appellant.",
+      "Thomas H. Brents, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 546.\nDecided May 28, 1890.\nC. P. Chamberlin v. Ocie Winn.\nAppeal from District Court, Whitman County.\nP. C. Sullivan, for appellant.\nThomas H. Brents, for appellee."
+  },
+  "file_name": "0259-01",
+  "first_page_order": 287,
+  "last_page_order": 287
+}

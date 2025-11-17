@@ -1,0 +1,114 @@
+2025-11-17 20:21:10.150 | INFO     | __main__:process_cases:95 - ============================================================
+2025-11-17 20:21:10.151 | INFO     | __main__:process_cases:96 - STEP 3: PROCESSING CASES AND MATCHING JUDGES
+2025-11-17 20:21:10.151 | INFO     | __main__:process_cases:97 - ============================================================
+2025-11-17 20:21:10.229 | INFO     | etl.extractors:load_judges_csv:299 - Loaded 4041 judges from /Users/paras/Desktop/TK/Legal Research Platform ETL pipeline/data_sources/judges.csv
+2025-11-17 20:21:10.278 | INFO     | etl.matchers:_prepare_matching_index:45 - Prepared matching index with 4041 FJC judges
+2025-11-17 20:21:10.295 | INFO     | etl.extractors:load_cases_from_directory:269 - Found 124 JSON files in /Users/paras/Desktop/TK/Legal Research Platform ETL pipeline/data/raw/caselaw/wash
+2025-11-17 20:21:10.582 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hoyt
+2025-11-17 20:21:10.850 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-17 20:21:11.113 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-17 20:21:11.374 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Scott
+2025-11-17 20:21:11.633 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: JJ.
+2025-11-17 20:21:11.890 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur.
+2025-11-17 20:21:12.520 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Anders, C. J.
+2025-11-17 20:21:12.782 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hoyt
+2025-11-17 20:21:13.053 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-17 20:21:13.311 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Scott
+2025-11-17 20:21:13.566 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: JJ.
+2025-11-17 20:21:13.830 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur.
+2025-11-17 20:21:14.089 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbae
+2025-11-17 20:21:14.375 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: J.
+2025-11-17 20:21:14.643 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: dissents.
+2025-11-17 20:21:15.198 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Anders, C. J.
+2025-11-17 20:21:15.457 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-17 20:21:15.716 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-17 20:21:15.972 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hoyt
+2025-11-17 20:21:16.225 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: JJ.
+2025-11-17 20:21:16.512 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur.
+2025-11-17 20:21:16.780 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Anders
+2025-11-17 20:21:17.047 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: O.
+2025-11-17 20:21:17.303 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: not
+2025-11-17 20:21:17.734 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Scott, J.
+2025-11-17 20:21:17.992 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Anders
+2025-11-17 20:21:18.245 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: C.
+2025-11-17 20:21:18.497 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: and
+2025-11-17 20:21:18.750 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: J.
+2025-11-17 20:21:19.006 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur.
+2025-11-17 20:21:19.265 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hoyt
+2025-11-17 20:21:19.536 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-17 20:21:19.793 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: JJ
+2025-11-17 20:21:20.048 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: not
+2025-11-17 20:21:20.465 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Scott, J.
+2025-11-17 20:21:20.727 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Anders
+2025-11-17 20:21:20.980 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: C.
+2025-11-17 20:21:21.236 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: and
+2025-11-17 20:21:21.493 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-17 20:21:21.750 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Scott
+2025-11-17 20:21:22.003 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: JJ.
+2025-11-17 20:21:22.272 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur.
+2025-11-17 20:21:22.707 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles, J.
+2025-11-17 20:21:22.981 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Anders
+2025-11-17 20:21:23.235 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: C.
+2025-11-17 20:21:23.491 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: and
+2025-11-17 20:21:23.748 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-17 20:21:24.007 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-17 20:21:24.258 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: JJ.
+2025-11-17 20:21:24.517 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur.
+2025-11-17 20:21:24.928 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hott, J.
+2025-11-17 20:21:25.191 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Anders
+2025-11-17 20:21:25.444 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: C.
+2025-11-17 20:21:25.701 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: and
+2025-11-17 20:21:25.955 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Scott
+2025-11-17 20:21:26.215 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-17 20:21:26.468 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: JJ.
+2025-11-17 20:21:26.728 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur.
+2025-11-17 20:21:27.140 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hoyt, J.
+2025-11-17 20:21:27.401 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DuNbaR
+2025-11-17 20:21:27.656 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Scott
+2025-11-17 20:21:28.082 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-17 20:21:28.344 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: J-J.
+2025-11-17 20:21:28.643 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur.
+2025-11-17 20:21:28.902 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hoyt
+2025-11-17 20:21:29.156 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: J.
+2025-11-17 20:21:29.418 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: not
+2025-11-17 20:21:29.992 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Anders, C. J.
+2025-11-17 20:21:30.258 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Burke
+2025-11-17 20:21:30.512 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: C.
+2025-11-17 20:21:30.810 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: and
+2025-11-17 20:21:31.191 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: J.
+2025-11-17 20:21:31.452 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur
+2025-11-17 20:21:31.920 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn, J.
+2025-11-17 20:21:32.199 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Scott
+2025-11-17 20:21:32.513 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-17 20:21:32.787 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hoyt
+2025-11-17 20:21:33.053 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: JJ.
+2025-11-17 20:21:33.326 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur.
+2025-11-17 20:21:33.758 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DüNBAr, J.
+2025-11-17 20:21:34.349 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: ANDers, C. J.
+2025-11-17 20:21:34.349 | INFO     | __main__:process_cases:144 - Processed 10 cases, 0 matches...
+2025-11-17 20:21:34.633 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Scott
+2025-11-17 20:21:34.902 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-17 20:21:35.153 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: JJ.
+2025-11-17 20:21:35.413 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur.
+2025-11-17 20:21:35.705 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Anders
+2025-11-17 20:21:35.962 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: O.
+2025-11-17 20:21:36.214 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: and
+2025-11-17 20:21:36.470 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: J.
+2025-11-17 20:21:36.732 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: not
+2025-11-17 20:21:37.145 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hoyt, J.
+2025-11-17 20:21:37.402 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hoyt
+2025-11-17 20:21:37.659 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Scott
+2025-11-17 20:21:37.916 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DunbaR
+2025-11-17 20:21:38.168 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: JJ.
+2025-11-17 20:21:38.425 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur.
+2025-11-17 20:21:38.680 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Anders
+2025-11-17 20:21:38.935 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: C.
+2025-11-17 20:21:39.186 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: not
+2025-11-17 20:21:39.603 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles, J.
+2025-11-17 20:21:39.878 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Anders
+2025-11-17 20:21:40.133 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: C.
+2025-11-17 20:21:40.388 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: and
+2025-11-17 20:21:40.648 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-17 20:21:40.906 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Scott
+2025-11-17 20:21:41.170 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: .JJ„
+2025-11-17 20:21:41.434 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: concur.

@@ -1,0 +1,290 @@
+{
+  "id": 8530416,
+  "name": "J. L. AND E. R. Lilienthal v. B. F. Wright",
+  "name_abbreviation": "Lilienthal v. Wright",
+  "decision_date": "1890-01-15",
+  "docket_number": "No. 594",
+  "first_page": "1",
+  "last_page": "3",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 1"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "22 Ill. 203",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5281124
+      ],
+      "weight": 2,
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/22/0203-01"
+      ]
+    },
+    {
+      "cite": "23 Wall. 505",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "23 Wall. 283",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        5649416
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/90/0283-01"
+      ]
+    },
+    {
+      "cite": "15 Pet. 213",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        3331760
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/40/0213-01"
+      ]
+    },
+    {
+      "cite": "2 How. 61",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        3327801
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/43/0061-01"
+      ]
+    },
+    {
+      "cite": "18 Kan. 215",
+      "category": "reporters:state",
+      "reporter": "Kan.",
+      "case_ids": [
+        48220
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/kan/18/0215-01"
+      ]
+    },
+    {
+      "cite": "8 Kan. 476",
+      "category": "reporters:state",
+      "reporter": "Kan.",
+      "case_ids": [
+        595657
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/kan/8/0476-01"
+      ]
+    },
+    {
+      "cite": "2 Wash. T. 336",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        1825951,
+        1825959
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wash-terr/2/0336-02",
+        "/wash-terr/2/0336-01"
+      ]
+    },
+    {
+      "cite": "2 Wash. T. 306",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        1826004
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wash-terr/2/0306-01"
+      ]
+    },
+    {
+      "cite": "1 Wash. T. 523",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "16 N. W. 474",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "18 Wall. 163",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        3426585
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/85/0163-01"
+      ]
+    },
+    {
+      "cite": "9 Wall. 41",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        3441940
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/76/0041-01"
+      ]
+    },
+    {
+      "cite": "14 How. 297",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        3478714,
+        3478102
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/55/0297-01",
+        "/us/55/0297-02"
+      ]
+    },
+    {
+      "cite": "13 Cal. 295",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2217651
+      ],
+      "pin_cites": [
+        {
+          "page": "301"
+        }
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/13/0295-01"
+      ]
+    },
+    {
+      "cite": "52 Cal. 76",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "16 Cal. 84",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "14 Cal. 545",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "3 Cal. 376",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2199465
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/3/0376-01"
+      ]
+    },
+    {
+      "cite": "16 N. W. Rep. 474",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "14 Neb. 453",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        4401280
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/neb/14/0453-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 374,
+    "char_count": 4684,
+    "ocr_confidence": 0.52,
+    "pagerank": {
+      "raw": 4.03580807328026e-08,
+      "percentile": 0.2056407535728917
+    },
+    "sha256": "f7213060f13b1d579d5ca28e68f77d5cacdd55ba14af083da89abf7edcbbcf1b",
+    "simhash": "1:de081c31212f2cca",
+    "word_count": 841
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Hoyt, Scott and Stiles, JJ., concur.",
+      "Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "J. L. AND E. R. Lilienthal v. B. F. Wright."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nAnders, O. J.\nDuring the progress of the trial of this cause in the court below, judgment was rendered upon the pleadings in favor of appellants. Subsequently, and at the same term of the district court, the judgment was set aside and defendant permitted to file an amended answer.\nFrom the order of the court below vacating said judgment, the plaintiffs appeal to this court.\nAppellee moves to dismiss the appeal mainly on the ground that the order appealed from was not final and hence not appealable.\nWe are all agreed that the decided weight of authority is in favor of the claim of appellee herein. We think the law applicable to this case is clearly and satisfactorily stated in the case of Brown v. Edgerton, 14 Neb. 453 (16 N. W. Rep. 474), cited in the brief of appellee.\nThe order complained of was in no sense final, and is therefore not reviewable by this court.\nThe appeal is dismissed with costs.\nHoyt, Scott and Stiles, JJ., concur.\nDunbar, J., not sitting.",
+        "type": "majority",
+        "author": "Anders, O. J."
+      }
+    ],
+    "attorneys": [
+      "Judson, Sharpstein & Sullivan, for appellants.",
+      "Bramson & Parker, and Boolittle, Pritchard & Lehmen, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 594.\nDecided January 15, 1890.]\nJ. L. AND E. R. Lilienthal v. B. F. Wright.\nAPPEAL-FINAL ORDER —VACATING- JUDGMENT.\nAn order of the district court vacating a judgment on the pleadings rendered during the term in plaintiff’s favor, and permitting defendant to file an amended answer, is not a final order from which an appeal may be taken to the supreme court.\nAppeal from District Court, Pierce County.\nAppellants brought an action to recover certain moneys advanced by them to appellee on a contract for the sale of hops, appellee having failed to perform. Appellee’s answer failed to deny all the material allegations of the complaint, but, by way of new matter, alleged performance of the contract, and, by way of counter-claim, asked for the balance of the money which would have been due on compliance with the terms of the contract. On the 28th day of February, 1888, appellants moved for judgment on the pleadings, on the ground that the new matter pleaded was available as a defense under the general denial, and the counter-claim was bad, as it was not sufficient in itself as a pleading. On the 2d day of March, 1888, the court granted the motion, and a judgment was entered on the journal in favor of appellants, as prayed for in the complaint. On said last mentioned day, appellee applied to the court for leave to file an amended answer, and on the same day filed the necessary affidavit of merits, which application was not considered until March 16, 1888, at which time the court granted leave to the appellee to file an amended answer, and also ■ordered that the judgment in favor of appellant, entered .as aforesaid, be vacated and set aside. It is from this ■order, made and entered at the same term of court as the judgment aforesaid, that appellant has taken his appeal.\nJudson, Sharpstein & Sullivan, for appellants.\nAgainst the motion to dismiss the appeal, counsel cited Code Wash. T. § 446; Hayne on New Trial and Appeal, §§ 196,199; Stearns v. Marvin, 3 Cal. 376; Natoma Water Oo. v. Carlin, 14 Cal. 545; Natoma Water Co. v. Parker, 16 Cal. 84; Livermorev. Campbell, 52 Cal. 76; James v. Center, 53 Gal. 31; Riddle v. Baker, 13 Cal. 295, 301.\nBramson & Parker, and Boolittle, Pritchard & Lehmen, for appellee.\nThe district court has, at common law, full and complete power and authority, without the aid of any statute, to vacate, set aside or modify any judgment during the term at which the same is entered.\nGoddard v. Ordway, 11 Otto, 745; Doss v. Tyack, 14 How. 297; Bassett v. U. S., 9 Wall. 41; Fx parte Lange, 18 Wall. 163; Day v. Wilbur, 2 Caines, 258; Brown v. Kd-gerlon, 16 N. W. 474; Kelley v. High, 1 S. B. Eep. 563; Owen v. Going-, ■ P c. Eep. 229.\nThe ruling of the district court on a motion to vacate a judgment is not a final judgment. Hancock v. Stewart, 1 Wash. T. 523; Jennings v. Bartels, 2 Wash. T. 306; Conway v. United States, 2 Wash. T. 336; Fisk v. Henarie, 13 Pac. Eep. 760; Kearney v. Snodgrass, 7 Pac. Eep. 311; Artmanv. West Paint, etc., Co., 20 N. W. Eep. 873; Mc-Cul'.och v. Dodge, 8 Kan. 476; Kermeyer v. Kansas, etc.. It. R. Co., 18 Kan. 215; Rutherford v. Fisher, 4 Dali. 22; Young v. Grundy, 6 Crancb, 51; Clark v. Shelton, Hemp. 207; McOullum v. Eager, 2 How. 61; Lee v. Kelley, 15 Pet. 213: Buffington v. Harvey, 5 Otto, 99; Thomas v. Woo'ridge, 23 Wall. 283; Railroad Co. v. Swasey, 23 Wall. 505; But-terfield v. Usher, 1 Otto, 246; Bolton v. McKinley, 22 Ill. 203; Freeman on Judgments, § 90.\n“The action of the court in granting a motion to set aside a judgment is discretionary, and not to be reviewed in any appellate court.” Freeman on Judgments (3d ed.), § 90; Bolton v. McKinley, 22 Ill. 203."
+  },
+  "file_name": "0001-01",
+  "first_page_order": 29,
+  "last_page_order": 31
+}

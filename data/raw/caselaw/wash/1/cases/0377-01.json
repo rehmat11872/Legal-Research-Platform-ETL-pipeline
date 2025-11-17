@@ -1,0 +1,291 @@
+{
+  "id": 8530876,
+  "name": "J. C. McCarty v. The State of Washington",
+  "name_abbreviation": "McCarty v. State",
+  "decision_date": "1890-11-18",
+  "docket_number": "No. 52",
+  "first_page": "377",
+  "last_page": "382",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 377"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "110 U. S. 574",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3503664
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/110/0574-01"
+      ]
+    },
+    {
+      "cite": "107 U. S. 221",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3499903
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/107/0221-01"
+      ]
+    },
+    {
+      "cite": "95 U. S. 145",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "18 Wall. 648",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        3426191
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/85/0648-01"
+      ]
+    },
+    {
+      "cite": "13 Wall. 434",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        1134195
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/80/0434-01"
+      ]
+    },
+    {
+      "cite": "9 How. 235",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        3353794
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/50/0235-01"
+      ]
+    },
+    {
+      "cite": "1 Pet. 511",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        1432410
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/26/0511-01"
+      ]
+    },
+    {
+      "cite": "95 U. S. 90",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3382116
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/95/0090-01"
+      ]
+    },
+    {
+      "cite": "7 Pet. 243",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        1436167
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/32/0243-01"
+      ]
+    },
+    {
+      "cite": "30 Am. Dec. 450",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "57 Cal. 104",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2290240
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/57/0104-01"
+      ]
+    },
+    {
+      "cite": "7 Wall. 321",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        3451577
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/74/0321-01"
+      ]
+    },
+    {
+      "cite": "6 Mass. 347",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        2000721
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mass/6/0285-01"
+      ]
+    },
+    {
+      "cite": "45 Cal. 672",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2335135
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/45/0672-01"
+      ]
+    },
+    {
+      "cite": "5 Cal. 355",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2275892
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/5/0355-01"
+      ]
+    },
+    {
+      "cite": "3 Hill, 194",
+      "category": "reporters:state",
+      "reporter": "Hill,",
+      "opinion_index": -1
+    },
+    {
+      "cite": "6 Johns. 103",
+      "category": "reporters:state",
+      "reporter": "Johns.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "4 Denio, 380",
+      "category": "reporters:state",
+      "reporter": "Denio",
+      "case_ids": [
+        485357
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/denio/4/0380-01"
+      ]
+    },
+    {
+      "cite": "57 Cal. 104",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2290240
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/57/0104-01"
+      ]
+    },
+    {
+      "cite": "4 Denio, 380",
+      "category": "reporters:state",
+      "reporter": "Denio",
+      "case_ids": [
+        485357
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/denio/4/0380-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 496,
+    "char_count": 8790,
+    "ocr_confidence": 0.525,
+    "pagerank": {
+      "raw": 4.989421841698009e-07,
+      "percentile": 0.9358157560537314
+    },
+    "sha256": "72055bc3148bc52b0457985c1d15d927164728d7695056b91f722b3f08e7c658",
+    "simhash": "1:78e150cf0a85ce1d",
+    "word_count": 1496
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Hoyt, Stiles and Scott, JJ., concur.",
+      "Anders, C. J., and Scott, Hoyt and Stiles, JJ., concur."
+    ],
+    "parties": [
+      "J. C. McCarty v. The State of Washington."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nDüNBAR, J.\nThis is a proceeding by information, on a charge of grand larceny for the stealing of ninety-three alleged railroad passenger tickets. The information alleged that “ the said J. C. McCarty, on the fifteenth day of October, eighteen hundred and eighty-nine (1889), at the county of Pierce and State of Washington, and within three years prior to the filing of this information, ninety-three railroad passenger tickets of the aggregate value of one hundred and twenty dollars, of the chattels and property of the Northern Pacific Bailroad Company, a corporation organized and existing under the laws of the State of New York, and doing business in the State of Washington under and by virtue of the laws of said State of Washington, a more particular description of which said railroad passenger tickets is to the said prosecuting attorney unknown,feloniously did steal,take and carry away, contrary to the form of the statute,” etc. To this information the defendant interposed a demurrer, that the information did not state facts sufficient to constitute any offense, and that there was no authority for proceeding by information.\nThis crime is alleged in the information to have been committed on the 15th day of October, eighteen hundred and eighty-nine. Article 1, § 25, of the constitution of the State of Washington, provides for proceedings by information. The act of the legislature authorizing proceedings by information was passed January 29,1890. The constitution, by act of congress, as well as by its own terms, did not become operative until the presidential proclamation, which was not made until November 11,1889, so that the date of the alleged commission of the crime antedates' not only the enactment of the legislature, but also the vivifying of the constitution by the presidentialproclamation. The defendant would have been entitled to the United States constitutional guaranty of presentment by a grand jury on the 15th day of October, 1889. Having the right at that time, it could not be taken from him by any retroactive enactment of the state, even had it been the intention of the legislature to make the act retroactive in its operations. When a statute requiring an indictment is repealed,an information will not lie for an offense committed before the repeal. People v. Tisdale, 57 Cal. 104; Bishop, Statutory Crimes, 194. As tersely stated by Mr. Bishop, “ The rule for the construction of penal statutes is, that they are to reach no further than their words; no person can be made subject to them by implication; and all doubts concerning their interpretation are to preponderate in favor of the accused.” The effect of the adoption of the constitution, or admission into the union of states under that constitution, and the legislative enactment of January 29, 1890, was to repeal the law which guaranteed prosecution for criminal offenses exclusively by indictment. The right to be presented by a grand jury is not a mere change in the proceedings of the court, which does not affect the substantial rights of the accused, and to which he cannot object; it is a constitutional guaranty which rests upon a basis more secure than acts of the legislature which relate to mere matters of procedure. We do not think the defendant can be held to answer this charge unless on presentment of a grand jury.\nWe are also of the opinion that the information failed to state facts sufficient to constitute the crime of larceny. It is not sufficient to charge the taking of “ ninety-three railroad tickets,” of an aggregate value. Especially is this true when the degree of crime and the degree of punishment is determined by the value of the property stolen. In this instance, if the proof should show that only a portion of the number of tickets alleged to have been stolen were actually stolen, it would be impossible for the court or jury to determine what degree of larceny the defendant was guilty of. The value of each ticket should have been alleged, and the information should have shown that they were genuine, effective railroad tickets, as an unstamped, undated and unsigned railroad ticket is not the subject of larceny. 1 Whart. Crim. Law, § 879; People v. Loomis, 4 Denio, 380. Without these qualifications the so-called railroad tickets had no more value than the intrinsic value of the paper on which they are printed, with the cost of preparing them. As this information did not charge the value of the paper it could not be proven.\nIt follows that the judgment must be reversed, and the case remanded to the lower court with instructions to sustain the demurrer. And it is so ordered.\nAnders, C. J., and Hoyt, Stiles and Scott, JJ., concur.",
+        "type": "majority",
+        "author": "DüNBAR, J."
+      },
+      {
+        "text": "ON PETITION FOR REHEARING.\nDunbar, J.\nThe petition for rehearing in this case is not allowed; but the court desires to say, that in view of the public importance of some of the questions raised, and in view of the fact that the case was submitted without oral argument on the part of the state, that in cases arising hereafter it will not be bound by the opinion rendered in this case, on the constitutional questions involved.\nAnders, C. J., and Scott, Hoyt and Stiles, JJ., concur.",
+        "type": "rehearing",
+        "author": "Dunbar, J."
+      }
+    ],
+    "attorneys": [
+      "Town & Likens, for appellant.",
+      "W. H. Snell, Prosecuting Attorney, Charles Bedford, and C. E. Claypool, for The State."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 52.\nDecided November 18, 1890.]\nJ. C. McCarty v. The State of Washington.\nCONSTITUTIONAL LAW — INDICTMENT AND INFORMATION — LARCENY.\nA person accused of grand larceny, committed prior to the admission of this state into the Union, is entitled to the guaranty of the United States constitution of presentment by a grand jury; and cannot be prosecuted therefor by information, under the provisions of the state constitution and the legislative act in pursuance thereof, authorizing proceedings by information.\nAn information charging defendant with taking and stealing “ninety-three railroad tickets of the aggregate value of one.hundred and twenty dollars,” without alleging the value of each ticket taken, and showing that they were stamped, dated and signed, does not state facts sufficient to constitute the crime of larceny.\nAppeal from Superior Court, Pierce County.\nProceeding by information on the charge of grand larceny for the stealing of ninety-three railroad passenger tickets of the aggregate value of $120, of the chattels and property of the Northern Pacific Railroad Company. A trial was had before a jury, and a verdict returned finding defendant guilty as charged. From the judgment and sentence rendered defendant appeals to this court.\nTown & Likens, for appellant.\nThese railroad tickets not having been delivered or stamped, or sold, were not of any value as railroad tickets, and consequently not a subject of larceny. As the information does not charge the stealing of a piece of paper, and even if it did it would have no intrinsic value, the demurrer should have been sustained. People v. Loomis, 4 Denio, 380; Payne v. People, 6 Johns. 103; People v. Wiley, 3 Hill, 194; 1 Whart. Crim. Law, § 880.\nThe price and value of each of the tickets should have been stated. 2 Bish. Crim. Proc., §$ 712, 732-5; Whart. Crim. PL & Pr., § 206; Whart. Crim. Ev., §§ 121-6; People v. Littlefield, 5 Cal. 355; People v. Coon, 45 Cal. 672; 2 Hale P. C. 182-3.\nWhen the alleged offense was committed defendant could only be tried by indictment, and if limited to indictment he could not be tried on information. 1 Bish. Crim. Proc., § 144; Com. v. Cheney, 6 Mass. 347; Twitchell v. Com., 7 Wall. 321; People v. Campbell, 2 Parker Cr. Cas. 386. Where the statute requiring an indictment is repealed, an information will not lie for an offense committed before the repeal. Rapalje, Crim. Proc., § 110; People v. Tisdale, 57 Cal. 104; Bish. St. Cr., § 194.\nW. H. Snell, Prosecuting Attorney, Charles Bedford, and C. E. Claypool, for The State.\nThe United States guarantee an indictment by grand jury in certain cases. But this is true only so far as it applies to offenses against the United States or in trials by United States courts, and is not applicable to the state courts; and the territorial courts when trying an offense of this nature, under territorial laws, were not United States courts. State v. Keyes, 30 Am. Dec. 450; Barron v. Baltimore, 7 Pet. 243; Pom. Const. Law (Bennett Ed.), §§ 231-4; Good v. Martin, 95 U. S. 90; American Ins. Co. v. Canter, 1 Pet. 511; Benner v. Porter, 9 How. 235; Clinton v. Englebrecht, 13 Wall. 434; Hornbuclde v. Toombs, 18 Wall. 648; Reynolds v. United States, 95 U. S. 145.\nA change from presentment by indictment to presentment by information is only a change in the form of procedure, and cannot come within any of the definitions of an ex post facto law as enunciated in Colder v. Bull, 3 Dali. 386. See Kring v. State, 107 U. S. 221, and cases cited; Hopt v. Utah, 110 U. S. 574; Cooley, Const. Lim., p. 272."
+  },
+  "file_name": "0377-01",
+  "first_page_order": 405,
+  "last_page_order": 410
+}

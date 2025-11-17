@@ -1,0 +1,175 @@
+{
+  "id": 8531114,
+  "name": "John B. Standley v. David Marsh",
+  "name_abbreviation": "Standley v. Marsh",
+  "decision_date": "1889-01-29",
+  "docket_number": "No. 583",
+  "first_page": "512",
+  "last_page": "514",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 512"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "4 Mass. 60",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        2003937
+      ],
+      "pin_cites": [
+        {
+          "page": "63"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mass/4/0059-01"
+      ]
+    },
+    {
+      "cite": "6 N. H. 405",
+      "category": "reporters:state",
+      "reporter": "N.H.",
+      "case_ids": [
+        6756740
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nh/6/0405-01"
+      ]
+    },
+    {
+      "cite": "18 Me. 79",
+      "category": "reporters:state",
+      "reporter": "Me.",
+      "case_ids": [
+        384956
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/me/18/0079-01"
+      ]
+    },
+    {
+      "cite": "5 Am. Dec. 28",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "7 Mass. 123",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        1999462
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mass/7/0104-01"
+      ]
+    },
+    {
+      "cite": "43 Am. Dec. 603",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 N. H. 298",
+      "category": "reporters:state",
+      "reporter": "N.H.",
+      "case_ids": [
+        4399170
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nh/17/0298-01"
+      ]
+    },
+    {
+      "cite": "4 Day, 222",
+      "category": "reporters:state",
+      "reporter": "Day",
+      "case_ids": [
+        6753435
+      ],
+      "pin_cites": [
+        {
+          "page": "226"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/day/4/0222-01"
+      ]
+    },
+    {
+      "cite": "3 Dana, 550",
+      "category": "reporters:state",
+      "reporter": "Dana",
+      "case_ids": [
+        3205684
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ky/33/0550-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 349,
+    "char_count": 5143,
+    "ocr_confidence": 0.51,
+    "pagerank": {
+      "raw": 7.728108280744093e-08,
+      "percentile": 0.45431625550369925
+    },
+    "sha256": "fa378b555dd45b61b5f461b2a41306581253eb8ae60f18b22ac8dc0d5742c0b3",
+    "simhash": "1:a8bc0b1fff08add3",
+    "word_count": 907
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Burke, C. J., and Nash, J., concur."
+    ],
+    "parties": [
+      "John B. Standley v. David Marsh."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nAllyn, J.\nDavid Marsh, as sheriff of Whitman county, September 15,1884, attached 270 sacks of wheat at the instance of John B. Standley, plaintiff in the suit of Standley v. George W. Landes. October, 1885, one Seat began an action for the unlawful detention of, and damage to, the wheat while thus attached and held by the sheriff, and on December 20,1886, secured a judgment for $25 and costs; the whole amounting to $383.25. This amount the sheriff now seeks to recover from Standley, the attaching creditor. Judgment was had for the sheriff, Marsh, and the defendant appeals.\nThe pleadings are not all in the record; and while the argument of appellant is largely upon the theory that the sheriff, was guilty of negligence, and was therefore alone liable, from what is before us of the record, and the amount of the judgment, etc., we are fairly satisfied that the judgment against the sheriff was a nominal one, and was not given for any negligence proven. Looking at the case in this view, there is but one question we need consider; and that is, whether a sheriff taking property under a writ of attachment at the direction of a creditor, and guilty of no negligence or want of care himself, may call upon the attaching creditor for indemnity after a judgment has been given against him for such wrongful levy; i. e., whether or not a promise of indemnity will be implied from the direction of the creditor to levy upon certain property pointed out by him. It is undeniably true that if the sheriff knows the property he is directed to levy upon belongs to another, or if notice is given him of such claim, it is his duty to secure indemnity before levying, or he should refuse to act. He would be held to voluntarily assume the risk if, under such circum - stances, he neglects to call for indemnity, and equally would he be alone liable for willful neglect in caring for property after he had taken it. But from the record before us we do not consider this case to have embraced in it any of these essentials. On the contrary, as we view it, the sheriff under express directions of the creditor, attached property pointed out to him by the creditor, and did not himself know or have notice that it was the property of another than the debtor. Having been guilty of no willful neglect or wrong, should he alone suffer, and not be allowed relief against the creditor, whose directions to him caused the damage, and which directions he is bound to follow in the absence of knowledge of their wrongfulness?\nFreem. Ex’ns (2d ed.), 894, says: “If the sheriff follows plaintiff’s directions in doing an act, not known to him to be unlawful, and is thereafter compelled to respond in damages because of the act, he may recover from the plaintiff the amount so recovered from him;” citing a number of authorities, as Humphrys v. Pratt, 2 Dow & C. 288, 5 Bligh (N. S.), 154; Sanders v. Hamilton, 3 Dana, 550; Stoyel v. Cady, 4 Day, 222, 226. There can be no doubt but that, a writ being given a sheriff with special directions, be is bound to serve it, and follow such directions. See Ranlett v. Blodgett, 17 N. H. 298 (43 Am. Dec. 603). And equally, that from the directions given to serve it in a particular manner, a promise will be implied in law from the creditor to the sheriff to hold the latter harmless of the natural results of obeying such directions. Bond v. Ward, 7 Mass. 123, 5 Am. Dec. 28, and note, with cases cited; Gower v. Emery, 18 Me. 79. Also, Ball v. Badger, 6 N. H. 405, and Marshall v. Hosmer, 4 Mass. 60, 63.\nWe are agreed that in this case the sheriff acted carefully and properly, and from the specific directions given him a promise of indemnity is implied sufficient to sustain the action brought by him in this case. We may further add that the evidence satisfies us that the defense made by the sheriff to the suit for damages by Seat was made through attorneys whom he did not employ, but who were self-evidently employed by and acting for Marsh. In fact Marsh made all the contest that was made; and the judgment of $25 and costs referred to was entered by consent of Marsh (and his attorneys), who, though not known to the record, was the actual party in interest throughout. The judgment below is correct, under the principle above announced, and is clearly just.\nLet the judgment be affirmed.\nBurke, C. J., and Nash, J., concur.",
+        "type": "majority",
+        "author": "Allyn, J."
+      }
+    ],
+    "attorneys": [
+      "Allen & Crowley, for appellant.",
+      "Doolittle, Pritchard & Lehman, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 583.\nDecided January 29, 1889.]\nJohn B. Standley v. David Marsh.\nSHERIFFS AND CONSTABLES — 'WRONGFUL LEVY — INDEMNITY FROM EXECUTION CREDITOR.\nA sheriff who, under express directions of a creditor, attaches property pointed out to him by the latter, and does not know or have notice that it is the property of another than the debtor, may recover indemnity of the attaching creditor after judgment against the sheriff for the wrongful levy.\nAppeal from District Court, Whitman County.\nAction by David Marsh against John B. Standley to recover indemnity for a judgment obtained against plaintiff as sheriff. Judgment for plaintiff, and defendant appeals.\nAllen & Crowley, for appellant.\nDoolittle, Pritchard & Lehman, for appellee."
+  },
+  "file_name": "0512-01",
+  "first_page_order": 540,
+  "last_page_order": 542
+}

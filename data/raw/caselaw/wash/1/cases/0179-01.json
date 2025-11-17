@@ -1,0 +1,280 @@
+{
+  "id": 8530560,
+  "name": "Justin Scammon v. Elizabeth Ward, Executrix of the last will of William G. Ward, deceased",
+  "name_abbreviation": "Scammon v. Ward",
+  "decision_date": "1890-02-28",
+  "docket_number": "No. 16",
+  "first_page": "179",
+  "last_page": "183",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 179"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "32 Mich. 154",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        8718138
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mich/32/0154-01"
+      ]
+    },
+    {
+      "cite": "27 Cal. 350",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2242275
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/27/0350-01"
+      ]
+    },
+    {
+      "cite": "14 Ark. 247",
+      "category": "reporters:state",
+      "reporter": "Ark.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "46 Cal. 154",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2342639
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/46/0154-01"
+      ]
+    },
+    {
+      "cite": "46 Cal. 222",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2341976
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/46/0222-01"
+      ]
+    },
+    {
+      "cite": "82 Ark. 443",
+      "category": "reporters:state",
+      "reporter": "Ark.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "56 Mich. 15",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1430126
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mich/56/0015-01"
+      ]
+    },
+    {
+      "cite": "67 Ind. 542",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1521045
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/67/0542-01"
+      ]
+    },
+    {
+      "cite": "43 N. J. Eq. 636",
+      "category": "reporters:state",
+      "reporter": "N.J. Eq.",
+      "case_ids": [
+        807114
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/nj-eq/43/0636-01"
+      ]
+    },
+    {
+      "cite": "69 Wis. 637",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8707191
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wis/69/0637-01"
+      ]
+    },
+    {
+      "cite": "47 Am. Dec. 697",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "19 Yt. 463",
+      "category": "reporters:state",
+      "reporter": "Vt.",
+      "case_ids": [
+        4422286
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/vt/19/0463-01"
+      ]
+    },
+    {
+      "cite": "42 Am. Dec. 478",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "17 Yt. 54",
+      "category": "reporters:state",
+      "reporter": "Vt.",
+      "case_ids": [
+        8544289
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/vt/17/0054-01"
+      ]
+    },
+    {
+      "cite": "16 Iowa, 307",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2291629
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/16/0307-01"
+      ]
+    },
+    {
+      "cite": "32 Ark. 407",
+      "category": "reporters:state",
+      "reporter": "Ark.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "32 Ark. 443",
+      "category": "reporters:state",
+      "reporter": "Ark.",
+      "case_ids": [
+        1877084
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ark/32/0443-01"
+      ]
+    },
+    {
+      "cite": "11 Ohio St. 42",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "case_ids": [
+        518643
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ohio-st/11/0042-01"
+      ]
+    },
+    {
+      "cite": "56 Mich. 15",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1430126
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich/56/0015-01"
+      ]
+    },
+    {
+      "cite": "16 Iowa, 307",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2291629
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/16/0307-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 497,
+    "char_count": 8549,
+    "ocr_confidence": 0.471,
+    "pagerank": {
+      "raw": 3.25708888045333e-07,
+      "percentile": 0.8693001020522818
+    },
+    "sha256": "11b91061e38255e43d9d0405ef6a1cbe3abfb3fa2087e53cd2b7de7df45ec8e2",
+    "simhash": "1:f257b873261f86d9",
+    "word_count": 1507
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Stiles and Hoyt, JJ., concur.",
+      "Bunbab, J., not sitting."
+    ],
+    "parties": [
+      "Justin Scammon v. Elizabeth Ward, Executrix of the last will of William G. Ward, deceased."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nScott, J.\nPlaintiff instituted this proceeding in the probate court of Klickitat county, under 1523 and 1524 of the code, to require said executrix to redeem certain lands from the lien of a mortgage given to the plaintiff by William G. Ward, who died in June, 1887, leaving a will. In August, 1887, the probate court of said county admitted said will to probate, and appointed defendant executrix thereof. A notice to creditors was duly published under code, § 1465, in September, 1887. The claim secured by the mortgage was not presented to the executrix. The lands covered by it were a part of Ward’s estate at the time of his death, but were not devised by him, nor was their redemption provided for in the will. In October, 1889, after the time for presenting claims against the estate had elapsed, Scammon commenced this proceeding. He sought for no relief except as against the land mortgaged. Defendant resisted the application upon two grounds: 1st. That the mortgage debt was barred by reason of its not having been presented within the year, as provided by g 1467 of the code. 2d. That if the claim was not barred the plaintiff could not apply to the probate court after the expiration of said year without having presented his claim within the time prescribed. The probate court sustained the objections, and the plaintiff appealed to the district court, where the objections were overruled and a redemption of the land was ordered. Whereupon the defendant appealed to this court.\nAs to the first objection raised by the defendant, we think that the plaintiff’s rights under his mortgage, as to the lands mortgaged, were not barred by a failure to present his claim secured thereby to the executrix; that the failure to present his claim would only operate to prevent him from making any deficiency that might remain after exhausting the mortgaged property, out of the testator’s other estate. Woerner’s Am. Law of Adm’n, § 409, and authorities there cited; Allen v. Moer, 16 Iowa, 307; Fisher’s Ex’r v. Mossman, 11 Ohio St. 42; Wiltsie on Mort. Foreclosures, § 63; Wood on Limitations, 390, and cases cited in note 5 (commencing on preceding page); Willard v. Van Leeuwen, 56 Mich. 15; McClure v. Owens, 32 Ark. 443; Richardson v. Hickman, 32 Ark. 407. The only authorities produced by defendant holding a contrary doctrine, that were not subsequently overruled in the same courts where rendered, were from California, and were founded upon the provisions of a statute materially differing from our probate act. Section 1524 of the code, where it allows the mortgagee to file a claim for a balance remaining unpaid after selling the mortgaged land, seems to imply that it is not necessary to present the claim and have it allowed or established before applying to have the lands redeemed. For if the claim should be established in the first instance, subsequent proceedings thereunder in selling the land and applying the proceeds where a sale is ordered, would be conducted by and be within the knowledge of the probate court and the executor or administrator of the estate, and it would be an entirely idle and useless provision to require a filing and authentication of a claim for a deficiency in such a case. By holding that a mortgage debt, as to the land mortgaged, is not barred by a failure to present the claim, the usefulness of this provision in § 1524 becomes apparent, where proceedings are resorted to in the probate court to have the land redeemed, and where a sale ish ad therein and an amount remains unsatisfied thereafter.\nAs to the second objection urged, however, we are of the opinion that a mortgagee who wishes to apply to the probate court under ?¿ 1523, to compel the redemption of land from his mortgage lien (the alternative being that when the order to redeem is not granted the land must be sold under § 1524, and the proceeds applied upon the mortgage debt), whether he seeks any relief outside the property mortgaged or not, must so apply within the year allowed for the presentation of claims against the estate. It is contrary to the intent of the probate act, and also to public policy to allow these matters to come in afterwards. And where the application is not made within said time the remedy must be sought in a foreclosure suit. Upon this last ground the judgment of the district court is reversed.\nAnders, C. J., and Stiles and Hoyt, JJ., concur.\nBunbab, J., not sitting.",
+        "type": "majority",
+        "author": "Scott, J."
+      }
+    ],
+    "attorneys": [
+      "Bennett & Wilson, and H. Dustin, for plaintiff and appellant.",
+      "Sol. Smith and W. B. Presby, for defendant and appellant."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 16.\nDecided February 28, 1890.]\nJustin Scammon v. Elizabeth Ward, Executrix of the last will of William G. Ward, deceased.\ndecedent’s ESTATES — PRESENTATION OE CLAIM SECURED BY MORTGAGE.\nFailure to present a claim against a decedent’s estate, secured by-mortgage on Ms land, within one year after publication of notice to creditors, as provided by Code Wash. T., §1467, will not bar the mortgagee’s rights under the mortgage as to the lands mortgaged, but will only operate to prevent his making any deficiency that remains after exhausting the m irtgage 1 property out of the decedent’s other estate.\nWhere the mortgagee of a decedent’s lands applies to the probate court, under Code Wash T., §1523, to compel the redemption of land from his mortgage lien, or to have the lands sold, under § 1524, and the proceeds applied upon the mortgage debt, he must apply within the year allowed for the presentation of claims against the estate.\nAppeal from District Court, Klickitat County.\nThis is a special proceeding brought in the probate court, under §§ 1523 and 1524 of Code Wash. T., by Justin Scammon, to require the executrix of the estate of William GL Ward, deceased, to redeem certain real estate in Klick-itat county mortgaged by said Ward during his lifetime, or for an order to sell said premises to satisfy said mortgage. The said Ward died on the 8th day of June, 1887, leaving a will and naming Elizabeth Ward as executrix, but the mortgaged premises were not specifically devised. The will was admitted to probate August 22, 1887, and said executrix qualified and entered on the discharge of her duties upon the 27th day of August, 1887, and published the notice to creditors required by § 1465 of the code on the 1st day of September, 1887. The said Scammon did not present either his note against the testator or the mortgage securing it to said executrix within a year after such notice, but, on the 4th day of October, 1889, a few day's after bis note became due, began this proceeding asking that the mortgaged property be sold to satisfy the mortgage debt, or in case the court should fíud it to be beneficial to the estate, and not injurious to creditors, that said executrix be ordered to redeem same.\nThe executrix resisted the application, which was denied by the probate court and appeal taken to the district court, where, upon trial had, it was “ decreed that the defendant, as executrix of said estate, do redeem the said mortgaged premises from said mortgage lien within six months from this date, but that she is not liable, nor shall she pay any costs pertaining to this proceeding, all of which must be borne by said plaintiff.”\nFrom said decree both parties appeal.\nBennett & Wilson, and H. Dustin, for plaintiff and appellant.\nThe mortgagee may rely upon his lien without presenting his claim, but in that event he has to look to the mortgage security alone and has no claim on the general assets of the estate. 5 Am. and Eng. Enc. of Law, 213; 2 Woer-ner’s Am. Law of Adm’n, 860; Allen v. Moore, 16 Iowa, 307; Putnam v. Bussell, 17 Yt. 54 (S. 0. 42 Am. Dec. 478); Grafton Bank v. Doe, 19 Yt. 463 (S. C. 47 Am. Dec. 697); Gtovj v. Day, 69 Wis. 637 (S. C. 35 N. W. Eep. 45); Smith v. Grater, 43 N. J. Eq. 636 (S. C. 12 At. Eep. 530); McGallam v. Pleasants, 67 Ind. 542; Willard v. Van Leeutoen, 56 Mich. 15 (S. C. 22 N. W. Eep. 185); Richardson v. Hickman, 82 Ark. 443.\nSol. Smith and W. B. Presby, for defendant and appellant.\nThe mortgage is the incident to the note and not the principal part of the contract, and the real estate being assets in the hands of the executrix of the estate of the mortgagor, is a claim within the meaning of the statute, and should have been presented to the executrix within the year after the first publication of notice. See 1465, 1467, 1473, 1474 and 1476 of Code Wash. T.; also Harper v. Galahan, 46 Cal. 222; Pitts v. Shiply, 46 Cal. 154; Walker v. Byers, 14 Ark. 247; Ellis v. Polhemus, 27 Cal. 350; Clark v. Davis, 32 Mich. 154; 0’Doherty v. Toole, 15 Pac. Eep. 28; McKeyv. Tory, 9 West Coast Eep. 56."
+  },
+  "file_name": "0179-01",
+  "first_page_order": 207,
+  "last_page_order": 211
+}

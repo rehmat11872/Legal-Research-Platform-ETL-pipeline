@@ -1,0 +1,65 @@
+{
+  "id": 8530434,
+  "name": "J. Gardner Kenyon v. Robert Knipe, et al.",
+  "name_abbreviation": "Kenyon v. Knipe",
+  "decision_date": "1890-01-22",
+  "docket_number": "No. 466",
+  "first_page": "11",
+  "last_page": "11",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 11"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 65,
+    "char_count": 500,
+    "ocr_confidence": 0.514,
+    "sha256": "c78a2914aa17819f297d66393ada6b7d276eb43699bcad0ee444119ff3ea7d35",
+    "simhash": "1:a26b24884c892d2f",
+    "word_count": 85
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, O. J., and Scott and Hoyt, JJ., concur.",
+      "Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "J. Gardner Kenyon v. Robert Knipe, et al."
+    ],
+    "opinions": [
+      {
+        "text": "Stiles, J.\nFor the reasons assigned in the case of Kenyon v. Squire, ante, p. 9, the files, records and proceedings in this cause will be transferred to the United States circuit court for the district of Washington.\nAnders, O. J., and Scott and Hoyt, JJ., concur.\nDunbar, J., not sitting.",
+        "type": "majority",
+        "author": "Stiles, J."
+      }
+    ],
+    "attorneys": [
+      "J. B. Hoioe, for appellant.",
+      "O. H. Hanford, and Struve, Haines <& McMicken, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 466.\nDecided January 22, 1890.]\nJ. Gardner Kenyon v. Robert Knipe, et al.\nAppeal from District Court, King County.\nJ. B. Hoioe, for appellant.\nO. H. Hanford, and Struve, Haines <& McMicken, for appellees."
+  },
+  "file_name": "0011-01",
+  "first_page_order": 39,
+  "last_page_order": 39
+}

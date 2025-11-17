@@ -1,0 +1,64 @@
+{
+  "id": 8530677,
+  "name": "Charles G. Johnstone, William Olsen and Herman Metzger v. Charles Eisenbeis",
+  "name_abbreviation": "Johnstone v. Eisenbeis",
+  "decision_date": "1890-05-31",
+  "docket_number": "No. 30",
+  "first_page": "259",
+  "last_page": "261",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 259"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 167,
+    "char_count": 2222,
+    "ocr_confidence": 0.469,
+    "sha256": "516f60c5fd3e909b14bc0f1f3b5280262a5788841f44bad58b0824ec01128b91",
+    "simhash": "1:f77fdeb23283c008",
+    "word_count": 365
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Stiles, Dunbar and Soott, J J., concur."
+    ],
+    "parties": [
+      "Charles G. Johnstone, William Olsen and Herman Metzger v. Charles Eisenbeis."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nHoyt, J.\nThe plaintiff herein filed his complaint in the lower court asking that defendants be perpetually enjoined from doing certain acts therein complained of, and obtained from the court a temporary restraining order pending the hearing of the cause. Defendants filed their answer, in which they set forth certain affirmative allegations, and, based thereon, asked an injunction against the plaintiff. Upon the record thus made up, and upon other papers and affidavits filed in the cause, defendants served notice upon the other party that they would move the court to dissolve the restraining order that had been granted to plaintiff, and to grant unto said defendants an injunction restraining the plaintiff from doing certain acts set out therein. Upon the hearing of the motions the court made an order simply denying both branches of said motion, and making no other adjudication as to the rights of the parties. Was this order such that an appeal therefrom would lie to this court? If it was not a final judgment or order, then (under numerous decisions of this court) an appeal therefrom would not lie. And we think it was not. There was no final disposition of the cause. The plaintiff is still in court asking for the permanent injunction, and his right thereto has never been adjudicated; there was no judgment that finally foreclosed the rights of either party, nor was there any order as to costs. The order, we think, was interlocutory and not final.\nThe appeal must be dismissed, and it is so ordered.\nAnders, C. J., and Stiles, Dunbar and Soott, J J., concur.",
+        "type": "majority",
+        "author": "Hoyt, J."
+      }
+    ],
+    "attorneys": [
+      "Wm. T. Mwir, for appellants.",
+      "Calhoun & Coleman, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 30.\nDecided May 31, 1890.]\nCharles G. Johnstone, William Olsen and Herman Metzger v. Charles Eisenbeis.\nAPPEAL —■ PINAL ORDER — INJUNCTION.\nIn an action for injunction, where defendant moves to dissolve the temporary injunction granted plaintiff, and also for an injunction against plaintiff, an order denying both branches of the motion without adjudicating upon plaintiff’s prayer for a a permanent injunction, is not a final judgment, from which appeal will lie to the supreme court.\nAppeal from, District Court, Jefferson County.\nWm. T. Mwir, for appellants.\nCalhoun & Coleman, for appellee."
+  },
+  "file_name": "0259-02",
+  "first_page_order": 287,
+  "last_page_order": 289
+}

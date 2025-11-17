@@ -1,0 +1,65 @@
+{
+  "id": 8530436,
+  "name": "J. Gardner Kenyon v. Watson C. Squire and J. R. Williamson",
+  "name_abbreviation": "Kenyon v. Squire",
+  "decision_date": "1890-01-22",
+  "docket_number": "No. 540",
+  "first_page": "12",
+  "last_page": "12",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 12"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 63,
+    "char_count": 498,
+    "ocr_confidence": 0.504,
+    "sha256": "915c7d5c57460c0d4f84b0e19c9acbf8f007066f6b1255b98539b3cdbeee9715",
+    "simhash": "1:7e63266808093927",
+    "word_count": 84
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, O. J., and Scott and Hoyt, JJ., concur.",
+      "Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "J. Gardner Kenyon v. Watson C. Squire and J. R. Williamson."
+    ],
+    "opinions": [
+      {
+        "text": "Stiles, J.\nFor the reasons assigned in the case of Kenyon v. Squire, ante, p. 9, the files, records and proceedings in this cause will be transferred to the United States circuit court for the district of Washington.\nAnders, O. J., and Scott and Hoyt, JJ., concur.\nDunbar, J., not sitting.",
+        "type": "majority",
+        "author": "Stiles, J."
+      }
+    ],
+    "attorneys": [
+      "J. B. Howe, for appellant.",
+      "Struve, Haines & McMicIcen, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 540.\nDecided January 22, 1890.]\nJ. Gardner Kenyon v. Watson C. Squire and J. R. Williamson.\nAppeal from District Court, King County.\nJ. B. Howe, for appellant.\nStruve, Haines & McMicIcen, for appellees."
+  },
+  "file_name": "0012-01",
+  "first_page_order": 40,
+  "last_page_order": 40
+}

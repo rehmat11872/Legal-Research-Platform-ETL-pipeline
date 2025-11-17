@@ -1,0 +1,70 @@
+{
+  "id": 8530643,
+  "name": "B. F. Burch v. F. R. Moore",
+  "name_abbreviation": "Burch v. Moore",
+  "decision_date": "1890-05-28",
+  "docket_number": "No. 4",
+  "first_page": "249",
+  "last_page": "249",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 249"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 69,
+    "char_count": 538,
+    "ocr_confidence": 0.514,
+    "pagerank": {
+      "raw": 5.8591662004228935e-08,
+      "percentile": 0.36609412363423505
+    },
+    "sha256": "9bef4db7631b836fc879b610559d2e5cdb59ab1b501f40fbf438515702315867",
+    "simhash": "1:ea4546dcc765a5bb",
+    "word_count": 95
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Hoyt, J., concurs.",
+      "Anders, C. J., and Scott, J., concur in the result.",
+      "Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "B. F. Burch v. F. R. Moore."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nStiles, J.\nThis cause presents precisely the same state of facts as that of Burch v. Taylor, ante, p. 245, and for the reasons given in that ease the judgment below is affirmed.\nHoyt, J., concurs.\nAnders, C. J., and Scott, J., concur in the result.\nDunbar, J., not sitting.",
+        "type": "majority",
+        "author": "Stiles, J."
+      }
+    ],
+    "attorneys": [
+      "Turner, Forster & Turner, for plaintiff in error.",
+      "Griffitts, Moore & Feighan, and Frank H. Graves, for defendant in error."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 4.\nDecided May 28, 1890.]\nB. F. Burch v. F. R. Moore.\nError to Distñct Court, Spokane County.\nTurner, Forster & Turner, for plaintiff in error.\nGriffitts, Moore & Feighan, and Frank H. Graves, for defendant in error."
+  },
+  "file_name": "0249-01",
+  "first_page_order": 277,
+  "last_page_order": 277
+}

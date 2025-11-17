@@ -1,0 +1,215 @@
+{
+  "id": 8530619,
+  "name": "Western Mill and Lumber Company v. Dudley Blanchard and George B. Blanchard",
+  "name_abbreviation": "Western Mill & Lumber Co. v. Blanchard",
+  "decision_date": "1890-03-08",
+  "docket_number": "No. 36",
+  "first_page": "230",
+  "last_page": "235",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 230"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "104 Ind. 293",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1360694
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/104/0293-01"
+      ]
+    },
+    {
+      "cite": "10 N. H. 538",
+      "category": "reporters:state",
+      "reporter": "N.H.",
+      "case_ids": [
+        6756417
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/nh/10/0538-01"
+      ]
+    },
+    {
+      "cite": "12 Cal. 534",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2200583
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/12/0534-01"
+      ]
+    },
+    {
+      "cite": "23 Ind. 399",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1472471
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/23/0399-01"
+      ]
+    },
+    {
+      "cite": "21 Wend. 90",
+      "category": "reporters:state",
+      "reporter": "Wend.",
+      "case_ids": [
+        2151876
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wend/21/0090-01"
+      ]
+    },
+    {
+      "cite": "4 Biss. 395",
+      "category": "reporters:federal",
+      "reporter": "Biss.",
+      "case_ids": [
+        6130989
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/f-cas/3/0914-01"
+      ]
+    },
+    {
+      "cite": "10 Md. 248",
+      "category": "reporters:state",
+      "reporter": "Md.",
+      "case_ids": [
+        1856943
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/md/10/0248-01"
+      ]
+    },
+    {
+      "cite": "87 Ill. 547",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5343545
+      ],
+      "weight": 2,
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/87/0547-01"
+      ]
+    },
+    {
+      "cite": "71 Md. 200",
+      "category": "reporters:state",
+      "reporter": "Md.",
+      "case_ids": [
+        1815738
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/md/71/0200-01"
+      ]
+    },
+    {
+      "cite": "55 Ill. 44",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5273247
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/55/0044-01"
+      ]
+    },
+    {
+      "cite": "87 Ill. 556",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5341302
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/87/0556-01"
+      ]
+    },
+    {
+      "cite": "13 Wall. 363",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        1134212
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/80/0363-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 533,
+    "char_count": 9745,
+    "ocr_confidence": 0.508,
+    "pagerank": {
+      "raw": 4.03580807328026e-08,
+      "percentile": 0.20564673847780315
+    },
+    "sha256": "ebfaec1ec4a04a56c96f7aa07bdea36fbc9e47d846c0b3aaed0ae6f4165d068c",
+    "simhash": "1:6e9ef866fda51fbf",
+    "word_count": 1724
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Hoyt and Stiles, JJ., concur.",
+      "Dunbar, J., dissents."
+    ],
+    "parties": [
+      "Western Mill and Lumber Company v. Dudley Blanchard and George B. Blanchard."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nSoott, J.\nAppellees, who were plaintiffs below, brought suit to recover the contract price for certain saw-logs sold by them to appellant, which were lost while being towed from the place of purchase to the company’s mill. The controversy was as to which party assumed the risk of tow-age; whether’, by the contract made, the logs were delivered at the place where purchased, or whether they were to have been delivered by appellees at the mill aforesaid.\nThe contract was made upon the part of appellant through one Yilley, its special agent for that purpose. Upon the trial of the cause appellant offered testimony to prove that Yilley only had a special and limited authority to contract for the purchase of the logs to be delivered at the mill. Appellees objected to this testimony as immaterial. The court sustained the obj ection. Yilley had testified previous to the offer that in making the contract he told appel-lees that he could not purchase the logs to be scaled at the place where the bargain was made, and that it was contrary to the company’s rule to scale logs away from the mill. He also testified that the logs were to be paid for according to the scale at the mill, by the terms of the agreement.\nAppellees claimed that by the contract the logs were delivered at the place where the bargain was made, and that appellant assumed the risk of towage, and they contend here that their proof as to the place of delivery was not contradicted by the testimony upon the part of appellant. That appellant’s proof of a scaling to be made at the mill by which the amount of the payment was to be determined is not inconsistent with the appellees’ claim that the logs were delivered at the place where the bargain was made, and that thereby appellant assumed the risk of towage.\nWe think, however, that the evidence was fairly contradictory upon this point. The place of scaling, whereon the payment was to be based, seems to have been treated at the trial below as synonymous with the place of delivery, and if Yilley’s testimony was true, he substantially told appel-lees that he had no authority to buy the logs to be delivered at any other point than the mill. In this view of the case the proof offered by appellant that Yilley as a matter of fact had no such authority was material, in that it was a circumstance to be weighed in connection with Yilley’s testimony as to what contract he actually did make, and the court should have admitted it.\nIt is also claimed by appellant that appellees recovered too large a sum. The contract was made December 7th, 1886, as alleged in the complaint. It is admitted that the agreement as to the time, place and manner of payment was that the appellant should pay for the logs at the city of San Francisco, where its principal place of business was located, sixty days after presentation to it there of a draft to be drawn by its agent at Port Hadlock upon it as drawee, and delivered to appellees immediately after delivery of the logs.\nThere is no proof that the draft was ever issued or demanded, but it appears that payment was demanded at Port Hadlock, December 10th, 1886. The cause was tried in March, 1889. The jury returned a verdict in favor of appellees for $4,230.87, “ with legal interest.” No time was specified in the verdict from which interest was to be allowed. Appellees claimed interest, in their complaint, from December 7th, 1886. The court rendered judgment hpon the verdict for $4,230.87, “ with legal interest thereon from and after the 6th day of February, 1887,” and further added that the total sum for which j udgment was rendered was $5,135.79.\nIn Meeker v. Gardella, ante, p. 139, decided at this session of the court, we held that a verdict similar to the one in this case would not support a judgment for any sum, except by treating the interest clause as surplusage.\nThe only contention made by appellant here, however, is, that too large a sum was included in the judgment as interest; that by the terms of payment agreed upon no interest should have been charged for sixty days from and after the time necessary for presentation of the draft at San Francisco. In rendering the judgment sixty-one days were allowed from the date of the contract, and less than sixty days from the day payment was demanded at Port Hadlock, as the non-interest bearing time; and as it would necessarily have taken some days to have presented the draft at San Francisco, it is evident that not enough time was allowed, in any event, if there could have been any judgment at all on the verdict for accrued interest, and we are of the opinion that such a judgment was unauthorized.\nFor these reasons the judgment of the lower court is reversed, and the cause remanded.\nAnders, C. J., and Hoyt and Stiles, JJ., concur.\nDunbar, J., dissents.",
+        "type": "majority",
+        "author": "Soott, J."
+      }
+    ],
+    "attorneys": [
+      "Struve, Haines & McMioJcen, for appellants.",
+      "C. H. Hanford, and Hben Smith, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 36.\nDecided March 8, 1890.]\nWestern Mill and Lumber Company v. Dudley Blanchard and George B. Blanchard.\nSALE — DELIVERY — EVIDENCE — TIME OF PAYMENT — INTEREST.\nWhere, in an action for the price of certain logs, the place of delivery of the logs, by the terms of the contract, is in controversy, evidence that the agent making the contract had only a special and limited authority to contract for the purchase of the logs to be delivered at the mill is admissible, as a circumstance to be weighed in connection with the agent’s testimony as to what the contract was.\nWhere, by the terms of a contract, payment was to be made within sixty days from the presentation to defendant at San Francisco of a draft drawn by its agent in this state, and there was no proof that the draft was ever issued, though payment was demanded of the agent several days after the contract was made, a judgment, including interest from a date sixty days after the making of the contract, was unauthorized.\nAppeal from District Court, Jefferson County.\nThe facts are sufficiently stated in the opinion.\nStruve, Haines & McMioJcen, for appellants.\nPersons who contract on a subject-matter concerning which a known usage prevails, by implication incorporate it in their agreement, if nothing is said to the contrary. Parsons on Contracts (7th ed.), pp. 666-7; Wait’s Actions and Defenses, vol. 1, p. 128; Robinson v. United States, 13 Wall. 363. A person who deals in a particular market must be taken to deal according to the known, general and uniform usage or custom of that market. Bailey v. Bens-ley, 87 Ill. 556; Lonergan v. Stewart, 55 Ill. 44. When authority is conferred upon an agent it carries with it the right to act according to the usual customs of the trade or business to which it relates. Wait’s Actions and Defenses, vol. 1, p. 229. A person dealing with an agent in a manner contrary to the customs of trade or business in which the transaction occurs is put upon inquiry as to his authority, and chargeable with notice of its limited character. Taliaferro v. Bank, 71 Md. 200.\nThe question of the existence of a local or trade custom which is not of a character so general as to be a matter of common knowledge, and therefore a subject of judicial notice, is solely for the jury. Thompson on Trials, § 1058; Chicago Packing Co. v. Tilton, 87 Ill. 547. So also the extent of such custom, Ibid. Also whether the parties contracted with reference to it. Thompson on Trials, § 1058; Burroughs v. Langley, 10 Md. 248. Evidence of custom is admissible under the general denial. Abbott’s Trial Evidence, p. 374. If a special agent exceeds his authority the principal is not bound by his acts. Story on Agency (6th ed.), §§ 126,131,132, and cases cited; Mechem on Agency, § 288. A person dealing with an agent, particularly when he is a stranger, must act with prudence and diligence. Mecbem on Agency, §£ 290. Any ratification of an unauthorized contract, in order to be made effectual and obligatory upon the principal, must be shown to have been made with a full knowledge of all the material facts connected with the transaction to which it relates. Mechem on Agency, ?¿ 120; Owings v. Hall, 9 Peters, 607; Bell v. Cunningham, 8 Peters, 69; Besseau v. O’Brien, 4 Biss. 395.\nThe logs were to be paid for in bills of exchange, payable in the city of San Francisco sixty days after presentation thereof for acceptance. There should have been a rebate of interest during the stipulated period of credit. Hanna v. Mills, 21 Wend. 90.\nC. H. Hanford, and Hben Smith, for appellee.\nThe court committed no error in excluding the evidence offered as to the alleged custom, because the alleged custom was not pleaded. Particular local customs cannot be given in evidence upon the trial of a cause unless they are specially pleaded. Lawson on Usages and Customs, p. 112. Wallace v. Morgan, 23 Ind. 399; Dutch, etc., Co. v. Mooney, 12 Cal. 534. No custom is valid which is contrary to law. The offer made was to prove a custom to have all saw-logs scaled at the mill. This is directly in conflict with a statute of the territory which expressly and in mandatory terms provides that all logs shall be scaled at the place where rafted. Laws 1883, p. 107, §§ 2644 and 2645. It is immaterial whether the agent of the appellant be called a general or a special agent. He had authority to purchase these logs and to do whatever was fairly incident to that purchase. 1 Parsons on Contracts, 44; Story on Agency, pp. 148-9. Persons dealing with an agent have a right to presume that his agency is general, and not limited, and notice of the limited authority must be brought to their knowledge before they are bound to regard it. Trainer v. Morrison, 3 Atl. Bep. 185; 1 Parsons Cont. 31, note; Hatch v. Taylor, 10 N. H. 538; Railroad Go. v. Foster, 104 Ind. 293; 54 Ana. Sep. 319; Morawetz Corp. § 593, and cases cited."
+  },
+  "file_name": "0230-01",
+  "first_page_order": 258,
+  "last_page_order": 263
+}

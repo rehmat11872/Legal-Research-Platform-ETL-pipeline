@@ -1,0 +1,68 @@
+{
+  "id": 8530735,
+  "name": "State of Washington, on the relation of D. B. Baker, v. J. A. Snodgrass, Matt. Brown, David Harris, R. T. Cowan and Luther Davis",
+  "name_abbreviation": "State ex rel. Baker v. Snodgrass",
+  "decision_date": "1890-08-08",
+  "docket_number": "No. 77",
+  "first_page": "305",
+  "last_page": "306",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 305"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 180,
+    "char_count": 2112,
+    "ocr_confidence": 0.494,
+    "pagerank": {
+      "raw": 5.061447019797991e-08,
+      "percentile": 0.31826971379412466
+    },
+    "sha256": "418403124045100ffbd896384347e1df4d2f9909f61e52f00875875aa70eb28d",
+    "simhash": "1:29b575b3b43cf1f3",
+    "word_count": 365
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Scott, Dunbar and Hoyt, JJ., concur."
+    ],
+    "parties": [
+      "State of Washington, on the relation of D. B. Baker, v. J. A. Snodgrass, Matt. Brown, David Harris, R. T. Cowan and Luther Davis."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nStiles, J.\nThe matter at issue in this case was the same as that in Metcalfe v. Seattle, ante, p. 297, there being but onequestion to be passed upon, however, viz.: Thatwhether the majority required to authorize the officials of a county to issue bonds to build a court-house must be three-fifths of all the voters of the county, or three-fifths of those voting. The action of the court below was the same as that of the superior court of King county, and the judgment here must be the same as in Metcalfe v. Seattle, for the reasons fully given in that case.\nJudgment affirmed, with costs to appellee.\nAnders, C. J., and Scott, Dunbar and Hoyt, JJ., concur.",
+        "type": "majority",
+        "author": "Stiles, J."
+      }
+    ],
+    "attorneys": [
+      "D. P. Ballard, and J. W. Metcalf, for appellant.",
+      "A. L. Miller, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 77.\nDecided August 8, 1890.]\nState of Washington, on the relation of D. B. Baker, v. J. A. Snodgrass, Matt. Brown, David Harris, R. T. Cowan and Luther Davis.\nAppeal from Superior Court, Clarice County.\nAction by D. B. Baker to enjoin the defendants and ap-pellees, who were the auditor, treasurer and county commissioners,respectively, of Clarke county,State of Washington, from issuing county bonds. In pursuance of an election duly held, there being more than three-fifths of the votes cast in favor of the issuance of forty thousand dollars in county bonds, the appellees were about to negotiate said bonds to raise money for the building of a court house and jail in said county, when the appellant procured a restraining order to prevent the sale of said bonds. At the hearing for a perpetual injunction, the demurrer to the bill was sustained, and final judgment rendered against the appellant. From this judgment the plaintiff appeals to this court.\nThere were 792 votes cast at said election, while there were at the date of said election 2,000 duly qualified voters residing within Clarke county. The county was already indebted in the sum of fifty-five thousand dollars, and the assessed value of all real and personal property in the county amounted to the sum of two million sis hundred and fifty thousand dollars.\nD. P. Ballard, and J. W. Metcalf, for appellant.\nA. L. Miller, for appellees."
+  },
+  "file_name": "0305-01",
+  "first_page_order": 333,
+  "last_page_order": 334
+}

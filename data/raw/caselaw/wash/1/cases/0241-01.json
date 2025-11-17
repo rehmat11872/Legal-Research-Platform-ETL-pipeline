@@ -1,0 +1,69 @@
+{
+  "id": 8530635,
+  "name": "William Kerron and S. F. Alberts v. North Pacific Lumbering and Manufacturing Company",
+  "name_abbreviation": "Kerron v. North Pacific Lumbering & Manufacturing Co.",
+  "decision_date": "1890-05-26",
+  "docket_number": "No. 29",
+  "first_page": "241",
+  "last_page": "245",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 241"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 453,
+    "char_count": 7711,
+    "ocr_confidence": 0.489,
+    "pagerank": {
+      "raw": 1.895793828451613e-07,
+      "percentile": 0.7295983279334046
+    },
+    "sha256": "313964d2f4f194ff9ac81cbd00a68c49fdbc799ed42e313550df3d2b14e0f8be",
+    "simhash": "1:d3d228bd6ec5eac7",
+    "word_count": 1337
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Stiles and Scott, JJ., concur.",
+      "Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "William Kerron and S. F. Alberts v. North Pacific Lumbering and Manufacturing Company."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nHoyt, J.\nThis action was brought to secure the possession of certain saw-logs, alleged to have been unlawfully detained by the defendants. In its complaint the plaintiff alleged that it was the owner of the logs in question. Defendants denied the ownership, and set up that they were in possession by authority of one J. F. Kimball, who cut and put into the water the logs. Plaintiff, to prove its ownership, put in evidence a bill of sale, made by said Kim-ball, in words and figures as follows, to wit:\n“Know all men by these presents: That I, James F. Kimball, of Cathlamet, Washington Territory, the party of the first part, for and in consideration of the sum of one dollar and other good considerations to me in hand paid by the North Pacific Lumbering and Manufacturing Company, a corporation, the party of the second part, the receipt whereof is hereby acknowledged, do by these presents, grant, bargain, sell and convey unto the said party of the second part, its successors and assigns, all of the following described personal property, to wit: All of the saw-logs manufactured or purchased by me, and now in or near the waters of the Columbia and Elokomon rivers, in Wahkia-kum county, Territory of Washington, being all the saw-logs now on hand and owned by mein said county of Wah-kiakum; and I do also sell to said corporation all the logs now in the process of manufacture, or that I may cut into saw-logs during the year 1887, all marked as follows: A stamp mark or brand in the end, a “ T,” and a sap mark, a crow’s foot. To have and to hold the same to the said party of the second part, its successors and assigns forever, and I do for myself, my heirs, executors and administrators covenant and agree to and with the said party, its successors and assigns, to warrant and defend the sale of said property, goods and chattels hereby made with the said party of the second part, its successors and assigns, against all and every person or persons whomsoever lawfully claiming or to claim the same.\n“In witness whereof I have hereunto set my hand and seal the 17th day of October, in the year of our Lord, 1887.”\nDefendants offered to prove certain facts tending to show that said bill of sale was given simply as a security, and was, therefore, in fact, only a mortgage. The court excluded this proof. Defendants excepted and have assigned error thereon; and this ruling we will proceed to examine. The plaintiff concedes, in its brief, that the said ruling wa4 erroneous, if the fact that it was only a mortgage and not the owner would, under the pleadings in the cause, have been of any avail to the defendants, but argues upon two grounds that proof of such a fact would not have aided them: First, for the reason that, as mortgagee, it would have had a special property in the iogs, and have been entitled to maintain its action by virtue of the provisions of section 108 of the code; and second, that before the defendants could avail themselves of such a defense they must have pleaded it in their answer.\nAs to the first proposition above stated, it is only necessary to say that this court, at its last term, held in a case like this, where the plaintiff claimed as owner and proved only that he was a mortgagee, that he could not recover. And, as we are satisfied with that decision and the reasoning therein, it is conclusive of this question. See Silsby v. Aldridge, ante, p. 117.\nIf the plaintiff, in its complaint, had set out the bill of sale in question, and alleged ownership thereunder,it would, undoubtedly, have been necessary for the defendants to have pleaded that it was only a mortgage, to have entitled them to introduce proof to show such fact; but as it contented itself with the allegation of ownership without showing how it was acquired, and thus entitled itself to establish such ownership by any competent proof, it must follow that when such proof was introduced, the defendants were entitled to meet tbe ease made by plaintiff’s evidence by any competent proof that tended to show that such evidence was untrue; and that the bill of sale introduced was not, in fact, a conveyance of the property, but was only a mortgage thereon, as fully and completely as though the matters in defense had been fully set out in their answer. The proof offered by the defendants was wrongfully excluded, and the error thereon assigned wras well taken.\nError was also assigned upon various rulings growing out of the instructions to the jury, but the record seems to be imperfect, aud as it is impossible to determine therefrom just what the judge did instruct the jury, we shall not discuss these errors further than to say that, excepting as to the instruction that the intent of the parties must be gathered solely from the bill of sale, which, for the reason here-inbefore stated, we hold to be error, we are of the opinion that the instructions fairly interpret the law of the case.\nThe judgment of the lower court must be reversed, and the cause remanded for a new trial.\nAnders, C. J., and Stiles and Scott, JJ., concur.\nDunbar, J., not sitting.",
+        "type": "majority",
+        "author": "Hoyt, J."
+      }
+    ],
+    "attorneys": [
+      "Seneca Smith, and Stott, Boise & Stott, for appellants.",
+      "Thomas N. Strong, and Doolittle, Pritchard & Stevens, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 29.\nDecided May 26, 1890.]\nWilliam Kerron and S. F. Alberts v. North Pacific Lumbering and Manufacturing Company.\nREPLEVIN PLEADING — EVIDENCE — BILL OP SALE AS MORTGAGE.\nIn an action for the possession of personal property, where plaintiff claims as owner under a bill of sale from a third party, and the proof shows that he is merely a mortgagee, he cannot recover.\nWhere the complaint, in an action of replevin, alleges title generally in plaintiff, without setting forth the source of title, and plaintiff, on the trial, introduces in evidence a bill of sale from a third party to plaintiff, the defendant, under a plea of general denial, may introduce evidence tending to show that such bill of sa'e was given as security for a debt, and was, in fact, only a mortgage.\nAppeal from District Court, Wahlcialcum County.\nAction by North Pacific Lumbering and Manufacturing Company against William Kerron and S. F. Alberts, to recover possession of certain saw-logs. In the spring of 1887, one Kimball was engaged in cutting and putting into one of the streams emptying into the Columbia river saw-logs from timber growing upon the land of the defendant Kerron. At that time plaintiff was furnishing supplies and money to Kimball to carry on such logging operations, in consideration of which Kimball agreed to deliver to plaintiff all saw-logs manufactured by him at an agreed price. During the whole of the year 1887, there existed a contract between Kimball and defendant Kerron, whereby the latter granted to Kimball the right to cut and remove from said lands all the timber thereon. The plaintiff continued to furnish money and supplies to Kimball for said logging operations during the year 1887, and Kimball cut from said lands a large number of saw-logs. On the 17th day of October, 1887, Kimball executed the contract set out in the opinion of the court, which contract was duly recorded. On March 12, 1888, Kimball executed and delivered. to defendant Kerron a promissory note due one day after date, and secured by a chattel mortgage on the logs in controversy, which mortgage was duly recorded. When said note became due, Kerron proceeded to foreclose his mortgage, and directed the defendant Alberts, as sheriff of Wahkiakum county, to seize and sell said saw-logs. Plaintiff thereupon brought suit for possession of the logs, and damages for detention of the same by defendants. Yerdict and judgment for plaintiff, and defendants appeal.\nSeneca Smith, and Stott, Boise & Stott, for appellants.\nThomas N. Strong, and Doolittle, Pritchard & Stevens, for appellee."
+  },
+  "file_name": "0241-01",
+  "first_page_order": 269,
+  "last_page_order": 273
+}

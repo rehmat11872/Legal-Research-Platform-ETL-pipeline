@@ -1,0 +1,105 @@
+{
+  "id": 8530463,
+  "name": "C. C. Tripp v. David Magnus",
+  "name_abbreviation": "Tripp v. Magnus",
+  "decision_date": "1890-01-28",
+  "docket_number": "No. 597",
+  "first_page": "22",
+  "last_page": "23",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 22"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "54 Cal. 616",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1918349
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/54/0616-01"
+      ]
+    },
+    {
+      "cite": "39 Cal. 145",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2266261
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/39/0145-01"
+      ]
+    },
+    {
+      "cite": "30 Cal. 527",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2205289
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/30/0527-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 185,
+    "char_count": 2516,
+    "ocr_confidence": 0.498,
+    "pagerank": {
+      "raw": 3.8647941256012636e-07,
+      "percentile": 0.9001999730486218
+    },
+    "sha256": "edb072d1dfa3e7d7cd0305d9c7817bc19133601d5e198d364ea55fd42386a780",
+    "simhash": "1:e207cc89e05fe71d",
+    "word_count": 444
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Hoyt, Scott and Stiles, JJ., concur."
+    ],
+    "parties": [
+      "C. C. Tripp v. David Magnus."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion, of the court was delivered by\nDunbar, J.\nIn this case, the motion of the defendant in error to dismiss this appeal, as shown by his brief, is based on but two grounds: (1) Because no notice of the appeal from the judgment reudered in said cause had ever been given in open court, or filed and served on defendant in error or his counsel; and (2] because no assignment of errors has been filed or served upon defendant in error or his counsel within the time required by rule five of this court. And the question whether or not the judgment or order appealed from was not such a final decision as, under the organic act, could be appealed from, was not directly raised in the motion.\nBut from the arguments in the briefs and the oral arguments of the counsel on both sides, it appears that this was the main question at issue; and, from such arguments and from what the court can gather from the transcript, this is the main question before this court; and thus considering it, this court, especially in view of the uniform decisions of this court during its territorial existence, will hold that this case does not fall within the provisions of § 1869 of the Bevised Statutes of the United States; and that the order of the court in sustaining the demurrer is not such a final decision as is contemplated by the statute, and from which an appeal can be taken to this court.\nThe motion to dismiss this appeal is sustained, with costs of this court.\nAnders, C. J., and Hoyt, Scott and Stiles, JJ., concur.",
+        "type": "majority",
+        "author": "Dunbar, J."
+      }
+    ],
+    "attorneys": [
+      "Mitchell, Ashton <& Chapman, for plaintiff in error.",
+      "Judson, Sharpstein & Sullivan, for defendant in error."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 597.\nDecided January 28, 1890.]\nC. C. Tripp v. David Magnus.\nAPPEAL — PINAL ORDER — SUSTAINING DEMURRER.\nNo appeal can be taken from an order of the district court sustaining a demurrer to a complaint, as such order is not a final decision within contemplation of § 1869, Rev. Stat. U. S., of the organic act of Washington Territory.\nError to District Gourt, Pierce County.\nAction by O. C. Tripp against David Magnus upon an open account of goods sold; demurrer by defendant alleging that the complaint did not state facts sufficient to constitute a cause of action. Plaintiff appealed “from the order, decision and judgment” of the district court sustaining said demurrer.\nMitchell, Ashton <& Chapman, for plaintiff in error.\nJudson, Sharpstein & Sullivan, for defendant in error.\nAn order overruling or sustaining a demurrer is not a final order, and no appeal can therefore be taken from it. Moulton v. Ellmalcer, 30 Cal. 527; Hibberd v. Smith, 39 Cal. 145; Ashley v. Olmstead, 54 Cal. 616."
+  },
+  "file_name": "0022-01",
+  "first_page_order": 50,
+  "last_page_order": 51
+}

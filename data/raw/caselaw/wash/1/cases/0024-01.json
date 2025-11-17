@@ -1,0 +1,215 @@
+{
+  "id": 8530468,
+  "name": "Thomas Cline, Henry Cline and Moses Cline v. John Mitchell",
+  "name_abbreviation": "Cline v. Mitchell",
+  "decision_date": "1890-01-28",
+  "docket_number": "No. 589",
+  "first_page": "24",
+  "last_page": "26",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 24"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "108 U. S. 153",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3502245
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/108/0153-01"
+      ]
+    },
+    {
+      "cite": "7 Neb. 291",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        5380578
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/neb/7/0291-01"
+      ]
+    },
+    {
+      "cite": "14 Wall. 404",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "107 U. S. 602",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3500074
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/107/0602-01"
+      ]
+    },
+    {
+      "cite": "108 U. S. 14",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3502291
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/108/0014-01"
+      ]
+    },
+    {
+      "cite": "10 Wall. 417",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "12 How. 327",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        3365428,
+        3365678
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/53/0327-02",
+        "/us/53/0327-01"
+      ]
+    },
+    {
+      "cite": "28 How. 481",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "20 How. 280",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        5680161
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/61/0280-01"
+      ]
+    },
+    {
+      "cite": "16 Pet. 521",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        102724
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/41/0521-01"
+      ]
+    },
+    {
+      "cite": "11 Wheat. 414",
+      "category": "reporters:scotus_early",
+      "reporter": "Wheat.",
+      "case_ids": [
+        1428704
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/24/0414-01"
+      ]
+    },
+    {
+      "cite": "12 Pet. 140",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        5619763
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/37/0140-01"
+      ]
+    },
+    {
+      "cite": "20 Wall. 152",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "case_ids": [
+        3394096
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/87/0152-01"
+      ]
+    },
+    {
+      "cite": "7 Pet. 402",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "opinion_index": -1
+    }
+  ],
+  "analysis": {
+    "cardinality": 278,
+    "char_count": 4004,
+    "ocr_confidence": 0.484,
+    "pagerank": {
+      "raw": 6.274934776582685e-07,
+      "percentile": 0.9579043025288347
+    },
+    "sha256": "acfb82ec89f2ceeb61d4a42be4295cd47363ef1c861b5bdfc255b1e682b695d6",
+    "simhash": "1:986983f3e8b2d88f",
+    "word_count": 714
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Hoyt, Dunbab, Scott and Stiles, JJ., concur."
+    ],
+    "parties": [
+      "Thomas Cline, Henry Cline and Moses Cline v. John Mitchell."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nAndeRS, C. J.\nOn the 20th day of April, 1887, defendant in error sued plaintiffs in error, in a justice court in Kitsap county, for the recovery of $299 and costs.\nA change of venue was had to another justice, and on May 3d, 1887, judgment was rendered in favor of defendant in error for $295 and costs, from which judgment plaintiffs in error appealed to the district court holding terms at Seattle.\nOn taking said appeal, plaintiffs in error filed an appeal bond, with sureties, as required by law. The district court, ou the trial of the cause, rendered judgment against the defendants therein and their sureties, in pursuance of the provisions of § 1867 of the Code of Washington. From this judgment plaintiffs in error sued out a writ of error’, and ask to have said judgment reversed for the reasons: First, that the district court was without jurisdiction to try the cause; second, that the judgment against the sureties is null and void, and the statute authorizing the same is unconstitutional; and, third, that the complaint does not state facts sufficient to constitute a cause of action, and that it was error to render judgment thereon.\nDefendant in error moves to dismiss the writ of error for the reason, among others, that all the parties to the judgment in the district court have not joined in, nor been made parties to, this writ of error.\nWe are all agreed that the judgment of the court below was properly rendered against the sureties on the appeal bond, and that the claim of counsel for plaintiffs in error, that the sureties were not brought into court by proper notice or otherwise, is untenable. By signing the bond they submitted to the jurisdiction of the court, and are concluded. The law then in force was a part of their contract as sureties, and they must abide by it in all its requirements. The sureties being proper to the judgment appealed from they should be parties here, or, if they did not desire to become plaintiffs in error, notice should have been served upon them by plaintiffs in error, and proof thereof filed with the clerk of this court in accordance with the provisions of g 454 of the code, and it therefore follows that the writ of error should be dismissed.\nHoyt, Dunbab, Scott and Stiles, JJ., concur.",
+        "type": "majority",
+        "author": "AndeRS, C. J."
+      }
+    ],
+    "attorneys": [
+      "P. P. Carroll, for plaintiffs in error.",
+      "Ronald & Piles, for defendant in error."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 589.\nDecided January 28, 1890.]\nThomas Cline, Henry Cline and Moses Cline v. John Mitchell.\nAPPEAL — PARTIES — PRACTICE.\nOn an appeal from a justice of the peace to the district court, the sureties on the appeal bond, by signing the bond, submit to the jurisdiction of the court, and are concluded by its judgment, under the provisions of § 1867, Code Wash. T.\nIn such case, the sureties, being proper parties to the judgment in the district court, should be made parties to the writ of error in the supreme court, or, if they do not desire to become plaintiffs in error, notice should be served upon them in accordance witli § 454, Code Wash. T., and proof thereof filed with the clerk of the supreme court.\nError to District Court, King County.\nThe facts are stated in the opinion.\nP. P. Carroll, for plaintiffs in error.\nRonald & Piles, for defendant in error.\nAll parties to the judgment should have joined in the so-called writ of error. §454, Code Wash. T.; Owing v. Kincannon, 7 Pet. 402: Simpson v. Greeley, 20 Wall. 152; Wilson v. Ins. Co., 12 Pet. 140; Williams v. Banlc of U. S., 11 Wheat. 414; Toddv. Daniels, 16 Pet. 521; Mussina v. Cavogos, 20 How. 280; Sheldon v. Clifton, 28 How. 481; Smyth v. Strader, 12 How. 327; Masterson v. Hern-don, 10 Wall. 417: Feibleman v. Packard, 108 U. S. 14; Basket v. Hassell, 107 U. S. 602; O'Dotvd v. Russell, 14 Wall. 404.\nThe sureties being properly parties to this judgment, 'are, therefore, necessarily parties to this pretended writ of error. § 1867, Code Wash. T.; Moore v. Kepner, 7 Neb. 291; Lininger v. Raymond, 2 N W. Eep. 359; Fitzgerald v. Wellington, 15 Pac. Eep. 582; Grader v. De Wolf, 13 N. E. Eep. Ill; The Belgenland, 108 U. S. 153."
+  },
+  "file_name": "0024-01",
+  "first_page_order": 52,
+  "last_page_order": 54
+}

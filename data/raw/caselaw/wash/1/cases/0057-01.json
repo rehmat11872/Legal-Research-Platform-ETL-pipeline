@@ -1,0 +1,397 @@
+{
+  "id": 8530487,
+  "name": "J. J. Knoff v. The Puget Sound Co-operative Colony",
+  "name_abbreviation": "Knoff v. Puget Sound Co-operative Colony",
+  "decision_date": "1890-01-29",
+  "docket_number": "No. 590",
+  "first_page": "57",
+  "last_page": "62",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 57"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "71 Cal. 489",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "22 Cal. 538",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "35 Cal. 273",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "18 Wall. 366",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "119 U. S. 237",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8299728
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/119/0237-01"
+      ]
+    },
+    {
+      "cite": "97 U. S. 447",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "67 Cal. 187",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "64 Cal.. 265",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2248113
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/64/0265-01"
+      ]
+    },
+    {
+      "cite": "36 Cal. 521",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "50 Cal. 186",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "29 Wis. 419",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8707783
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wis/29/0419-01"
+      ]
+    },
+    {
+      "cite": "44 Ala. 278",
+      "category": "reporters:state",
+      "reporter": "Ala.",
+      "case_ids": [
+        5468110
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ala/44/0278-01"
+      ]
+    },
+    {
+      "cite": "43 Ind. 157",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1406914
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/43/0157-01"
+      ]
+    },
+    {
+      "cite": "26 Ohio, 185",
+      "category": "reporters:state",
+      "reporter": "Ohio",
+      "opinion_index": -1
+    },
+    {
+      "cite": "5 Neb. 105",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        5378693
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/neb/5/0105-01"
+      ]
+    },
+    {
+      "cite": "23 Minn. 539",
+      "category": "reporters:state",
+      "reporter": "Minn.",
+      "case_ids": [
+        549717
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/minn/23/0539-01"
+      ]
+    },
+    {
+      "cite": "8 Blackf. 567",
+      "category": "reporters:state",
+      "reporter": "Blackf.",
+      "case_ids": [
+        1380764,
+        1380916,
+        1380925
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/blackf/8/0567-03",
+        "/blackf/8/0567-01",
+        "/blackf/8/0567-02"
+      ]
+    },
+    {
+      "cite": "77 N. C. 72",
+      "category": "reporters:state",
+      "reporter": "N.C.",
+      "case_ids": [
+        8681799
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/nc/77/0072-01"
+      ]
+    },
+    {
+      "cite": "82 Ill. 485",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5314244
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/82/0485-01"
+      ]
+    },
+    {
+      "cite": "14 Johns. 481",
+      "category": "reporters:state",
+      "reporter": "Johns.",
+      "case_ids": [
+        376197
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/johns/14/0485-01"
+      ]
+    },
+    {
+      "cite": "3 Johns. 115",
+      "category": "reporters:state",
+      "reporter": "Johns.",
+      "case_ids": [
+        2129856
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/johns/3/0115-01"
+      ]
+    },
+    {
+      "cite": "45 Ill. 211",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        425020
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/45/0211-01"
+      ]
+    },
+    {
+      "cite": "24 Wis. 630",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8709843
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wis/24/0630-01"
+      ]
+    },
+    {
+      "cite": "67 Iowa, 742",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        4379838
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/67/0742-01"
+      ]
+    },
+    {
+      "cite": "20 Am. Dec. 58",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "20 Neb. 247",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "13 Ill. 294",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "112 Ill. 29",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        2861371
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/112/0029-01"
+      ]
+    },
+    {
+      "cite": "59 How. Pr. 404",
+      "category": "reporters:state",
+      "reporter": "How. Pr.",
+      "case_ids": [
+        4525993
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/how-pr/59/0404-01"
+      ]
+    },
+    {
+      "cite": "10 Kan. 453",
+      "category": "reporters:state",
+      "reporter": "Kan.",
+      "case_ids": [
+        598403
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/kan/10/0453-01"
+      ]
+    },
+    {
+      "cite": "46 Mo. 311",
+      "category": "reporters:state",
+      "reporter": "Mo.",
+      "case_ids": [
+        8851428
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mo/46/0311-01"
+      ]
+    },
+    {
+      "cite": "53 Ill. 323",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5277315
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/53/0323-01"
+      ]
+    },
+    {
+      "cite": "89 Ind. 232",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1346828
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/89/0232-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 667,
+    "char_count": 10946,
+    "ocr_confidence": 0.496,
+    "pagerank": {
+      "raw": 4.03580807328026e-08,
+      "percentile": 0.20564364949462305
+    },
+    "sha256": "558e7bc96c62e513c80630bd663b20cab344d199d7d70de5e012c34452d904ea",
+    "simhash": "1:9f0a018e1fea8c08",
+    "word_count": 1938
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Andees, C. J., and Stiles, Scott and Dukbae, JJ., concur."
+    ],
+    "parties": [
+      "J. J. Knoff v. The Puget Sound Co-operative Colony."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nHoyt, J.\nPlaintiff filed with a justice of the peace for Seattle precinct, King county, a complaint as follows:\n“ The plaintiff complains and alleges:\n“1. That the defendant now is and was, at all times herein mentioned, a corporation organized and existing under the laws of Washington Territory.\n“2. That on the 80th day of September, 1887, an account was stated between the plaintiff and the defendant, and, upon such a statement, a balance of 8224.95 was found due to the plaintiff from the defendant.\n“ 3. That the defendant agreed to pay the plaintiff the said balance of 8224.95.\n“4. That the defendant has not paid the said sum of money, or any part thereof, except the sum of $50, paid October 3, 1887;” concluding with a prayer for judgment; and thereupon said justice issued a notice and delivered the same to an officer, who made a return of service thereof, which return, together with the notice, were substantially as follows:\net To Puget Sound Co-operative Colony: You are hereby notified to be and appear at my office in Seattle, King county, Washington Territory, on the 16th day of November, 1887, at the hour of 1 o’clock p. M., to answer to foregoing complaint, or judgment will be taken against you as confessed, and the prayer of the complaint granted.”\n“I hereby certify that I received the within complaint and notice this 8th day of November, a. d. 1887, and on the same day I served the same in Seattle, King county, 'Washington Territory, by delivering into the hands of George Yenable Smith, president of the Puget Sound Cooperative Colony, a copy certified by me to be a true and ■correct copy of the original complaint and notice.”\nOn the return day of said notice the defendant appeared, ■specially, and objected to the proceedings, and moved the ■court to dismiss the suit for the reason that said notice and the return thereof, gave the court no jurisdiction of ¡the defendant, and for the further reason that the action had been brought in the wrong county; and, in support of the latter point, filed a certified copy of its articles of incorporation, and the affidavit of its president, showing that its principal place of business was notin King county, but was in tbe county of Clallam.\nTbe justice denied tbe motion and proceeded to trial, and rendered judgment against tbe defendant, wbicb, thereupon, prosecuted its appeal to tbe district court, and there renewed tbe motion wbicb bad been denied by tbe justice.\nThe court granted said motion, and reversed tbe judgment of the lower court and dismissed tbe suit, to wbicb action plaintiff excepted and assigned error thereon, and here seeks a reversal thereof.\nWe do not decide as to tbe sufficiency of tbe notice and return thereof, above set forth, to sustain tbe judgment if there bad been no appearance by tbe corporation, for, even if it was, still tbe objection of tbe defendant, and its showing that its principal place of business was in Clallam county, established prima facie tbe fact that tbe suit bad been brought in the wrong county, and, in tbe absence of any offer to amend tbe return of service, or make other showing to aid tbe jurisdiction of tbe justice, be should have found that tbe case was within tbe provisions of tbe third subdivision of § 1780 of tbe code, and should have granted defendant’s motion to dismiss.\nPlaintiff, however, claims that even if tbe above position is true,yet as tbe defendant, after the denial of its motion, answered tbe complaint and prosecuted its appeal from a judgment on tbe merits, it waived said motion, and could not thereafter take advantage thereof.\nAs to tbe effect of an answer on tbe merits, upon the right to assign error upon rulings prior to such answer in an ordinary case, it is not now necessary to decide, as tbe plain intent of said § 1780 is to allow tbe defendant to take advantage, on appeal, of any error in overruling its objection, even after a trial upon tbe merits. Under tbe provisions of said section tbe judgment of tbe justice, even after objection well taken, is not void, but only voidable, and if the defendant could have no relief on appeal it would be without remedy.\nThe action of the justice, upon the papers-before him, was erroneous, and it became the duty of the district court to reverse the judgment.\nWhen the cause came on in the appellate court, plaintiff, evidently seeing the force of the defendant’s position upon the record as it stood, suggested, .by affidavit of the constable who made service of the process, that all of the facts connected with such service did not appear from the return thereof, and therefore moved that said constable be allowed to file an amended return. This motion was denied, and such denial is also assigned as error. We think this ruling was correct, as the transcript from the lower court could not be thus aided.\nIt is true that courts are liberal in allowing amendments necessary to sustain judgments rendered therein; but this liberal rule does not apply to amendments in one court to proceedings had in another, and nearly or quite all of the large number of cases which the diligence of counsel for plaintiff has produced will be found to refer to the amendments of proceedings in the same court.\nBut if this was not so and the rule was as contended for by plaintiff, the result in this case would be the same, for the reason that the allowance of such amendments is in the sound discretion of the court, and there is nothing in this record to satisfy us that such discretion has been abused.\nIt follows that the district court committed no error, and that the judgment therein rendered must be affirmed, with costs.\nAndees, C. J., and Stiles, Scott and Dukbae, JJ., concur.",
+        "type": "majority",
+        "author": "Hoyt, J."
+      }
+    ],
+    "attorneys": [
+      "Richard Osborn and Reed & Clark for plaintiff in error.",
+      "W. S. Bush, for defendant in error."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 590.\nDecided. January 29, 1890.]\nJ. J. Knoff v. The Puget Sound Co-operative Colony.\nJUSTICE OP PEACE — JURISDICTION — APPEAL — AMENDMENT OP RETURN.\nOn an objection raised by a corporation, in an action against it before a justice of the peace, that its principal place of business is in another county than the one where rhe action is brought, the defendant in the absence of any offer to amend the return of service, or make other showing to aid the jurisdiction of the justice, may have the action dismissed without prejudice, under the provisions of § 1780, Code Wash. T.\nUnder the provisions of said § 1780 the defendant may take advantage, on appeal, of any error in overruling its objections, even after a trial upon the merits.\nOn an appeal from a justice of the peace to the district court the constable’s return cannot be amended for the purpose of aiding the transcript from the lower court, and showing jurisdiction in the\nError to District Court, King County.\nTiie facts are fully stated in the opinion.\nRichard Osborn and Reed & Clark for plaintiff in error.\nUpon motion the return of an officer will always bo permitted to be amended. Crocker on Sheriffs, § 48; Murfree on Sheriffs, §§ 878, 880; Wilcox v. Moud.y, 89 Ind. 232; Code Wash. T., § 109.\nEven after judgment will amendment be allowed. Perry v. Lyman, 22 Barbour, 137; Toledo, etc., R. R. Co. v. Butler, 53 Ill. 323; McClure v. Wells, adm’x, 46 Mo. 311; Board, etc.,v. Beckwith, 10 Kan. 453; 12 W. Ya. 750; Richards v. Ladd, 6 Sawy. C. C. 40; Snyder v. Sullivan, 59 How. Pr. 404; Allison v. Thomas, 1 Am. Hep. 89; Shel-meyer v. Goff, 112 Ill. 29; Rogers v. Holman, 13 Ill. 294.\nUnder the law and facts disclosed by the record, the justice had jurisdiction over the defendant. §§ 49, 1710, 1714, 63 and 758, Code Wash. T.\nBut even if there was a defect in tbe service, or there was a failure to show all jurisdictional facts on the face of the record, the offered amendment to tbe return of the constable, and the affidavit in support thereof, supplied the defect. O'Brien v. Gaslin, 20 Neb. 247; Hefflin v. Mc-Minn, 20 Am. Dec. 58; Hunt v. Farmers' Ins. Go., 67 Iowa, 742.\nBut had tbe notice and return of service thereof been insufficient, the defendant in error, by pleading to the merits, waived any irregularity or insufficiency, and he cannot thereafter object to the manner in which he was brought in. Austin v. Burroughs, 28 N. W. Bep. 865; Baker v. Knickerbocker Life Ins. Go., 24 Wis. 630; Stephenson Ins. Go. v. Bunn, 45 Ill. 211; Smith v. Elder, 3 Johns. 115; Wheeler v. Sampson, 14 Johns. 481; Flanders v. FElna Ins Go., 4Mass. 158; Wells on Jurisdiction, l 45.\nDefects in summons, or want of one, are unimportant when defendant appears and submits to jurisdiction. Baldwin v. Murphy, 82 Ill. 485; 77 N. C. 72. Applying for continuance is a waiver of such defects. Thayer v. Bove, 8 Blackf. 567. Appeal cures defect in service. Curtis v. Jackson, 23 Minn. 539.\nAppearance and pleadings to the merits is a waiver of objection that the suit was brought in the wrong county. Kane v. U. P. R. R. Go., 5 Neb. 105; Cleveland, etc., R. R. Co. v. Mara, 26 Ohio, 185; Adams Express Co. v. Hill, 43 Ind. 157; Brown v. Water, 6 Oush. 560; Brown v. Sutherland, 44 Ala. 278; Bamp v. Bean, 29 Wis. 419.\nW. S. Bush, for defendant in error.\nSection 1780 of the code provides that if a suit be brought-in the wrong county it may be dismissed with costs if objected to. If the justice refuses to dismiss, the defendant by objecting saves his right to appear and have the judgment reversed for want of jurisdiction.\nMotion for leave to amend the constable’s return should have been made before the justice. Lyman v. Milton, 4A CaL 634; Kent v. West, 50 Cal. 186; Wedel v. Green, 38 N. W. Eep. 639.\nThe issue before the justice shall be tried in the district court without other or new pleadings, unless otherwise directed by the court. Code Wash. T., § 1864; Satterlee v. Bliss, 36 Cal. 521; Doerfier v. Schmidt, 64 Cal.. 265; Reynolds v. Reynolds, 67 Cal. 187.\nThe justice’s court, being a court of limited statutory jurisdiction, the record of the court must show jurisdiction. The court cannot presume that the business office of the defendant was in King county, or that the president of the defendant corporation resided there. United States v. Ross, 92 TJ. S. 284-5; Settlemeir v. Sullivan, 97 U. S. 447; Turner v. Bank of North America, 4 Dali. 8; Continental Ins. Co. v. Rhoads, 119 U. S. 237-8.\nWith respect to courts of special and limited authority, there is no presumption of law in favor of their jurisdiction; that must affirmatively appear by sufficient evidence or proper averment in the record, or their judgments will be deemed void on their face. Galpin v. Page, 18 Wall. 366; Winter v. Fitzpatrick, 35 Cal. 273.\nNo jurisdiction over corporations, whose residence is in other counties, is given justices of the peace. §§ 1702 and 1706, Code Wash. T.\nThe principal place of business of a corporation is its residence. Jenkins v. California Stage Co., 22 Cal. 538; Cohn v. Central, etc., R. R. Co., 71 Cal. 489; Miner v„ Village of Fredonia, 27 N. T. 160; Roígate v. Oregon, etc., R. R. Co., 17 Pac. Eep. 859."
+  },
+  "file_name": "0057-01",
+  "first_page_order": 85,
+  "last_page_order": 90
+}

@@ -1,0 +1,86 @@
+{
+  "id": 8530691,
+  "name": "State of Washington v. So Ho Ge",
+  "name_abbreviation": "State v. So Ho Ge",
+  "decision_date": "1890-05-31",
+  "docket_number": "No. 42",
+  "first_page": "275",
+  "last_page": "276",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 275"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "2 Wash. T. 381",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        1825990
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-terr/2/0381-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 124,
+    "char_count": 1242,
+    "ocr_confidence": 0.481,
+    "pagerank": {
+      "raw": 7.481418651777737e-08,
+      "percentile": 0.44562559438793536
+    },
+    "sha256": "0b068fcc66934de00fb003d5af4dca34364d021d20ff9a3940ef63ffff7c3d04",
+    "simhash": "1:4a1f59cbd6aca19f",
+    "word_count": 216
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Stiles, J., concurs.",
+      "Anders, O. J., and Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "State of Washington v. So Ho Ge."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nScott, J.\nDefendant was convicted of’ murder in the second degree, upon an indictment failing to charge a purpose to kill. A motion by defendant in arrest of judgment was sustained. The state appeals.\nIn Leonard v. Territory, 2 Wash. T. 381, the court decided that it was necessary to allege a purpose to kill in order to sustain a conviction for murder under- our statutes. We have followed that case in Blanton v. State, ante, p. 265.\nThe indictment in this case is sufficient to charge manslaughter. These matters having been discussed in the last case cited, it is unnecessary to review here. Allowance of the motion in arrest of judgment was, therefore, error, and the same is reversed. The cause is remanded, with instructions to the court below to sentence the defendant for manslaughter upon the conviction already had.\nStiles, J., concurs.",
+        "type": "majority",
+        "author": "Scott, J."
+      },
+      {
+        "text": "Hovt, J.,\nconcurs in the result in this case, but not in the reasoning in the two cases, above referred to.\nAnders, O. J., and Dunbar, J., not sitting.",
+        "type": "concurrence",
+        "author": "Hovt, J.,"
+      }
+    ],
+    "attorneys": [
+      "Wellington M. Clark, Thomas H. Brents, and W. C. Jones, Attorney General, for The State."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 42.\nDecided May 31, 1890.]\nState of Washington v. So Ho Ge.\nError to Superior Court, Walla Walla County.\nWellington M. Clark, Thomas H. Brents, and W. C. Jones, Attorney General, for The State."
+  },
+  "file_name": "0275-01",
+  "first_page_order": 303,
+  "last_page_order": 304
+}

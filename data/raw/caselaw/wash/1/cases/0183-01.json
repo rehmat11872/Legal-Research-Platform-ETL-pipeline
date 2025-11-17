@@ -1,0 +1,481 @@
+{
+  "id": 8530566,
+  "name": "The Territory of Washington v. Joseph Klee and Joseph Miller",
+  "name_abbreviation": "Territory of Washington v. Klee",
+  "decision_date": "1890-03-03",
+  "docket_number": "No. 611",
+  "first_page": "183",
+  "last_page": "188",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 183"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "15 Cal. 220",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2259253
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/15/0220-01"
+      ]
+    },
+    {
+      "cite": "5 Pick. 20",
+      "category": "reporters:state",
+      "reporter": "Pick.",
+      "case_ids": [
+        2033226
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mass/22/0020-01"
+      ]
+    },
+    {
+      "cite": "15 Tex. 551",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "7 Cal. 215",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2236943
+      ],
+      "pin_cites": [
+        {
+          "page": "236"
+        }
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/7/0215-01"
+      ]
+    },
+    {
+      "cite": "53 Cal. 579",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "21 Cal. 389",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2260801
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/21/0389-01"
+      ]
+    },
+    {
+      "cite": "62 Iowa, 466",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        8665273
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/62/0466-01"
+      ]
+    },
+    {
+      "cite": "12 Mich. 431",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1950646
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mich/12/0431-01"
+      ]
+    },
+    {
+      "cite": "41 Tex. 10",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "case_ids": [
+        2127617
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/tex/41/0010-01"
+      ]
+    },
+    {
+      "cite": "64 Tex. 133",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "case_ids": [
+        2163960
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/tex/64/0133-01"
+      ]
+    },
+    {
+      "cite": "90 N. C. 385",
+      "category": "reporters:state",
+      "reporter": "N.C.",
+      "case_ids": [
+        8695237
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/nc/90/0385-01"
+      ]
+    },
+    {
+      "cite": "4 Md. 138",
+      "category": "reporters:state",
+      "reporter": "Md.",
+      "case_ids": [
+        1695123
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/md/4/0138-01"
+      ]
+    },
+    {
+      "cite": "3 Johns. 1",
+      "category": "reporters:state",
+      "reporter": "Johns.",
+      "case_ids": [
+        2129909
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/johns/3/0001-01"
+      ]
+    },
+    {
+      "cite": "13 Pac. Rep. 717",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "99 Ill. 366",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        2829784
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/99/0366-01"
+      ]
+    },
+    {
+      "cite": "121 U. S. 552",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        678743
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/121/0552-01"
+      ]
+    },
+    {
+      "cite": "74 Ind. 252",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1940213
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/74/0252-01"
+      ]
+    },
+    {
+      "cite": "13 N. E. Rep. 753",
+      "category": "reporters:state_regional",
+      "reporter": "N.E.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "27 Barb. 376",
+      "category": "reporters:state",
+      "reporter": "Barb.",
+      "case_ids": [
+        5014076
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/barb/27/0376-01"
+      ]
+    },
+    {
+      "cite": "1 Tex. 673",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "case_ids": [
+        6772042
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/tex/1/(471)-01"
+      ]
+    },
+    {
+      "cite": "21 Mich. 24",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1315330
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mich/21/0024-01"
+      ]
+    },
+    {
+      "cite": "24 Miss., 16",
+      "category": "reporters:state",
+      "reporter": "Miss.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "20 N. J. L. 31",
+      "category": "reporters:state",
+      "reporter": "N.J.L.",
+      "case_ids": [
+        391774
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/njl/20/0031-01"
+      ]
+    },
+    {
+      "cite": "1 Sneed, 355",
+      "category": "reporters:state",
+      "reporter": "Sneed,",
+      "case_ids": [
+        8541077
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/tenn/33/0355-01"
+      ]
+    },
+    {
+      "cite": "7 N. H. 475",
+      "category": "reporters:state",
+      "reporter": "N.H.",
+      "case_ids": [
+        6756191
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/nh/7/0475-01"
+      ]
+    },
+    {
+      "cite": "21 Am. Rep. 348",
+      "category": "reporters:state_regional",
+      "reporter": "Am. Rep.",
+      "case_ids": [
+        6739578
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/va/68/0474-01"
+      ]
+    },
+    {
+      "cite": "27 Gratt. 295",
+      "category": "reporters:state",
+      "reporter": "Gratt.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "29 Am. Dec. 235",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 N. W. Rep. 746",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "52 Cal. 579",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        1937331
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/52/0579-01"
+      ]
+    },
+    {
+      "cite": "10 Pet. 524",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        5615940
+      ],
+      "pin_cites": [
+        {
+          "page": "530"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/35/0524-01"
+      ]
+    },
+    {
+      "cite": "15 Cal. 220",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2259253
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/15/0220-01"
+      ]
+    },
+    {
+      "cite": "5 Pick. 20",
+      "category": "reporters:state",
+      "reporter": "Pick.",
+      "case_ids": [
+        2033226
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mass/22/0020-01"
+      ]
+    },
+    {
+      "cite": "7 Cal. 215",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2236943
+      ],
+      "pin_cites": [
+        {
+          "page": "236"
+        }
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/7/0215-01"
+      ]
+    },
+    {
+      "cite": "21 Cal. 389",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2260801
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/21/0389-01"
+      ]
+    },
+    {
+      "cite": "62 Iowa, 466",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        8665273
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/62/0466-01"
+      ]
+    },
+    {
+      "cite": "12 Mich. 431",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1950646
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich/12/0431-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 612,
+    "char_count": 10467,
+    "ocr_confidence": 0.487,
+    "pagerank": {
+      "raw": 2.1881219897259948e-07,
+      "percentile": 0.773471542163269
+    },
+    "sha256": "e8fad0c22e9719ad89603b6bf96a5ae30b22bb56e2d065b103c01e0513641508",
+    "simhash": "1:60a12a15b1008659",
+    "word_count": 1873
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Stiles, DunbaR and Scott, JJ., concur.",
+      "Hoyt, J., not sitting."
+    ],
+    "parties": [
+      "The Territory of Washington v. Joseph Klee and Joseph Miller."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nAndees, C. J.\nThis action was brought by appellant in the district court of the Second judicial district of Washington Territory, holding terms at Tacoma, in Pierce county, to quiet the title to certain land in that county described in the complaint, and to set aside a tax deed made by the sheriff of Pierce county to the defendant, Joseph Klee, and also to set aside a quitclaim deed from the defendant Klee to defendant Joseph Miller, for the reason that they are fraudulent and void, and are a cloud upon the title of plaintiff. Appellant claims title to tbe land in controversy by escheat from one Charles Gilbert, who, it is admitted, died intestate on the 30th day of August, 1879, at Astoria, in the state of Oregon. It appears that the land was assessed by Pierce county in the years 1880 and 1881, and that the taxes thereon became delinquent,and that the property was sold by the sheriff in the year 1882 to one Danforth, who received a certificate of sale from the sheriff, which he subsequently transferred to defendant Klee. On the 9th day of July, 1885, the sheriff executed and delivered the tax deed before mentioned to Joseph Klee, who afterwards con- • veyed the premises by quitclaim deed to defendant Miller. It further appears from the record that the deceased, Charles Gilbert, was also at the time of his death the owner of real estate in King county, Washington Territory, and that on the 27th day of June, 1883, the probate court of that county duly appointed A. P. Freeman administrator of the estate of the deceased, Gilbert, but revoked his letters of administration on the 13th day of June, 1884. On the 10th day of July, 1883, D. B. Hannah'filed a petition for his own appointment as administrator of Gilbert’s estate in the probate court of Pierce county, and on the 23d day of July, 1883, that court made an order that letters of administration issue to him upon taking the usual oath and filing a bond in a sum specified by the court. The record does not affirmatively show that Hannah ever filed his oath or bond or that letters of administration were ever issued to him, but it appears from the records of the probate court, introduced in evidence, that on the 17th day of September, 1885, his final account was settled and allowed, and that he was discharged from further liability and action in the matter of said estate, the expenses and charges of administration having been fully paid and discharged by Pierce county. The court also on that day made and entered of record a decree of distribution of said estate, in which it is stated and set forth that there were no heirs living, and that decedent left no wife or kindred, and “that the said estate and the whole thereof be and is hereby declared escheated to the Territory of Washington for the support of common schools in Pierce county. ” Upon this judgment and decree of the probate court, appellant bases its claim of title to the land described in the complaint.\nThe only law in our statutes, on the subject of escheats, is contained in § 3302, sub. 8 of the code, which is as follows : “If the decedent leaves no husband, wife or kindred, the estate escheats to the territory for the support of common schools in the county in which the decedent resided during his lifetime or where the estate may be situated.”\nIn order, therefore, to recover in this action, appellant must allege and prove that Charles Gilbert was the owner of the land at the time of his death, and that he left no wife or kindred. To prove ownership in Gilbert, plaintiff introduced in evidence a deed to him purporting upon its face to have been made by one Matthews as attorney in fact of Gilbert’s grantor; but no power or authority for so doing was shown, and no proof made that Gilbert ever went into possession under the deed. The deed was, therefore, not evidence of title in Gilbert, and unless there is further evidence in the case of Gilbert’s title, the court below did not err in finding that he was not the owner of the land in controversy at the time of his death. Denn v. Reid, 10 Pet. 524, 530; Videau v. Griffin, 21 Cal. 389; Hager v. Spect, 52 Cal. 579; Smith v. Lawrence, 12 Mich. 431; Wearin v. Munson, 62 Iowa, 466 (17 N. W. Rep. 746).\nThere is no direct allegation in the complaint that Charles Gilbert died leaving no wife or kindred, but the decree of the probate court of Pierce county so stating is therein set forth. And it is alleged that appellant, by virtue of this decree, became the owner of the land now in dispute. Whether this be true or not will depend upon the validity of the decree itself.\nAppellees contend that it is not valid or binding upon them, in any manner whatever, in this action. They claim that the court had no jurisdiction or authority to render it. And they insist that the probate court of King county had exclusive jurisdiction of Gilbert’s estate by prioi’ity of proceedings therein, and that the probate court of Pierce county wrongfully and unlawfully assumed to act in the matter. \"We think the objection is a valid one, and must be sustained. Where the estate of the deceased is in more than one county, he having died out of the territory, our statute expressly provides that the probate court of the county in which application is first made for letters of administration shall have exclusive jurisdiction of the settlement of the estate. Code Wash. T., § 1341; Estate of Scott, 15 Cal. 220; Beckett v. Selover, 7 Cal. 215, 236; Holyoke v. Haskins, 5 Pick. 20; Wells on Jurisdiction of Courts, § 156.\nThis being decisive of the case, we need not stop to consider minor questions raised in the briefs, and discussed by the respective counsel.\nWhether appellees have any title to the disputed premises we will not undertake to say. But we will here state that we are of the opinion that if the territory is the owner of the land, the title vested in it immediately on the death of Gilbert, without the aid or intervention of the probate court. See 6 Am. and Eng. Ency. of Law, 856-7, and cases cited; Com. v. Hite, 29 Am. Dec. 235, notes. And in that case it can recover possession of the land, like any other owner, by an appropi’iate action in the proper court.\nThe judgment of the court below, dismissing plaintiff’s complaint, is affirmed.\nStiles, DunbaR and Scott, JJ., concur.\nHoyt, J., not sitting.",
+        "type": "majority",
+        "author": "Andees, C. J."
+      }
+    ],
+    "attorneys": [
+      "Fremont Campbell, Prosecuting Attorney, and E. G. Kreider, for The Territory.",
+      "Judson, Sharpstein & Sullivan, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 611.\nDecided March 3, 1890. ]\nThe Territory of Washington v. Joseph Klee and Joseph Miller.\nESCHEATS — PROBATE JURISDICTION — DEED BY ATTORNEY IN PACT • — EVIDENCE OP TITLE.\nA deed purporting to be made by the attorney in fact of the grantor is no evidence of the grantee’s title, unless it is also shown, that the attorney in fact had authority to make the deed, or that the grantee went into possession under the deed.\nA decree of one probate court escheating property to the territory for the support of public schools, because the owner died intestate, leaving no kindred or wife, is void, where the probate court of another county has already granted letters of administration of the estate, the decedent having been a non-resident, and having died outside of the territory, leaving property in both counties.\nWhere the owner of lands dies intestate, leaving no husband or wife, or kindred, the lands escheat to the state, under § 3302, Code Wash. T., and the title vests immediately in the state on the death of the owner, without the aid or the intervention of the probate court.\nAppeal from District Court, Pierce County.\nThe facts are fully stated in the opinion.\nFremont Campbell, Prosecuting Attorney, and E. G. Kreider, for The Territory.\nIt is admitted by the pleadings and confirmed in the' findings of the court, that Charles Gilbert died intestate, and there being no heirs to said estate, the property es-cheated instanter on the death of said Gilbert to the Territory of Washington. 4 Kent Com. 424; Sands v. Lynd-ham, 27 Gratt. 295 (21 Am. Rep. 348); Montgomery v. Dorian, 7 N. H. 475; Puckett v. State, 1 Sneed, 355; Ru-beck v. Gardner, 7 Watts (Pa.) 455; White v. White, 2 Mete. (Ky.) 85; Den v. O'Hanlin, 21N. J. L. 582; O'Han-lin v. Den, 20 N. J. L. 31; Golgan v. McKeon, 24 N. J. L„ 567; Farrar v. Dean, 24 Miss., 16; Crane v. Reeder, 21 Mich. 24; Holliman v. Peebles, 1 Tex. 673; Fairfax v. Hunter's Lessee, 7 Oranch, 603; McOaughal v. Ryan, 27 Barb. 376; Johnston v. Spicer, 13 N. E. Rep. 753.\nThe fact that Pierce county and the Territory of Washington assessed said property is not a waiver of the right of the territory to assert title by escheat. Reed v. State, 74 Ind. 252.\nJudson, Sharpstein & Sullivan, for appellees.\nIt is well settled that the jurisdiction of a court of equity to quiet the title to land was exercised only when the bill showed that the complainant was in possession of the land. Frost v. Spitley, 121 U. S. 552; Gage v. Abbott, 99 Ill. 366; Smith v. Wingard, 13 Pac. Rep. 717.\nIn any proceeding, whether it be inquest of office, information , ejectment, or action to quiet title, the plaintiff claiming an escheat must allege and prove seisin, intestacy and want of heirs, and failing to prove either one of these allegations becomes nonsuit. People v. Gutting, 3 Johns. 1; Hammond v. Inloes, 4 Md. 138; University v. Harrison, 90 N. 0. 385; Gatham v. State, 2 Head (Tenn.), 553; Crawford v. Commonwealth, 1 \"Watts (Pa.), 480. The burden of proof is on the party claiming an escheat to prove that the deceased died leaving no heirs. University v. Harrison, 90 N. C. 385; Wiederanders v. State, 64 Tex. 133; Bamsey’s Appeal, 2 Watts (Pa.), 228; Hughes v. State, 41 Tex. 10.\nA deed of lands is no evidence of title in the grantor where he is not otherwise connected with the title, or shown to have ever had possession. Smith v. Lawrence, 12 Mich. 431; Farmer's, etc., Bank v. Bronson, 13 Mich\" 361; Wearin v. Munson, 62 Iowa, 466.\nA deed by an attorney in fact must be accompanied with the power. Abb. Trial Ev. 696; JDenn v. Reid, 10 Pet» (U. S.) 524; Videau v. Griffin, 21 Cal. 389; Hager v. Sped, 53 Cal. 579.\nBut one probate court can have jurisdiction of an estate. Beckett v. Selover, 7 Cal. 215, 236; Grande v. Chaves, 15 Tex. 551; Holyoke v. Haskins, 5 Pick. 20; Wells on Jurisdiction of Courts, \\ 156. The probate court first acquiring jurisdiction not only cannot be divested of it, but it cannot divest itself of jurisdiction and confer it on another probate court. Code Wash. T., § 1341; Estate of Scott, 15 Cal. 220."
+  },
+  "file_name": "0183-01",
+  "first_page_order": 211,
+  "last_page_order": 216
+}

@@ -1,0 +1,82 @@
+{
+  "id": 8530622,
+  "name": "Frank H. Wilkin and T. T. Wilson v. The Ellensburgh Water Company",
+  "name_abbreviation": "Wilkin v. Ellensburgh Water Co.",
+  "decision_date": "1890-05-19",
+  "docket_number": "No. 25",
+  "first_page": "236",
+  "last_page": "239",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 236"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "15 Wend. 87",
+      "category": "reporters:state",
+      "reporter": "Wend.",
+      "case_ids": [
+        2018899
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wend/15/0087-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 357,
+    "char_count": 6361,
+    "ocr_confidence": 0.492,
+    "pagerank": {
+      "raw": 1.4640573601676674e-07,
+      "percentile": 0.6579130675186082
+    },
+    "sha256": "c49cc5a088dcd950bbd9ffe66e7ad21e3d0ffe304ea799a43a442140b70815f6",
+    "simhash": "1:706560dbda8ddcca",
+    "word_count": 1098
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Stiles, Scott and Hoyt, JJ., concur.",
+      "Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "Frank H. Wilkin and T. T. Wilson v. The Ellensburgh Water Company."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nAnders, C. J.\nAt the time of the commencement of this action Frank H. Wilkin and Thomas T. Wilson (plaintiffs below) were copartners doing business under the firm name of Wilkin & Wilson, and defendant in error was a corporation duly organized under the laws of the then Territory of Washington. On the 14th day of October, 1886, plaintiffs and defendant entered into the following agreement in writing:\n“ Know all men by these presents, that the Ellensburgh Water Company has this day let unto E. H. Wilkin and T. T. Wilson a contract to construct certain portions of a ditch for said company as follows: Commencing at station forty-three and running to station seventy-seven; again commencing at station ninety-four and running to station, ninety-eight; again commencing at station three hundred and ninety-four and running to station four hundred and forty-eight; again commencing at station one hundred and sixty-six and running to station one hundred and eighty-four; again commencing east of the tunnel and constructing one mile between that and the Nanum Creek; again commencing east of McCausland’s place and constructing the ditch to its termination. All ditch above the tunnel to be twelve feet wide on the bottom and fifteen feet wide at the top (or thirty inches above grade) and thirty inches deep; and all east of the tunnel to be eight feet wide on the bottom and eleven feet wide at the top and thirty inches deep; all of the ditch to be built according to the regular survéyed grade. All earth or ground excavated to be placed on the lower side of the ditch, not nearer than one foot from edge of ditch, and all fills on lower side of ditch to be two feet higher than the usual bank, and in no instance is the bank on the lower side of the ditch to be cut down lower than thirty inches above the bottom of the ditch. Work to be commenced on that portion of the ditch above the tunnel immediately and be finished by the first day of June, A. D. 1887, . . . and balance on east to be finished by June 1, 1888.\nIn consideration of the said E. H. Wilkin and T. T. Wilson performing the agreements and constructing said ditch, as above specified, the said Ellensburgh Water Company agree to pay E. H. Wilkin and T. T. Wilson, or their assigns, sixteen cents per cubic yard of earth or gravel necessarily moved in constructing all of that portion of the clitcb west or above the tunnel specified in the agreement, except that portion between stations one hundred and sivty-six to one hundred and eighty-four inclusive, -which last amount is to be paid for at the rate of eighteen cents per cubic yard necessarily moved. On that portion of the contract west of the tunnel the company are to make measurements and estimates every thirty days (while the work is being done) and make payments in cash for the work as fast as accepted. That portion of the contract east of the tunnel to be paid for in stock of the company at par at the rate of ten cents per cubic yard of earth and sixteen cents for gravel and rock necessarily moved in constructing said portion of the ditch whenever each contract is completed.”\nIt was conceded, upon the argument, that plaintiff constructed the ditch according to the terms of the contract, and that defendant had paid them on account thereof an amount equal to the contract price as specified. But plaintiffs in error contend that in prosecuting the work they encountered a large amount of “cement gravel” or hard pan, between stations one hundred and sixty-six and one hundred and eighty-four, as well as at a place called the Abbott Baneh, and that “cement gravel” was not contemplated by the parties to the contract or the price to be paid for removing it specified in the agreement, and that, therefore, they are entitled to recover what it was reasonably worth to excavate it regardless of the terms of the contract as to price. We will here state that plaintiffs in error, on the argument, waived all claim to recover extra compensation for work done at points other than between stations one hundred and sixty-six and one hundred and eighty-four inclusive. It appears that at the time plaintiffs entered into the contract with defendant they knew, or might have known, that the work between the stations last mentioned would be more difficult to perform than elsewhere. They must be presumed to have known it, for they asked, and defendant agreed to pay, a higher price for that particular portion than for the remainder. They also knew that one Palme-tier bad previously undertaken the work but had abandoned it. We cannot, therefore,, say that excavating “ cement gravel” was not contemplated by the parties to the contract, or that plaintiffs are entitled to recover compensation for removing it beyond the price specified. On the contrary, we are of the opinion that the contract price must be the measure of plaintiffs’ compensation. Plaintiffs may have made a bad bargain, but, if so, it is their misfortune, and they cap be afforded no relief in this action. See 1 Redf. Railways, 417; Delaware & Hudson Canal Co. v. Dubois, 15 Wend. 87; Sherman v. Mayor of New York, 1 Comst. 316.\nSeveral errors are assigned and relied on by the learned counsel for plaintiffs in error as grounds of reversal of the judgment of the court below, but, as we are clearly of the opinion that the judgment was right, the errors, if any, were without prejudice to plaintiffs.\nThe judgment of the court below is affirmed.\nStiles, Scott and Hoyt, JJ., concur.\nDunbar, J., not sitting.",
+        "type": "majority",
+        "author": "Anders, C. J."
+      }
+    ],
+    "attorneys": [
+      "Parsons, Cadwell & Bausman, for plaintiffs in error.",
+      "D. Gaby, and Turner, Forster & Turner, for defendant in error."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 25.\nDecided May 19, 1890.]\nFrank H. Wilkin and T. T. Wilson v. The Ellensburgh Water Company.\nCONSTRUCTION OR CONTRACT — EXTRA COMPENSATION.\nWhere a contract for the construction of a ditch provided for the payment of eighteen cents per cubic yard for the removal of earth and gravel between certain points, the fact that plaintiff, in excavating between those points, encountered a large amount of “ cement gravel,” or hard pan, will not entitle him to recover more than the contract price, on the ground that the removal of cement gravel was not contemplated by the parties to the contract.\nError to District Court, Kittitas County.\nThe facts are fully stated in the opinion.\nParsons, Cadwell & Bausman, for plaintiffs in error.\nD. Gaby, and Turner, Forster & Turner, for defendant in error."
+  },
+  "file_name": "0236-01",
+  "first_page_order": 264,
+  "last_page_order": 267
+}

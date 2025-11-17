@@ -1,0 +1,92 @@
+{
+  "id": 8530667,
+  "name": "Edward E. Hickman v. Ellen A. Hickman",
+  "name_abbreviation": "Hickman v. Hickman",
+  "decision_date": "1890-05-28",
+  "docket_number": "No. 54",
+  "first_page": "257",
+  "last_page": "259",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 257"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "125 U. S. 190",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3528239
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/125/0190-01"
+      ]
+    },
+    {
+      "cite": "2 Wash. T. 3",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        1826013
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-terr/2/0003-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 200,
+    "char_count": 2724,
+    "ocr_confidence": 0.472,
+    "pagerank": {
+      "raw": 4.03580807328026e-08,
+      "percentile": 0.20564751072359816
+    },
+    "sha256": "ca5ddcaf79ebed405fdfbffe3ad9871108cf0718df6b51e7df8b5aaf2438df11",
+    "simhash": "1:f64ef094aa9badd6",
+    "word_count": 449
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Hoyt, Dunbar and Stiles, JJ., concur."
+    ],
+    "parties": [
+      "Edward E. Hickman v. Ellen A. Hickman."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nSoott, J.\nAppellant brought this suit in the superior court of Jefferson county to obtain a divorce, upon the ground of incurable chronic mania or dementia of the defendant, existing for more than ten years prior to the commencement of the action. The defendant, by her guardian ad litem, interposed a general demurrer to the complaint.\nThe sole question presented to us in the case is, as to the validity of the act of the territorial legislature approved December 22d, 1885, making such incurable chronic mania or dementia one of the grounds upon which divorces might be granted, where the affliction had existed for ten years or more. The judge of the superior court before whom the cause was tried held that the act was contrary to public policy, and was, therefore, unconstitutional. No other objection was urged here, nor is there any apparent defect in the act; however it may be regarded as a measure of public policy, the power of our territorial egislature, under the organic act, extended to all rightful subjects of legislation. The reasons for which divorces might be granted have always been recognized as one of them, under our system of government. In fact, our territorial supreme court held that the legislature could itself grant a divorce by a special act; Maynard v. Valentine, 2 Wash. T. 3; and this was subsequently affirmed by the supreme court of the United States. Maynard v. Hill, 125 U. S. 190. It follows that the legislature could authorize the granting of divorces by the courts, for any causes that the legislature deemed sufficient, and whether the same should be due to misfortune or misbehavior, could not affect the validity of such laws.\nThe judgment of the lower court is reversed.\nAnders, C. J., and Hoyt, Dunbar and Stiles, JJ., concur.",
+        "type": "majority",
+        "author": "Soott, J."
+      }
+    ],
+    "attorneys": [
+      "Hays & Plumley, for appellant."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 54.\nDecided May 28, 1890.]\nEdward E. Hickman v. Ellen A. Hickman.\nDIVORCE — CHRONIC DEMENTIA-CONSTITUTIONAL DAW.\nUnder the organic act providing that the legislative power of every territory shall extend to all rightful subjects of legislation, an act of the legislature of Washington Territory, making incurable chronic mania or dementia existing for ten years or more a ground of divorce, is valid and within the power of the territorial legislature.\nAppeal from Superior Qourt, Jefferson County.\nAction brought in the superior court of Jefferson county for divorce upon the ground of incurable chronic mania'or dementia of the defendant, existing for more than ten years prior to the commencement of the action. There was a general demurrer to the complaint interposed by defendant. An order was entered sustaining the demurrer, from which order plaintiff appealed.\nHays & Plumley, for appellant."
+  },
+  "file_name": "0257-01",
+  "first_page_order": 285,
+  "last_page_order": 287
+}

@@ -1,0 +1,159 @@
+{
+  "id": 8530459,
+  "name": "J. Wilson Paxton v. Arthur Daniell",
+  "name_abbreviation": "Paxton v. Daniell",
+  "decision_date": "1890-01-24",
+  "docket_number": "No. 21",
+  "first_page": "19",
+  "last_page": "22",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 19"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "64 Cal. 530",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "64 Cal. 231",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "39 Cal. 441",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "44 Cal. 860",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "101 N. Y. 487",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        2201486
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ny/101/0487-01"
+      ]
+    },
+    {
+      "cite": "110 U. S. 555",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "98 U. S. 476",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11271
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/98/0476-01"
+      ]
+    },
+    {
+      "cite": "95 U. S. 714",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3383405
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/95/0714-01"
+      ]
+    },
+    {
+      "cite": "98 U. S. 476",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        11271
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/98/0476-01"
+      ]
+    },
+    {
+      "cite": "95 U. S. 714",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        3383405
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/95/0714-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 320,
+    "char_count": 4627,
+    "ocr_confidence": 0.498,
+    "pagerank": {
+      "raw": 4.03580807328026e-08,
+      "percentile": 0.2056424911259305
+    },
+    "sha256": "d5d5eab09728071b21b83b3721f83cbb4a879e3ede6c09099cb3c2dae1133f67",
+    "simhash": "1:d8e96f70acf69c8b",
+    "word_count": 810
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Stiles, Scott and Hoyt, JJ., concur."
+    ],
+    "parties": [
+      "J. Wilson Paxton v. Arthur Daniell."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nDunbar, J.\nIn this case the essential question to be considered, and the one on which the case hinges, is the validity of a judgment rendered against a non-resident defendant, by the publication of a summons where no property of the defendant is brought under the control of the court.\nIt is not shown by the record in this case that any attachment had been served upon the property of the defendant or had been issued in the case. In fact, it is admitted by the argument that no property has been brought under the control of the court.\nStatutes providing the mode for acquiring jurisdiction of a defendant by publication of a summons, being in derogation of the common law, must be strictly followed in any case in order to give the court j urisdiction over the person of the defendant. And we are of the opinion that the law is well settled that such statutes are not effective excepting where the action is for the purpose of affecting the status of the defendant; and that the tribunals of a state have no authority to adjudicate upon the obligations of non-residents where they have no property within its limits; and that a judgment rendered against non-residents, without personal service of process upon them, or their voluntary appearance, where the suit is merely in personam, is void. Pennoyer v. Neff, 95 U. S. 714; Harkness v. Hyde 98 U. S. 476; 3 Estee Pl. 9.\nThe case at bar seems to ns, as far as the record discloses, to fall within this rule. We do not think that the appearance made by the defendant in the court below was such an appearance as would waive any jurisdictional rights, and that it must be held to be a special appearance for the purpose of making a motion that he was entitled under the law to make. It therefore follows that the judgment of the court below must be reversed, and this cause is remanded to the court below for action in accord! anee with this decision.\nAnders, C. J., and Stiles, Scott and Hoyt, JJ., concur.",
+        "type": "majority",
+        "author": "Dunbar, J."
+      }
+    ],
+    "attorneys": [
+      "Carroll, Coiner & Davis, for appellant.",
+      "R. F. Hensill, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 21.\nDecided January 24, 1890.]\nJ. Wilson Paxton v. Arthur Daniell.\nPROCESS — SERVICE BY PUBLICATION— JURISDICTION OVER NON - BESIDENTS.\nA judgment rendered against a non-resident defendant, no property of the defendant having been brought under the control of the court, without personal service upon him, or his voluntary appearance, is void.\nA special appearance by a non-resident defendant, for the purpose of making a motion to set aside the judgment and default entered against him, does not waive any jurisdictional rights.\nAppeal from District Gourt, Pierce County.\nAction by appellee on promissory note against Joseph E. Shaw, and appellant herein as guarantor. December 18, 1888, appellee filed with the clerk of the district court his affidavit that appellant had departed from \"Washington Territory, and could not be found therein. Summons was duly issued and published, and thereafter a default was entered against appellant, and judgment thereon was filed upon the 9th day of March, 1889. On the 12th day of March, 1889, appellant made, through his attorneys, a special appearance, and moved the court to set aside the judgment against him, for the reason that he had never been served with process, and that said default and judgment were rendered against him contrary to law. Said motion was conditionally allowed by the court, the condition being that defendant Paxton answer upon the merits of said case within ten days, to which defendant excepted, and now brings this appeal.\nCarroll, Coiner & Davis, for appellant.\nJurisdiction of the person of the defendant can only be obtained in a civil action by service of process on his person within the district where the suit is instituted, and process from the tribunals of one state cannot run into another state and summon a party to respond to proceedings against him in such tribunals. There can be no jurisdiction in a court of a territory to render a personal judgment against any one upon service made outside its limits. Chaffee v. Hayward, 20 How. U. S. 208; 'Poland v. Sprague, 12 Pet. U. S. 200; Pennoyer v. Heff, 95 U. S. 714; Harhness v. Hyde, 98 U. S. 476.\nR. F. Hensill, for appellee.\nThe courts of a state will give effect to the service made as directed by its statutes. The service by publication, as in the present instance, is valid. Hart v. Sansom,' 110 U. S. 555; Kennedy v. Neio York Life Ins. Co., 101 N. Y. 487; McGauley v. Fulton, 44 Cal. 860; Eitel v. Foster, 39 Cal. 441; Barbaries v. Gregory, 64 Cal. 231; Emerie v. Alvarado, 64 Cal. 530; Mutual Life Ins. Go. v. Pinner, 10 Atl. Eep. 184; Palmer v. McCormick, 30 Fed. Eep. 15."
+  },
+  "file_name": "0019-01",
+  "first_page_order": 47,
+  "last_page_order": 50
+}

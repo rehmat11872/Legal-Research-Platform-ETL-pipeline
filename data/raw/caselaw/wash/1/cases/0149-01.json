@@ -1,0 +1,345 @@
+{
+  "id": 8530548,
+  "name": "John F. Sheehan v. H. E. Levy",
+  "name_abbreviation": "Sheehan v. Levy",
+  "decision_date": "1890-02-27",
+  "docket_number": "No. 27",
+  "first_page": "149",
+  "last_page": "155",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 149"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "24 Barb. 278",
+      "category": "reporters:state",
+      "reporter": "Barb.",
+      "case_ids": [
+        4993013
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/barb/24/0278-01"
+      ]
+    },
+    {
+      "cite": "18 Barb. 56",
+      "category": "reporters:state",
+      "reporter": "Barb.",
+      "case_ids": [
+        1939721
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/barb/18/0056-01"
+      ]
+    },
+    {
+      "cite": "6 Hill, 550",
+      "category": "reporters:state",
+      "reporter": "Hill,",
+      "opinion_index": -1
+    },
+    {
+      "cite": "1 Hill, 275",
+      "category": "reporters:state",
+      "reporter": "Hill,",
+      "opinion_index": -1
+    },
+    {
+      "cite": "20 Tex. 751",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "9 Pick. 308",
+      "category": "reporters:state",
+      "reporter": "Pick.",
+      "case_ids": [
+        2058452
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mass/26/0313-01"
+      ]
+    },
+    {
+      "cite": "37 La. Ann. 182",
+      "category": "reporters:state",
+      "reporter": "La. Ann.",
+      "case_ids": [
+        2598393
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/la-ann/37/0182-01"
+      ]
+    },
+    {
+      "cite": "56 Cal. 217",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2270326
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/56/0217-01"
+      ]
+    },
+    {
+      "cite": "47 N. J. L. 493",
+      "category": "reporters:state",
+      "reporter": "N.J.L.",
+      "case_ids": [
+        330185
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/njl/47/0493-01"
+      ]
+    },
+    {
+      "cite": "27 Conn. 538",
+      "category": "reporters:state",
+      "reporter": "Conn.",
+      "case_ids": [
+        526500
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/conn/27/0538-01"
+      ]
+    },
+    {
+      "cite": "67 Cal. 406",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2228868
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/67/0406-01"
+      ]
+    },
+    {
+      "cite": "32 Cal. 206",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "20 Cal. 56",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2281299
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/20/0056-01"
+      ]
+    },
+    {
+      "cite": "18 Cal. 372",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2300949
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/18/0372-01"
+      ]
+    },
+    {
+      "cite": "18 Cal. 315",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2301011
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/18/0315-01"
+      ]
+    },
+    {
+      "cite": "16 Kan. 209",
+      "category": "reporters:state",
+      "reporter": "Kan.",
+      "case_ids": [
+        58756
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/kan/16/0209-01"
+      ]
+    },
+    {
+      "cite": "49 N. Y. 803",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "46 Mo. 140",
+      "category": "reporters:state",
+      "reporter": "Mo.",
+      "case_ids": [
+        8850952
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mo/46/0140-01"
+      ]
+    },
+    {
+      "cite": "19 Fla. 42",
+      "category": "reporters:state",
+      "reporter": "Fla.",
+      "case_ids": [
+        568704
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/fla/19/0042-01"
+      ]
+    },
+    {
+      "cite": "31 Ark. 286",
+      "category": "reporters:state",
+      "reporter": "Ark.",
+      "case_ids": [
+        1879241
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ark/31/0286-01"
+      ]
+    },
+    {
+      "cite": "29 Fed. Rep. 757",
+      "category": "reporters:federal",
+      "reporter": "F.",
+      "case_ids": [
+        3767496
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/f/29/0757-01"
+      ]
+    },
+    {
+      "cite": "27 Kan. 437",
+      "category": "reporters:state",
+      "reporter": "Kan.",
+      "case_ids": [
+        611134
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/kan/27/0437-01"
+      ]
+    },
+    {
+      "cite": "28 Kan. 810",
+      "category": "reporters:state",
+      "reporter": "Kan.",
+      "case_ids": [
+        593197
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/kan/28/0810-01"
+      ]
+    },
+    {
+      "cite": "20 Pac. Rep. 578",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "6 Hill, 550",
+      "category": "reporters:state",
+      "reporter": "Hill,",
+      "opinion_index": 0
+    },
+    {
+      "cite": "20 Tex. 751",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "56 Cal. 217",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2270326
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/56/0217-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 685,
+    "char_count": 13853,
+    "ocr_confidence": 0.51,
+    "pagerank": {
+      "raw": 1.8971489427787746e-07,
+      "percentile": 0.729773820790324
+    },
+    "sha256": "47bff3f746f3fb901efa0df0c707497a877c97a4214acbd746169ae55d1f8203",
+    "simhash": "1:a3e1e6248388c22c",
+    "word_count": 2452
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Hoyt, Scott, and Dunbar, JJ., concur."
+    ],
+    "parties": [
+      "John F. Sheehan v. H. E. Levy."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nStiles, J.\nThe appellee brought suit against the appellant, the sheriff o# Jefferson county, to recover damages for the unlawful taking of certain personal property.from his possession, under the following circumstances: On the 5th day. of November, 1887, one Eostein was the owner of certain goods, the stock in trade of a store kept by him, and on that day, being indebted to appellee in the sum of $1,118, he executed and delivered to appellee an instrument reciting the indebtedness, and authorizing appellee to take possession of the goods and sell them as expeditiously as possible, without sacrifice, and to apply the proceeds, after deducting the expenses of making sale, to the payment of the debt. As soon as the debt was paid the instrument was to be void. The property was forthwith delivered to the appellee, who commenced to dispose of it in accordance with the terms of the instrument. The sheriff had knowledge of this arrangement, but on the 7th day of November he seized the goods and took them from the possession of the appellee under certain attachments issued at the suit of other creditors of Eostein. Subsequently he sold the goods, and they were scattered and lost to the appellee. This action followed, and resultedin a judgment for appellee for the amount of his debt, interest and certain expenses. The sheriff appeals.\nAppellee moved to dismiss the appeal, for the reason that the appellant’s brief ivas not served twenty days before the term, inadvertently failing to note that the legislature had changed the first sitting of this court from January 6th to January 13th. A second motion was made to strike appellant’s brief, for the reason that it did not contain the pleadings and abstract of the case, as required by rule 8. Appellant argued that the rules of the territorial supreme court were not in force as rules of this court, apparently notbeingaware that, at pur first session, November 18th, 1889, we adopted those rules as the rules of this court. But, inasmuch as the matter omitted was required purely for the convenient reference and information of the court, the motion is directed entirely to its discretion, and we do not deem it best to follow the course suggested. We desire to remark in this connection, however, that appellant’s argument that because the transcript in this case is not voluminous, and the evidence is contained in a commendably terse agreed statement of facts, there is no substantial reason for printing the pleadings and statement in the brief, is not a good one, even in the absence of a rule.\nThe complaint alleged: “That for a long time prior to the 5th day of November, 1887, one L. Rostein was indebted to this plaintiff in the sum of $1,118, and was the owner of a stock of goods, wares and merchandise, situated in the city of Port Townsend, Washington Territory, of the value of $2,000 and upwards;” and there was no other allegation of the value of the goods. Appellant maintains that for the failure to allege the value at the time of the taking, November 7th, it must be held that the complaint was insufficient; but it seems that the nature of the action was misconstrued by counsel for appellant, who assume to treat it as an action for the value of the goods, whereas it is clearly one upon the tort of the officer. In the latter case, although the value of the goods at the time of their taking limits the amount of the mortgagee’s recovery, where no elements of special damage are pleaded, it is not necessary to plead the value. The damages are here alleged to have been $2,000, and we think that sufficient. The defendant denied the damage and the amount thereof; and that was the material issue. This was not a statutory chattel mortgage, such as is contemplated by chapter 141 of the code, although the mortgagee caused it to be recorded. Here the possession was forthwith delivered to the mortgagee, and the instrument contained a provision that the mortgagee might sell the goods at private sale. Although the appellant assails this method of taking security, we can see no objection to it, eveD under our statute. In the absence of fraud, the parties can make such agreement as they see fit. No fraud is'alleged in this case, and the mortgagee was clearly entitled to the undisturbed possession of the goods, for disposal according to the terms of the contract, subject to a strict accounting for the proceeds by the mortgagee. Marsh v. Wade, 20 Pac. Rep. 578; Reynolds v. Thomas, 28 Kan. 810; Denny v. Van Dusen, 27 Kan. 437; Jones on Chattel Mortgages, 775a. We are not here called upon to decide whether or not the interest of the mortgagor could be reached by creditors of the mortgagor until after the mortgage debt was paid; the officer took the goods and treated them as though the appellee had no right whatever to the goods or their proceeds, although, as the evidence shows, he had full knowledge of the mortgage and the possession of the appellee. He afterwards sold and scattered them beyond recall; and he now claims that the sum which he derived from their sale is, at most, the measure of appellee’s damage. Neither chapter 141, nor the attachment law of 1886, in our judgment, bears any such construction. Chapter 141 contemplates that the possession of the mortgaged property by the mortgagor gives the officer acting at the instance of other creditors, the right to take the property from his possession and sell it subject to the lien of the mortgage, to any purchaser, and this includes the right to deliver the possession to the purchaser. But in doing this, he cannot sell so as to render it impossible for the mortgagee to follow the property into the hands of the purchaser. Certainly the mortgagee in possession is in no worse position than the mortgagee who leaves the mortgaged property in the hands of the mortgagor. We hold that in this case, in the absence of any allegation of special damage, the appellee was entitled to recover the amount of his debt and interest thereon, not exceeding the value of the goods at the time of their taking.\nCertain cases were cited by appellee to the point that he was entitled to his debt and interest without regard to the. value of the goods, but they do not maintain the position assumed. In Norris v. McCanna, 29 Fed. Rep. 757, the court said: “No question was raised but that the value of the goods exceeded plaintiff’s debt, ” from which we presume that there had been a finding as to the value. In Wood v. Franks, 56 Cal. 217, the controlling statute (Civil Code, § 2969) provided thus: “Before the property is so taken (by a sheriff taking mortgaged personal property), the officer must pay or tender to the mortgagee the amount of the mortgage debt and interest,” etc., and the court held that an officer who took mortgaged property without such tender assumed the payment of the debt. But we have no such statute.\nAppellee also maintains that if he is not entitled to his debt and interest, without regard to the value of the mortgaged property, the burden is upon the officer to show the property taken to be of less value than the amount of the debt and interest; and cites Smith v. Tooke, 20 Tex. 751; Pardee v. Robertson, 6 Hill, 550, and other cases in support. But an examination of those cases shows that they were actions against officers for their failure to make return of executions wherein the gravamen of the controversy was the failure of duty on the part of the officer, which is not in any sense parallel to the case at bar; and we can not agree to the proposition. In all cases where damage results from neglect of official duty on the part of an officer, there are many presumptions justly indulged against him; but here the defendant is not sued as an officer at all, much less upon any alleged neglect; nor should we know him as an officer, but for his answer, wherein he endeavors to excuse his act because he was an officer, acting under lawful process.\nThus far the better of this appeal is with the appellee, and we should have been content to affirm with a slight modification, were it not that the cause comes to us weighted with another objection which we deem so vital as to necessitate a reversal and new trial. The parties desiring a trial by the court without a jury or the actual presence of witnesses, agreed upon and filed a statement of facts and submitted the ease upon it. From the statement the court found the facts, and both statement and findings are in the record; and one of appellant’s assignments of error is, that neither in the statement nor in the findings is there any reference whatever to the value of the goods seized by the officer. It is a fact that there is no evidence, and therefore no finding of this value,which, under our view of the case, as hereinbefore stated, was necessary to support the judgment. Under chapter 17 of the code the findings of the court stand as a verdict, and must be equally supported by testimony. . Had this case been tried by a jury upon the agreed statement, and a charge that the appellee was entitled to a verdict for his debt and interest, not exceeding the value of the goods, their verdict for any amount would have been set aside, since they would have had no basis at all for their findings.\nThe judgment also included $46 expenses found to have been incurred by the appellee for the rent of the building in which the goods were kept by him. This should not have been so included, as it was an item of special damage, which, although recoverable, was not alleged in the complaint.\nThe judgment is reversed, and a new trial ordered, with costs to the appellant, not including the expense for his defective brief.\nAnders, C. J., and Hoyt, Scott, and Dunbar, JJ., concur.",
+        "type": "majority",
+        "author": "Stiles, J."
+      }
+    ],
+    "attorneys": [
+      "Smith & Hastings, and C. H. Gest, for appellant.",
+      "Thomas Burke, and T. N. Haller, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 27.\nDecided February 27, 1890.]\nJohn F. Sheehan v. H. E. Levy.\nCHATTEL MORTGAGE —ILLEGAL SEIZURE — DAMAGES —PRACTICE.\nWhere a debtor mortgaged his stock of goods to a creditor, and gave him possession with authority to sell as expeditiously as possible, without sacrifice, and apply the proceeds to the payment of the debt; and the sheriff, with knowledge of this arrangement, seized the goods under attachments of other creditors of the mortgagor, and sold and scattered the goods so that they were lost to plaintiff: Reid, that in the absence of any allegation of special damage, the mortgagee was entitled to recover of.the sheriff the amount of his debt, and interest thereon, not exceeding the value of the goods at the time of the taking.\nIn an action against a sheriff for wrongfully seizing and selling goods mortgaged to secure an indebtedness, it is not necessary to plead their value at the time of taking, where no elements of special damage are alleged; but, in order to support a judgment in such case for the amount of the debt, there must be evidence as to the value of the goods seized.\nWhere, under a chattel mortgage, possession of the mortgaged goods is delivered to the mortgagee with power to sell them at private sale, the mortgagee is, in the absence of fraud, entitled to the undisturbed possession of the goods for disposal according to the terms of the contract, subject to a strict accounting for the proceeds, although the chattel mortgage may not be in the statutory form.\nAn item of special damage, which, though recoverable, was not alleged in the complaint, cannot be included in the judgment.\nIt is within the discretion of the court to grant or refuse a motion to strike appellant’s brief, for the reason that it does not contain the pleadings and an abstract of the case, as required by the rules of the supreme court, as such matter is required purely for the convenient reference and information of the court.\nAppeal from District Court, Jefferson County.\nThe facts are fully stated in the opinion.\nSmith & Hastings, and C. H. Gest, for appellant.\nThe general rule as to the measure of damages in an action for conversion is the value of the property at tbe time of its conversion, with interest. Jefferson v. Hale, 31 Ark. 286; Skinner v. Finney, 19 Fla. 42; Coffey v. National Bank, 46 Mo. 140; McCormick v. Railroad Co., 49 N. Y. 803; Shepard v. Pratt, 16 Kan. 209.\nThe measure of damages in trespass against sheriff for goods wrongfully obtained is the value of said goods at time of wrongful taking. 12 Oal. 457; Nightingale v. Scannell, 18 Cal. 315; Crowell v. Gilmore, 18 Cal. 372; 20 Cal. 56; Story v. Robinson, 32 Cal. 206; Empire Gold Mining Co. v. Bonanza Gold Mining Co., 67 Cal. 406.\nThomas Burke, and T. N. Haller, for appellee.\nThe mortgagee in possession of mortgaged property has tbe right of possession against the whole world, and can not be deprived of that possession until the debt for which the mortgage is executed has been satisfied. Howe v. Keller, 27 Conn. 538; Marsh v. Wade, 20 Pac. Hep. 578.\nIf the value of the goods taken by the defendant sheriff had not been stated anywhere in the complaint, the evi-dentiary stipulation or the findings of the judge, the defendant would still be liable to the mortgagee for the amount of the mortgage debt, with interest. Norris v. McCanna, 29 Fed. Eep. 757; Fox v. Oronan, 47 N. J. L. 493 (S. C. 4 Atl. Hep. 314); Williams v. Raper, 34 N. W. Hep. 890; Wood v. Franks, 56 Cal. 217; Cretin v. Levy, 37 La. Ann. 182; WhitaJcer v. Sumner, 9 Pick. 308.\nEven if the value of the goods were nowhere stated in the case, then the burden of proof of less damage than the amount of the mortgage debt, or of no damage, from the defendant’s negligence or breach of duty, rests on the defendant, and in the absence of such proof the judgment of the court below should be sustained. Smith v. Tooke, 20 Tex. 751; Sedgwick, Dam. (7th ed.), 449; Bank of Rome v. Curtis, 1 Hill, 275; Purdee v. Robertson, 6 Hill, 550; Ransom v. Halcott, 18 Barb. 56; Humphrey v. Hathorn, 24 Barb. 278."
+  },
+  "file_name": "0149-01",
+  "first_page_order": 177,
+  "last_page_order": 183
+}

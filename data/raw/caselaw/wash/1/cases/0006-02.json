@@ -1,0 +1,214 @@
+{
+  "id": 8530427,
+  "name": "Samuel J. Burns v. James J. Conner",
+  "name_abbreviation": "Burns v. Conner",
+  "decision_date": "1890-01-22",
+  "docket_number": "No. 615",
+  "first_page": "6",
+  "last_page": "9",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 6"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "58 Yt. 564",
+      "category": "reporters:state",
+      "reporter": "Vt.",
+      "case_ids": [
+        762099
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/vt/58/0564-01"
+      ]
+    },
+    {
+      "cite": "4 McLean, 352",
+      "category": "reporters:federal",
+      "reporter": "McLean",
+      "case_ids": [
+        6587518
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/f-cas/22/0173-01"
+      ]
+    },
+    {
+      "cite": "11 How. Pr. 209",
+      "category": "reporters:state",
+      "reporter": "How. Pr.",
+      "case_ids": [
+        2199145
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/how-pr/11/0209-01"
+      ]
+    },
+    {
+      "cite": "6 How. Pr. 372",
+      "category": "reporters:state",
+      "reporter": "How. Pr.",
+      "case_ids": [
+        2191916
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/how-pr/6/0372-01"
+      ]
+    },
+    {
+      "cite": "21 Cal. 130",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "20 Cal. 217",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "5 Or. 499",
+      "category": "reporters:state",
+      "reporter": "Or.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "15 Ohio St. 364",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "case_ids": [
+        524335
+      ],
+      "weight": 2,
+      "opinion_index": -1,
+      "case_paths": [
+        "/ohio-st/15/0364-01"
+      ]
+    },
+    {
+      "cite": "47 Iowa, 271",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "opinion_index": -1
+    },
+    {
+      "cite": "15 Ark. 232",
+      "category": "reporters:state",
+      "reporter": "Ark.",
+      "case_ids": [
+        8728175
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ark/15/0232-01"
+      ]
+    },
+    {
+      "cite": "3 Ark. 320",
+      "category": "reporters:state",
+      "reporter": "Ark.",
+      "case_ids": [
+        8728495
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ark/3/0320-01"
+      ]
+    },
+    {
+      "cite": "2 Fla. 159",
+      "category": "reporters:state",
+      "reporter": "Fla.",
+      "case_ids": [
+        8849413
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/fla/2/0159-01"
+      ]
+    },
+    {
+      "cite": "2 Or. 189",
+      "category": "reporters:state",
+      "reporter": "Or.",
+      "case_ids": [
+        2291360
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/or/2/0189-01"
+      ]
+    },
+    {
+      "cite": "15 Ohio St. 364",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "case_ids": [
+        524335
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ohio-st/15/0364-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 334,
+    "char_count": 4321,
+    "ocr_confidence": 0.514,
+    "pagerank": {
+      "raw": 4.03580807328026e-08,
+      "percentile": 0.20564133275723798
+    },
+    "sha256": "37101be1c2e76e276d4b5db55518b97b9b7d218d557596e54aadf6786fffb108",
+    "simhash": "1:d9e2f13716f0bcee",
+    "word_count": 781
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Hoyt, Soott, Dunbar and Stiles, JJ., concur."
+    ],
+    "parties": [
+      "Samuel J. Burns v. James J. Conner."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nAnders, C. J.\nPlaintiff in error recovered judgment against the defendant in the court below, on the 4th day of December, 1878, for the sum of $611.42, together with interest and costs. No part of the judgment having been paid, in March, 1888, the plaintiff filed his motion in the court below, in pursuance of the provisions of chapter 29 of the Code of Washington, to revive said judgment and to continue the lien of the same, and for leave to issue execution.\nTo this motion the defendant interposed a demurrer, on the ground that the same did not state facts sufficient to constitute a canse of action, and because it appeared upon the face thereof that no judgment in said cause had been entered within six years before filing the motion.\nProm the judgment of the district court sustaining the demurrer the plaintiff appeals to this court, and assigns the decision of the court below as error.\nWe are of the opinion that the proceeding prescribed by statute to revive the lien of a judgment is not the commencement of an action, but only a mode by which to secure the fruits of an action already had and determined between the parties, and that § 27 of the code is not applicable thereto. 5 Wait’s Actions and Defences, 641-643; Murch v. Moore, 2 Or. 189; Tyler's Ex'rs v. Winslow, 15 Ohio St. 364.\nWe are also of the opinion that § 27 of the code limiting to six years the time within which an action may be commenced upon a judgment or decree of any court of the United States, or of any state or territory within the United States, when viewed in connection with chapter 29, does not apply to judgments rendered by the courts of this state or of the late territory.\nThe district court erred in sustaining the demurrer to plaintiff’s motion. The judgment is therefore reversed, •and the cause remanded to the court below with directions to overrule the demurrer.\nHoyt, Soott, Dunbar and Stiles, JJ., concur.",
+        "type": "majority",
+        "author": "Anders, C. J."
+      }
+    ],
+    "attorneys": [
+      "W B. Andrews (Orange Jacobs, of counsel), for plaintiff in error.",
+      "C. M. Haller and Thomas Burke, for defendant in error."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 615.\nDecided January 22, 1890.]\nSamuel J. Burns v. James J. Conner.\nJUDGMENT — REVIVAD — .LIMITATIONS.\nThe proceeding prescribed by Code Wash. T., ch. 29, to revive the lien of a judgment, is not the commencement of an action; nor do the provisions of § 27 of the code, limiting to six years the time within which an action may be commenced upon a judgment or decree, apply to judgments rendered by the courts of this state.\nError to District Court, Skagit County.\nTbe facts are stated in tbe opinion.\nW B. Andrews (Orange Jacobs, of counsel), for plaintiff in error.\nTbe section under wbicb tbe proceeding is brought is practically a legislative adoption of the common-law writ of scire facias, the only material difference being, that at common law tbe execution could not be issued after tbe lapse of a year and a day. Tbe proceeding is a continuance of tbe original action in order to revive tbe judgment, and is not a new action. 8 Bac. Abr. 589; 5 Wait’s Act. and Def. 641 and 643; Brown v. Hailey, 2 Fla. 159; Blackwell v. State, 3 Ark. 320; Hanley v. Adams, 15 Ark. 232; Watts v. Everett, 47 Iowa, 271; Tyler's Ex'rs v. Winslow, 15 Ohio St. 364; Angelí on Limitations, § 82 and notes; Freeman on Judgments, §§ 442-4; 2 Bouv. L. Diet. 499. Tbe limitation does not apply to domestic judgments. Murch v. Moore, supra; Tyler's Ex'rs v. Winslow, supra; Strong v. Barnhardt, 5 Or. 499.\nC. M. Haller and Thomas Burke, for defendant in error.\nIt is not material in this case whether § 27, Code Wash. T., includes domestic judgments; for if it does not, § 33 applies and bars tbe action after two years.\nA reasonable construction would be to place domestic judgments, and those protected by § 1, art. IV, of tbe Federal Constitution, upon tbe same footing as to limitations. Mason v. Cron'se, 20 Cal. 217.\nEvery legal proceeding for tbe enforcement or protection of a private right is a civil action, under tbe code; and, at common law, tbe writ of scire facias was considered an action. Code Wash. T., § 21; Humiston v. Smith, 21 Cal. 130; Cameron v. Young, 6 How. Pr. 372; Alden v. Olarh, 11 How. Pr. 209; Thurston v. King, 1 Abb. Pr-127; 2 Bouv. Diet., p. 499, aud cases cited.\nThe statute applies to bar this motion whenever it has run against a new action upon the judgment. Simpson v. Laselle, 4 McLean, 352: Lilly v. West, 1 S. E. Bep. 834; 58 Yt. 564."
+  },
+  "file_name": "0006-02",
+  "first_page_order": 34,
+  "last_page_order": 37
+}

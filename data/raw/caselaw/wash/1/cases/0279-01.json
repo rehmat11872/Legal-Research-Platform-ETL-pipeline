@@ -1,0 +1,243 @@
+{
+  "id": 8530711,
+  "name": "William M. White v. The Territory of Washington",
+  "name_abbreviation": "White v. Territory of Washington",
+  "decision_date": "1890-06-02",
+  "docket_number": "No. 7",
+  "first_page": "279",
+  "last_page": "286",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 279"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "8 Iowa, 288",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2275174
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/8/0288-01"
+      ]
+    },
+    {
+      "cite": "14 Ohio St. 55",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "case_ids": [
+        522970
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ohio-st/14/0055-01"
+      ]
+    },
+    {
+      "cite": "1 Mass. 203",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "1 Mass. 62",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        42575
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mass/1/0062-01"
+      ]
+    },
+    {
+      "cite": "26 Me. 312",
+      "category": "reporters:state",
+      "reporter": "Me.",
+      "case_ids": [
+        8846463
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/me/26/0312-01"
+      ]
+    },
+    {
+      "cite": "59 Iowa, 891",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "opinion_index": -1
+    },
+    {
+      "cite": "3 Denio, 94",
+      "category": "reporters:state",
+      "reporter": "Denio",
+      "opinion_index": -1
+    },
+    {
+      "cite": "8 Wash. T. 131",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "92 U. S. 542",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        8758
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/92/0542-01"
+      ]
+    },
+    {
+      "cite": "124 U. S. 516",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "pin_cites": [
+        {
+          "page": "483"
+        }
+      ],
+      "opinion_index": -1
+    },
+    {
+      "cite": "1 Am. Dec. 589",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "2 Harr. 527",
+      "category": "reporters:state",
+      "reporter": "W.W. Harr.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "56 Ind. 101",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1492840
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/56/0101-01"
+      ]
+    },
+    {
+      "cite": "4 Ohio St. 440",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "3 Ohio St. 362",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "case_ids": [
+        505252
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ohio-st/3/0363-01"
+      ]
+    },
+    {
+      "cite": "2 Ohio St. 566",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "42 N. Y. 304",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "34 Yt. 501",
+      "category": "reporters:state",
+      "reporter": "Vt.",
+      "case_ids": [
+        4437105
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/vt/34/0501-01"
+      ]
+    },
+    {
+      "cite": "26 Me. 312",
+      "category": "reporters:state",
+      "reporter": "Me.",
+      "case_ids": [
+        8846463
+      ],
+      "weight": 2,
+      "opinion_index": 0,
+      "case_paths": [
+        "/me/26/0312-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 749,
+    "char_count": 15244,
+    "ocr_confidence": 0.502,
+    "pagerank": {
+      "raw": 2.869238541401023e-07,
+      "percentile": 0.8426734531627134
+    },
+    "sha256": "e74f7f124d3fe159a3004e65a1d74837cb22efb55c9ad508ed8f929a7ac39b6c",
+    "simhash": "1:a6ffe1fee41e5a5e",
+    "word_count": 2693
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Scott, Stiles and Dunbar, JJ., concur."
+    ],
+    "parties": [
+      "William M. White v. The Territory of Washington."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nHott, J.\nDefendant was convicted of the crime of forgery in the district court for the Third judicial district, holding terms at Seattle. Numerous exceptions were taken to the ruling of the court during the progress of the cause, and errors thereon have been duly- assigned, and the case brought here for review. Nearly all of the errors assigned have been relied upon here as cause for reversal, and have been argued by counsel with great diligence and ability. We do not, however, feel called upon to discuss the questions arising upon each of said alleged errors separately, and shall content ourselves with the examination of four principal questions, as we think that the mind of the court as to the other errors assigned will be sufficiently indicated by such discussion.\nThe questions which we shall notice are as follows: 1. As to the sufficiency of the indictment; 2. As to the challenge of the juror Mcitedmond; 3. As to the testimony of the witness Morrisett; 4. As to the instructions to the jury. The following is a copy of the indictment:\n“Wm. M. White is accused by the grand jury of the Territory of Washington, for the county of King, in the Third judicial district of said territory, by this indictment, of the crime of forgery, committed as follows: The said Wm. M. White, on the 25th day of May, A. D. 1889, in the county of King, in the district aforesaid, then and there being, did, then and there, willfully, knowingly, falsely, fraudulently, unlawfully and feloniously utter and publish as true, to the Puget Sound National Bank of Seattle, the same being a body corporate under the banking laws of the United States, a certain false and forged writing on paper of the tenor following:\n‘The Commercial National Bank, No. 16743, Portland, Oregon, May 13, 1889. At sight of this first exchange, second and third unpaid, pay to the order of J. C. Smith ($2,500.00) twenty-five hundred dollars, value received, and charge the same to the account of it. L. Durham, cashier. To the National Bank of the Kepublic, New York City,’ with the words ‘ J. C. Smith ’ and ‘ Wm. M. White’ written on the back of said paper; he, the said Wm. M. White, then and there well knowing the said instrument of writing to be false and forged, with intent then and there to injure and defraud the Puget Sound National Bank, and other persons to the jurors unknown, contrary to the form of the statute in such case made and provided, and against the peace and dignity of the Territory of Washington.”\nThe act allowed to be proved under said indictment was the uttering by the defendant of a draft, originally genuine, for $25.00, which had been altered to $2500.00. The indictment correctly sets out the altered draft with the exception that in the draft itself there appeared the figures “$2500” cut therein, which did not appear in the copy in the indictment; and it was claimed that such omission made the draft inadmissible in evidence. We think, however, that such figures so cut in the draft were no part of the contract contained therein. Such figures were no more a part of the instrument, in a legal sense, than are the marginal figures on a bank note, or the lathe work, or any other device thereon, to prevent counterfeiting, and, as it has never been held necessary to set these out in the indictment, we think the same rule should apply to the figures in question. See Whart. Crim. Pl. and Pr., § 167; State v. Flye, 26 Me. 312; 1 Whart. Crim. Law, § 731.\nIt is further claimed that the draft introduced, having been originally a genuine one, and the forgery consisting of an alteration and not of an original false making, the indictment did not sufficiently state the facts to warrant proof of such alteration. We cannot agree with this contention. The offense of forgery under our statute may consist in the uttering of a forged instrument. The draft set out, if altered from twenty-five dollars to twenty-five hundred dollars, was as much a forged instrument as though the signature of the maker had been falsely written thereto; and we see no more reason for alleging that the draft was made a forged one by a material alteration thereof, than there would be in a proper case in stating that the forged writing was made such by the false signing of the same. In either case we think the facts are sufficiently stated when, in addition to the other averments contained in this indictment, the instrument alleged to have been forged is set out in full, and that under such indictment the forgery of the instrument may be shown as well by proof of a material alteration as by proof of an original false making. Archb. Crim. PI. and Pr., § 1569; 1 Whart. Crim. Law, § 7-35; 2 Bish. Crim. Law, § 535; State v. Flye, supra.\nThe juror McRedmond having stated that he had impressions as to the merits of the cause, was asked by counsel for defendant whether or not such impressions were favorable to defendant. The answer of the juror was excluded, and we think such exclusion was correct. That such a question would have been improper under the old rule as to the examination of jurors is conceded. It is claimed, however, that the statute, which provides that opinions shall not disqualify if the court finds certain facts, has changed the rule, and several authorities are cited which sustain this proposition. We, however, are not well enough satisfied with the reasoning of these cases to justify us in reversing the long-standing practice of the courts of this territory and state. And we think that it is not necessary to add another to the numerous side issues that have to be examined in the trial of a cause.\nThe testimony elicited from the witness Morrisett was called for by the course of the defense in calling out the conversation as to which he testified, and a part of the conversation being in, the jury were entitled to the whole of it; and on principle, it is immaterial which one of the parties to the conversation is called to prove it.\nThe instructions were voluminous, and defendant alleges error as to several parts of the same. That part of the instructions most relied upon by defendant as ground for reversal, and which we think most likely to have been prejudicial to defendant, is as follows:\n“ You are to consider the testimony in regard to all these different writings that have been offered here as simply a circumstance, which you are to judge of in the light of your own experience as business men and as men of affairs, for whatever weight yon consider it entitled to as being decisive or otherwise in this case. The mere uttering of a forged instrument is of itself a circumstance from which knowledge of its falsity may be presumed. I mean by that, if you find from the testimony that this particular draft described in the indictment was forged, that is, falsified, and thatitwasuttered, thatis, passed, by the defendant, you have got a right to presume from these facts that he knew that it was forged at the time of passing it; but that presumption is not conclusive, it is not binding as against other testimony in the case. If these facts stand alone, without being met by other testimony in the case, you could rest upon that presumption; but, as I have said, it is not conclusive. It is open to the defendant to contradict- or explain the fact of his having guilty knowledge. ”\nWe shall examine only this one, as our reasoning as to this will apply with greater force to the other instructions given. If the above quoted instruction stood alone it might be open to objection, as, thus construed, it is possible that the jury would have been justifiedin believing that a prima facie case having been made out by the prosecution they could only look to the defendant’s testimony to rebut the case so made by the prosecution; but when this instruction is examined in the light of all the others given, we are not satisfied that the jury could have been misled by it. The instruction, taken as a whole, we think fairly states the law applicable to the evidence introduced at the trial. It is doubtless true that there are isolated sentences in several parts of the charge which in themselves are objectionable, and it is probable that the instructions taken as a whole intimated to the jury the opinion of the trial judge as to the value of some portions of the evidence, yet as it clearly and fully gave the jury to understand that the facts were exclusively for them, we do not think that such intimation alone would justify a reversal of the judgment.\nThe instruction above quoted, when interpreted in the light of all, as above stated, could mean nothing more than that if the jury were satisfied that defendant had uttered the draft in question, and that it was forged as claimed, such utterance would be a circumstance in the case from which the jury would be warranted in finding a guilty knowledge, if, in fact, their minds were convinced beyond a reasonable doubt by such circumstance, and that being so convinced they would be warranted in convicting the defendant, provided that, when they examined such circumstance in the light of all the proofs, such conviction beyond a reasonable doubt still existed in their minds; and thus construed, we think it correctly stated the law; for while it is true that the cases are not numerous where the bare possession of a single foi’ged instrument has been held to warrant a presumption of guilty knowledge, yet the cases are numero ns where the possession of three or four bank bills has been held sufficient to justify such presumption, and it is clear to any person of common understanding that it would be more reasonable to require an explanation of the possession of a single draft like the one in question than it would of three or four or even ten bank bills of ordinary size; for while even a prudent man who handles large sums of money might be utterly unable to show where any one of ten, or even an hundred, five-dollar bills came from, there are very few men whose transactions are such that a $2,500.00 draft passes through their hands without their being able to show conclusively from whom they received it.\nThe instructions as to what constitutes a reasonable doubt were more favorable to defendant than the law required, and from the whole case, as presented by the record, we are of the opinion that the defendant had a fair trial, and that no substantial error to his prejudice has been made to appear.\nThe judgment and sentence of the lower court must be affirmed, and the.cause remanded for further proceedings.\nAnders, C. J., and Scott, Stiles and Dunbar, JJ., concur.",
+        "type": "majority",
+        "author": "Hott, J."
+      }
+    ],
+    "attorneys": [
+      "James Hamilton Lewis, and W. Lair Hill, for appellant.",
+      "W. G. Jones, Attorney General, and Stratton & Fenton, for The Territory."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 7.\nDecided June 2, 1890.]\nWilliam M. White v. The Territory of Washington.\nFORGERY ■— INDICTMENT •— JUROR. — EVIDENCE — INSTRUCTIONS.\nAn indictment for forgery which correctly sets forth a copy of the forged draft, with the exception of the figures cut therein, is not defective, the figures cut in the draft, in a legal sense, being no part of the instrument.\nAn indictment charging that defendant uttered and published as true a certain false and forged writing, which is set out in full in the indictment, is sufficient to warrant proof of the alteration of an instrument originally genuine.\nWhere a juror states that he has impressions as to the merits of the cause about to be tried, it is not error to exclude his answer to the question, whether or not such impressions are favorable to defendant.\nWhere the defense, in the examination of a witness, has called out part of a conversation, the prosecution may call either party to it in order to prove the entire conversation.\nAlthough there may be isolated sentences in an instruction which, in themselves, are objectionable, and the instructions probably intimate to the jury the opinion of the trial judge as to the value of some portions of the evidence, yet--'£\"' structions clearly give the jury to understand that the facts are exclusively for them, and, taken as a whole, fairly state the law applicable to the evidence introduced, the judgment will not be reversed.\nAppeal from District Court, King County.\nIndictment for forgery against William M. White, verdict of guilty, and defendant- sentenced to fourteen years in the penitentiary. Defendant appeals. The facts are stated in the opinion.\nJames Hamilton Lewis, and W. Lair Hill, for appellant.\nIn an indictment for forgery, or for uttering a forged instrument, the instrument must be set forth exactly as it is, and proved exactly as set forth. Whart. Crim. PI. and Pr., § 167; Brown v. People, 1 Am. Or. Eep. 229; Lut-trell v. State, 4 Am. State Eep. 764; State v. Street, 1 Am. Dec. 589.\nThe draft introduced in evidence contained important matters not shown upon the draft as set forth in the indictment, namely: The figures which were cut out by the machine or instrument ordinarily used by banks, and which is an important part of such drafts. This was a substantial variance. I/uttrell v. State, 4 Am. State Eep. 763-4; United States v. Fissler, 12 Myer’s Fed. Dec. 625c.\nThe indictment charged generally the drawing of a forged draft. The evidence of the prosecution, as appears by the record, went simply to the fact that the draft offered in evidence was a genuine draft originally; that the signatures were genuine, but that there had been an alteration in the body of it. The defendant was not notified by the indictment that he was to be put upon his trial for the uttering of a draft originally genuine, but afterwards altered in the body of it, without any change in the signatures. This was an error prejudicial to him. Code Wash. T. §§ 1002-7; Whart. Crim. PI. andPr., §§ 153-5; United States v. Hess, 124 U. S. 516, 483; United States v. Cruikshanh, 92 U. S. 542; Harland v. Territory, 8 Wash. T. 131; People v. Taylor, 3 Denio, 94; People v. Thoms, 8 Park. Or. Cas. 256; State v. Henry, 59 Iowa, 891; State v. Parker, 6 Am. Deo. 735; State v. Flye, 26 Me. 312; 1 Whart. Crim. Law (9th ed.), §§ 735-40.\nW. G. Jones, Attorney General, and Stratton & Fenton, for The Territory.\nThe draft proven is in words and figures the same as pleaded, excepting that the perforations made in the paper upon which the draft is printed, are not made in the indictment. We do not concede that it was necessary to perforate the indictment or lithograph the draft therein, in order to come within the rule as to variance. The number of a bank bill and marginal figures indicating its amount need not be set out in the indictment. Com. v. Bailey, 1 Mass. 62; Oom. v. Stevens, 1 Mass. 203; Griffin v. State, 14 Ohio St. 55; State v. Galendine, 8 Iowa, 288; State v. Briggs, 34 Yt. 501; Com. v. Adams, 7 Mete. 50; Miller v. People, 42 N. Y. 304; 11 Am. Bep. 706; People v. Phillips, 70 Oal. 61.\nProof of uttering an altered draft will support an indictment charging the uttering of a false and forged draft. The draft is both false and forged, when altered in the body thereof, in a material matter, and is as much false and forged as if the body had not been changed, but the signature forged. Stoughton v. State, 2 Ohio St. 566; Mackey v. State, 3 Ohio St. 362; Bailey v. State, 4 Ohio St. 440; People v. Frank, 28 Oal. 513; Bittings v. State, 56 Ind. 101; State v. Marvels, 2 Harr. 527."
+  },
+  "file_name": "0279-01",
+  "first_page_order": 307,
+  "last_page_order": 314
+}

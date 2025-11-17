@@ -1,0 +1,69 @@
+{
+  "id": 8530576,
+  "name": "Charles W. Taylor v. O. Osborn, Walker Mayfield and James Lewallen",
+  "name_abbreviation": "Taylor v. Osborn",
+  "decision_date": "1890-03-05",
+  "docket_number": "No. 634",
+  "first_page": "189",
+  "last_page": "189",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 189"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 122,
+    "char_count": 1291,
+    "ocr_confidence": 0.503,
+    "pagerank": {
+      "raw": 1.2240919645422112e-07,
+      "percentile": 0.5999492634512669
+    },
+    "sha256": "3620842db7d8b54d129788f82d650dd87b1664ca07c78e9af5fa9c8c3d4529d5",
+    "simhash": "1:c8799d81a3ae45bc",
+    "word_count": 221
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Dunbar, Stiles and Hoyt, JJ., concur.",
+      "Anders, O. J., not sitting."
+    ],
+    "parties": [
+      "Charles W. Taylor v. O. Osborn, Walker Mayfield and James Lewallen."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nScott, J.\nThis appeal was taken under the act of 1883, and it appears that the statement of facts was settled without the notice to appellees required by section three of said act. Appellees were notified December 3, 1888, that appellant would apply on December 5, 1888, to have the statement of facts settled. The statute requires a ten days’ notice. The statement was settled ex parte, no one having appeared for appellees. Objection is made in their brief to the consideration of the matters contained in the statement, for want of such notice, which objection we sustain.\nThere being nothing in the record upon which error can be based, the judgment of the court below is affirmed.\nDunbar, Stiles and Hoyt, JJ., concur.\nAnders, O. J., not sitting.",
+        "type": "majority",
+        "author": "Scott, J."
+      }
+    ],
+    "attorneys": [
+      "A. E. Isham, for appellant.",
+      "D. J. Crowley, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 634.\nDecided March 5, 1890.]\nCharles W. Taylor v. O. Osborn, Walker Mayfield and James Lewallen.\nAPPEAR — STATEMENT OE FACTS-PRACTICE.\nWhere two days’ notice was given appellees of the settlement of a statement of facts, and the statement was settled ex parte, it will not be considered by the supreme court on appeal, as the appeal act of 1883 requires that ten days’ notice be given.\nAppeal from District Court, Walla Walla County.\nA. E. Isham, for appellant.\nD. J. Crowley, for appellees."
+  },
+  "file_name": "0189-01",
+  "first_page_order": 217,
+  "last_page_order": 217
+}

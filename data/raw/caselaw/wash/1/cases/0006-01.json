@@ -1,0 +1,65 @@
+{
+  "id": 8530424,
+  "name": "Coral H. Danforth v. J. Wilson Paxton",
+  "name_abbreviation": "Danforth v. Paxton",
+  "decision_date": "1890-01-15",
+  "docket_number": "No. 565",
+  "first_page": "6",
+  "last_page": "6",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 6"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 114,
+    "char_count": 1110,
+    "ocr_confidence": 0.519,
+    "sha256": "863572200cf3856b7e29ad605964f606a543bee60f6b812c8347adcd2069ee58",
+    "simhash": "1:4512424245595ce8",
+    "word_count": 186
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Scott, Stiles and Hoyt, JJ., concur.",
+      "Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "Coral H. Danforth v. J. Wilson Paxton."
+    ],
+    "opinions": [
+      {
+        "text": "Anders, O. J.\nFor tbe reasons stated in tbe opinion of this court in tbe case of Lilienthal v. Wright, ante, p. 1, tbe appeal herein is dismissed.\nScott, Stiles and Hoyt, JJ., concur.\nDunbar, J., not sitting.",
+        "type": "majority",
+        "author": "Anders, O. J."
+      }
+    ],
+    "attorneys": [
+      "Lewis Cass Branson and W. 3. Pritchard, for appellant.",
+      "John Arthur, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 565.\nDecided January 15, 1890.\nCoral H. Danforth v. J. Wilson Paxton.\nAppeal from District Court, Pierce Comity.\nAppellant brought suit against appellee to secure cancellation of tbe record of a deed, wrongfully procured from tbe custody of a person bolding same in escrow, and praying that tbe appellee be compelled to again place tbe deed in escrow. Appellee filed a demurrer, wbicb was overruled, and a decree, prepared by appellee, was entered in favor of appellant. Thereafter, during tbe same term, appellant moved that the decree in bis favor be set aside and vacated. This motion was denied, tbe court, however, modifying the language of tbe decree, of its own motion, and over the protest and objections of appellant. From tbe order denying said motion to vacate tbe decree, appellant brings this appeal.\nLewis Cass Branson and W. 3. Pritchard, for appellant.\nJohn Arthur, for appellee."
+  },
+  "file_name": "0006-01",
+  "first_page_order": 34,
+  "last_page_order": 34
+}

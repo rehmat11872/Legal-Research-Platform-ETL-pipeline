@@ -1,0 +1,64 @@
+{
+  "id": 8530628,
+  "name": "George McGlauflin and L. B. Handley v. N. F. Holman, Rosamond Holman and Phœbe B. Green",
+  "name_abbreviation": "McGlauflin v. Holman",
+  "decision_date": "1890-05-19",
+  "docket_number": "No. 6",
+  "first_page": "239",
+  "last_page": "241",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 239"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 236,
+    "char_count": 3444,
+    "ocr_confidence": 0.472,
+    "sha256": "2e5798d2cdd101000eeec198f1a0642226024d0e0ef2a31466d76ce2cfe710c3",
+    "simhash": "1:224ae9d6bce59a9e",
+    "word_count": 573
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Stiles and Hoyt, JJ., concur.",
+      "Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "George McGlauflin and L. B. Handley v. N. F. Holman, Rosamond Holman and Phœbe B. Green."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nScott, J.\nIt appears in this case by appellants’ answer that on May 15, 1888, one Henry L. Tilton agreed to execute to appellants a lease of certain lands in the city of Spokane Falls for the term of three years from said date; and on said day by a written instrument purported to lease the same to them accordingly. The instrument was invalid by reason of its having no acknowledgment, although it was otherwise sufficient. It further appears by the answer that appellants went into and remained in possession of the premises, made several payments of rent in pursuance of the terms of said purported lease, and for the purpose of engaging in business erected a building thereon at a cost of several hundred dollars. Subsequently said Tilton sold the premises to appellees, who, in July of said year, brought this suit to oust appellants.\nUpon the trial of the cause, appellants offered to prove the payment of rent to said Tilton up to the time of said sale, and subsequently to the appellees, according to the terms of the instrument; also that they were put in possession of the premises thereunder by said Tilton, and were in possession thereof at the time appellees purchased; also the making of said improvements; and further, that appellees had actual knowledge of appellants’ rights in the premises, all of which matters were pleaded in said answer. Appellees objected to the introduction of such testimony, whereupon the district judge sustained the objections, and directed the jury to find a verdict for appellees. This was error, for were the facts as pleaded by appellants, and which they thus sought to prove, they were entitled to a specific performance of the terms of the defective agreement, for which they had prayed in their answer. See Taylor, Landlord and Tenant, §§ 32, 33; Fry, Spec. Perf., §§ 584, 585; Pom. Spec. Perf. §§ 124-6; 3 Pom. Eq. Jur., H 1297, 1409.\nThe judgment of the lower court is reversed, and the canse remanded.\nAnders, C. J., and Stiles and Hoyt, JJ., concur.\nDunbar, J., not sitting.",
+        "type": "majority",
+        "author": "Scott, J."
+      }
+    ],
+    "attorneys": [
+      "Turner, Forster & Turner, for appellants."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 6.\nDecided May 19, 1890.]\nGeorge McGlauflin and L. B. Handley v. N. F. Holman, Rosamond Holman and Phœbe B. Green.\nLANDLORD AND TENANT — DEFECTIVE LEASE — SPECIFIC PERFORMANCE.\nWhere a tenant, under the terms of a lease which is invalid because not acknowledged, but is otherwise sufficient, enters into possession of premises, makes improvements thereon and pays rent therefor, he is entitled to specific performance of the terms of the defective lease, as against a subsequent vendee of his lessor, who takes with actual knowledge of such tenant’s rights.\nAppeal from District Gourt, Spokane County.\nAction by N. F. Holman, Rosamond Holman and Phoebe B. Green against George McGlauflin and F. B. Handley, to recover possession of certain premises in the city of Spokane Falls. Defendants held possession under a lease for three years from one Henry L. Tilton, given them on the 15th day of May, 1888, properly signed, sealed and witnessed, but not acknowledged. The defendants took possession under the lease, paid rent to the lessor and erected a blacksmith shop thereon. Said Tilton sold the premises to plaintiffs, who had knowledge of defendants’ possession under the agreement and instrument executed by Tilton, and plaintiffs received rent from defendants. Verdict and judgment for plaintiffs, and defendants appeal.\nTurner, Forster & Turner, for appellants."
+  },
+  "file_name": "0239-01",
+  "first_page_order": 267,
+  "last_page_order": 269
+}

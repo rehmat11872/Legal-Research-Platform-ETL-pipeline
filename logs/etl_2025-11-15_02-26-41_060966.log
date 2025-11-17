@@ -1,0 +1,13 @@
+2025-11-15 02:26:41.065 | INFO     | __main__:download_data:51 - ============================================================
+2025-11-15 02:26:41.065 | INFO     | __main__:download_data:52 - STEP 1: DOWNLOADING CASELAW DATA
+2025-11-15 02:26:41.065 | INFO     | __main__:download_data:53 - ============================================================
+2025-11-15 02:26:41.065 | INFO     | __main__:download_data:56 - Downloading case.law data for wash...
+2025-11-15 02:26:41.351 | INFO     | data_sources.caselaw_downloader:get_volumes:70 - Found 200 volumes for wash
+2025-11-15 02:26:41.351 | INFO     | __main__:download_data:61 - Found 200 volumes
+2025-11-15 02:26:41.440 | INFO     | data_sources.caselaw_downloader:get_volumes:70 - Found 200 volumes for wash
+2025-11-15 02:26:41.440 | INFO     | data_sources.caselaw_downloader:download_all:196 - Starting download of 1 volumes
+2025-11-15 02:26:41.816 | INFO     | data_sources.caselaw_downloader:get_case_files:105 - Found 124 cases in volume 1
+2025-11-15 02:26:41.816 | INFO     | data_sources.caselaw_downloader:download_volume:167 - Downloading 124 cases from volume 1
+2025-11-15 02:26:57.860 | INFO     | data_sources.caselaw_downloader:download_volume:179 - Downloaded 124/124 cases from volume 1
+2025-11-15 02:26:57.861 | INFO     | data_sources.caselaw_downloader:download_all:203 - Download complete! Total cases downloaded: 124
+2025-11-15 02:26:57.861 | INFO     | __main__:download_data:72 - Data download complete

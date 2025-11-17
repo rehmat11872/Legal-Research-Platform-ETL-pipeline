@@ -1,0 +1,64 @@
+{
+  "id": 8530501,
+  "name": "Robert Wilkins, Administrator of the estate of Oliver Seeley, deceased, v. Robert Wilkins",
+  "name_abbreviation": "Wilkins v. Wilkins",
+  "decision_date": "1890-02-05",
+  "docket_number": "No. 608",
+  "first_page": "87",
+  "last_page": "89",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 87"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 263,
+    "char_count": 4432,
+    "ocr_confidence": 0.49,
+    "sha256": "5011e176cfefccf110f0a3a3fc935d273631c3ade02f944063c89e8f4b6744e6",
+    "simhash": "1:b1e7e6a7b0b89a15",
+    "word_count": 773
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Dunbar, Scott and Stiles, JJ.. concur."
+    ],
+    "parties": [
+      "Robert Wilkins, Administrator of the estate of Oliver Seeley, deceased, v. Robert Wilkins."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nHoyt, J.\nThe only question presented by the record in this causéis, as to the effect of § 1472 of the code upon the right of appeal from the probate court, as provided in certain other sections of said code. The said section is as follows: “ When a claim is rejected by either the executor, administrator or the judge of probate court, the holder must bring suit in the proper court against the executor or administrator within three months after its rejection, otherwise the claim shall be forever barred.” And we think the provision therein, that the rejected claim must be sued upon within'three months, is exclusive, and that from the order of the probate court in such cases no appeal lies. To hold otherwise would be to make this section of no practical benefit to either party, and, besides, would tend to contradict the ordinary meaning of some of its language. The evident intention of all the provisions relating to the allowance of claims against estates of deceased persons is, that the proceedings in the probate court thereon should be largely ex parte, and that a claim will be allowed only when it appears that there is little or no controversy in regard thereto, and that as to all cases that are to be strongly contested the more formal method of a suit in the proper court is to be resorted to. Does the fact that the claim rejected was that of the administrator himself change the rule? It is urged that it does for the reason that as the administrator could not bring suit against the estate he would be without remedy unless he can prosecute his appeal from an adverse decision of the probate court. We, however, see no greater impropriety in allowing him to bring suit against the estate of which he is the administrator, than to allow him to wage a contested appeal in which he is the party in interest on one side and the estate-he represents on the other. The legislature could not have intended that he should occupy either of these positions. And we must bold, that if the probate judge and an administrator can not agree as to the amount in his favor to be allowed against the estate he represents, and he desires to further contest the matter, he must resign his trust and thus qualify himself to bring suit as any other creditor.\nThe district court obtained no jurisdiction by the proceedings on appeal, and should have granted the motion to dismiss, and its action in refusing to do so was error, for which the judgment below must be reversed, and the cause remanded for further proceedings in accordance with this opinion.\nAnders, C. J., and Dunbar, Scott and Stiles, JJ.. concur.",
+        "type": "majority",
+        "author": "Hoyt, J."
+      }
+    ],
+    "attorneys": [
+      "George J. Moody, Prosecuting Attorney, for plaintiff in error.",
+      "Irwin é Lewis and J. W. Robinson, for defendant in error."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 608.\nDecided February 5, 1890.]\nRobert Wilkins, Administrator of the estate of Oliver Seeley, deceased, v. Robert Wilkins.\ndecedent’s ESTATE — allowance OF CLAIMS — CLAIM HELD BY ADMINISTRATOR.\nUnder § 1472, Code Wash. T., when a claim against a decedent’s estate is rejected by the judge of the probate court, no appeal lies from the order of the probate court rejecting the claim. The holder’s remedy is exclusively by suit, in the proper court, against the executor or administrator.\nWhere a claim held by the administrator himself is disallowed by by the probate judge, the administrator’s only remedy is to resign his trust, and bring suit as any other creditor of the estate.\nError to District Court, Chehalis County.\nOn tbe 20th day of March, 1888, Robert Wilkins was appointed, by the probate court of Chehalis county, administrator of the estate of Oliver Seeley, deceased, and on the 5th day of April, 1888, he presented to himself as administrator of said estate, a claim of his own of $100 against said Seeley, and as such administrator allowed the claim against said estate, and presented the same to the judge of the probate court for allowance. At the May term of said court the claim was disallowed by the judge of probate, and an appeal was taken to the district court. The judge of probate appointed George J. Moody, prosecuting attorney of said county, to represent said estate on said appeal. A motion to dismiss said appeal was filed in the district court on September 13, 1888, and, after argument, was by the court denied, to which ruling of the court in denying said motion the defendant excepted, and appealed to this court.\nGeorge J. Moody, Prosecuting Attorney, for plaintiff in error.\nIrwin é Lewis and J. W. Robinson, for defendant in error."
+  },
+  "file_name": "0087-01",
+  "first_page_order": 115,
+  "last_page_order": 117
+}

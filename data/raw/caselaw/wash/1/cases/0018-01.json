@@ -1,0 +1,183 @@
+{
+  "id": 8530455,
+  "name": "Henry Mahncke, Charles Muehlenbruch, E. G. Bacon, Isaac Edwards and A. McMillan v. The City of Tacoma and L. E. Sampson, as Treasurer",
+  "name_abbreviation": "Mahncke v. City of Tacoma",
+  "decision_date": "1890-01-24",
+  "docket_number": "No. 595",
+  "first_page": "18",
+  "last_page": "19",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 18"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "2 Wash. T. 303",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        1826008
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wash-terr/2/0303-01"
+      ]
+    },
+    {
+      "cite": "1 Wash. T. 512",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        784326
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wash-terr/1/0512-01"
+      ]
+    },
+    {
+      "cite": "42 Ind. 391",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1402786
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/42/0391-01"
+      ]
+    },
+    {
+      "cite": "47 N. Y. 469",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        509513
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ny/47/0469-01"
+      ]
+    },
+    {
+      "cite": "50 N. Y. 500",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "79 Ill. 331",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        2688784
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/79/0331-01"
+      ]
+    },
+    {
+      "cite": "70 Ill. 567",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5308775
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/70/0567-01"
+      ]
+    },
+    {
+      "cite": "67 Ill. 455",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        820152
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/67/0455-01"
+      ]
+    },
+    {
+      "cite": "25 Ill. 247",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        443656
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/25/0247-01"
+      ]
+    },
+    {
+      "cite": "4 Mo. App. 481",
+      "category": "reporters:state",
+      "reporter": "Mo. App.",
+      "case_ids": [
+        8850269
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mo-app/4/0481-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 243,
+    "char_count": 2988,
+    "ocr_confidence": 0.502,
+    "pagerank": {
+      "raw": 5.0011153170616546e-08,
+      "percentile": 0.3137960939035442
+    },
+    "sha256": "8198d3340eb41d6312d0c61a9187f16b3517842a0fd002f122b06279867559fa",
+    "simhash": "1:653b3d148d73deb9",
+    "word_count": 526
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "ANdees, O. J., and Dunbar, Hoyt and Stiles, JJ., concur."
+    ],
+    "parties": [
+      "Henry Mahncke, Charles Muehlenbruch, E. G. Bacon, Isaac Edwards and A. McMillan v. The City of Tacoma and L. E. Sampson, as Treasurer."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nScott, J.\nThe appeal in this case is from an order refusing appellants a temporary injunction, and also dismissing the action. Appellees moved to dismiss on the ground that no appeal lies from such an order.\nUnder the organic act no appeal could have been taken from an order refusing a temporary injunction, as the same is not a final decision. And had the order stopped with refusing the injunction the appeal would not lie. This goes further, however, and purports to summarily dismiss the suit. The complaint states a cause of action, and, from the bare record, this part of the order is unaccountable, and manifestly erroneous. Were the record unaided in any way, the case would have .to be reversed on that ground; but counsel for appellants advisedly states to the court in his argument here, that the order dismissing the action was made at appellants’ request.\nThis being admitted by appellants, we think they are bound by it in this court, and that we would not be justified in viewing the case in any other light; and, as it was a voluntary dismissal, no appeal could be taken therefrom.\nThe motion to dismiss is therefore granted with costs.\nANdees, O. J., and Dunbar, Hoyt and Stiles, JJ., concur.",
+        "type": "majority",
+        "author": "Scott, J."
+      }
+    ],
+    "attorneys": [
+      "Town & Likens, for appellants.",
+      "Thomas Carroll, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 595.\nDecided January 24, 1890.]\nHenry Mahncke, Charles Muehlenbruch, E. G. Bacon, Isaac Edwards and A. McMillan v. The City of Tacoma and L. E. Sampson, as Treasurer.\nAPPEAL — REFUSING TEMPORARY INJUNCTION — VOLUNTARY DISMISSAL.\nAn order refusing a temporary injunction is not a final decision under the organic act (Rev. Stat. IT. S. § 1869), and no appeal can ■be taken therefrom.\nA judgment summarily dismissing a suit, when the complaint states a cause of action, is appealable; but when the order dismissing the action is made at appellant’s request, it is a voluntary dismissal and no appeal can be taken therefrom.\nAppeal from District Court, Pierce County.\nTbe facts sufficiently appear in tbe opinion.\nTown & Likens, for appellants.\nIf tbe order denies tbe motion for injunction and dismisses tbe bill or action, it is appealable. Higb on Injunctions, § 1795 (2d ed.); Obershotler v. Leubbering, 4 Mo. App. 481; Liens v. Mabee, 25 Ill. 247; Shaiu v. Hill, 67 Ill. 455; Weaver v. Poyer, 70 Ill. 567; Prout v. Lomer, 79 Ill. 331.\nThomas Carroll, for appellees.\nTbe granting or refusing to grant a temporary injunction or restraining order is a matter resting in the sound discretion of tbe court, and will not be interfered with, and from which an appeal will not lie. People v. Schoo-maker, 50 N. Y. 500; Paul v. Manger, 47 N. Y. 469; Pleasants v. Vevay, 42 Ind. 391; Higb on Injunctions (2d ed.), §§ 1696 to 1708, and notes.\nSection 446 of tbe Code Wash. T., in so far as it allows appeals from an order granting or refusing a temporary injunction, is contrary to tbe organic act (§ 1869, Bev. Stat. U. S.) McCormick v. Walla Walla, etc., R. R. Co., 1 Wash. T. 512; N. P. B. R. Go. v. Wells, Fargo & Go., 2 Wash. T. 303."
+  },
+  "file_name": "0018-01",
+  "first_page_order": 46,
+  "last_page_order": 47
+}

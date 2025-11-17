@@ -1,0 +1,64 @@
+{
+  "id": 8530745,
+  "name": "B. C. Van Houten v. E. A. Routhe, G. B. Dennis, J. B. Sargeant, Theodore Reed and E. H. Bartlett",
+  "name_abbreviation": "Van Houten v. Routhe",
+  "decision_date": "1890-08-08",
+  "docket_number": "No. 79",
+  "first_page": "306",
+  "last_page": "308",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 306"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 245,
+    "char_count": 3244,
+    "ocr_confidence": 0.49,
+    "sha256": "614b9b6a0cd8ebb8248ae73f5f30ffb14a2606d98681967faf753d33d6cdedf2",
+    "simhash": "1:29548ead89340859",
+    "word_count": 562
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Hoyt, Dunbar and Stiles, JJ., concur."
+    ],
+    "parties": [
+      "B. C. Van Houten v. E. A. Routhe, G. B. Dennis, J. B. Sargeant, Theodore Reed and E. H. Bartlett."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nScott, J.\nPlaintiff brought this action to enjoin the defendants, who were directors of school district 81, comprising the city of Spokane Falls, from negotiating certain school district bonds, amounting to $250,000, which had been authorized by a vote of the district. The amount exceeds two and one-half per cent, of the taxable property therein. The defendants demurred generally to the complaint. The court sustained the demurrer, and the plaintiff appealed to this court.\nThe only question in the case is, as to the validity of an act, approved March 28, 1890, purporting to amend § 1 of a,n act, approved March 19, 1890, relating to the issuance of such bonds, both of said acts having been passed by the last legislative assembly. See Session Laws 1889-90, pp. 45 and 51. The act first approved limited the issuing of bonds by school districts containing a population of 10,000 or more to an amount not exceeding two and one-half per cent, of the taxable property therein. The population of this district exceeds 10,000. The latter act, if valid, extends the limit to five per cent, in all cases. It is urged by appellant that it is void in consequence of its containing more than one subject, and that the matters contained in the act are not sufficiently expressed in the title. See § 19, art. 2, of the state constitution. We are of the opinion that the latter act is valid, at least, in so far as it extends the limit to five per cent, of the taxable property, regardless of population; and in incorporated cities making the last preceding assessment for city purposes the basis for determining the maximum amount. The title thereto embraces but one subject, aud the act so far being clearly within the title, and relating to but one subject, it should be sustained in any event. See Cooley, Const. Lim. (5th ed.), p. 178, § 5. As to the validity of the remainder of the act, we are not called upon to decide here. It being admitted that the amount so voted for is within the five per cent, limit, the bonds were accordingly authorized. The judgment of the court below is affirmed.\nAnders, C. J., and Hoyt, Dunbar and Stiles, JJ., concur.",
+        "type": "majority",
+        "author": "Scott, J."
+      }
+    ],
+    "attorneys": [
+      "W. G. Jones, for appellant.",
+      "H. E. Houghton, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 79.\nDecided August 8, 1890.]\nB. C. Van Houten v. E. A. Routhe, G. B. Dennis, J. B. Sargeant, Theodore Reed and E. H. Bartlett.\nCONSTITUTIONAL LAW — TITLE OE ACTS.\nThe act, approved March 28, 1890 (Laws of Wash. 1889^90, p. 51), amending § 1 of “An act allowing school districts to borrow money, and issue bonds, for the building and furnishing of school-houses; to permit the funding of school district bonds heretofore or hereafter to be issued, legalizing the same, and declaring an emergency,” provides for extending the issuing of bonds by any school district in the state, regardless of population, to five per cent, of its taxable property, which, in case of incorporated cities, shall be taken from the last assessment for city purposes. Held, That the title embraced but one subject, and such provisions were within the title, and valid, though the remainder of the act might be unconstitutional.\nAppeal from Superior Court, Spolcane County.'\nThe facts are stated in the opinion.\nW. G. Jones, for appellant.\nH. E. Houghton, for appellees."
+  },
+  "file_name": "0306-01",
+  "first_page_order": 334,
+  "last_page_order": 336
+}

@@ -1,0 +1,263 @@
+{
+  "id": 8530498,
+  "name": "Ina Brotton v. Charles Langert and J. H. Wilt",
+  "name_abbreviation": "Brotton v. Langert",
+  "decision_date": "1890-02-05",
+  "docket_number": "No. 13",
+  "first_page": "73",
+  "last_page": "86",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 73"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "19 Wis. 365",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "16 Yt. 309",
+      "category": "reporters:state",
+      "reporter": "Vt.",
+      "case_ids": [
+        4419928
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/vt/16/0309-01"
+      ]
+    },
+    {
+      "cite": "5 Watts, 181",
+      "category": "reporters:state",
+      "reporter": "Watts",
+      "case_ids": [
+        1844004
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/watts/5/0181-01"
+      ]
+    },
+    {
+      "cite": "15 Wend. 615",
+      "category": "reporters:state",
+      "reporter": "Wend.",
+      "case_ids": [
+        2018851
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wend/15/0615-01"
+      ]
+    },
+    {
+      "cite": "12 Cal. 330",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "3 Wash. T. 27",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "3 Wash. T. 235",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        288045
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wash-terr/3/0235-01"
+      ]
+    },
+    {
+      "cite": "105 Mass. 553",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "11 Or. 269",
+      "category": "reporters:state",
+      "reporter": "Or.",
+      "case_ids": [
+        2287963
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/or/11/0269-01"
+      ]
+    },
+    {
+      "cite": "3 Wash. T. 290",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "3 N. Y. 216",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        2007253
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ny/3/0216-01"
+      ]
+    },
+    {
+      "cite": "1 Cow. 316",
+      "category": "reporters:state",
+      "reporter": "Cow.",
+      "case_ids": [
+        2156680
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cow/1/0316-01"
+      ]
+    },
+    {
+      "cite": "2 Md. 457",
+      "category": "reporters:state",
+      "reporter": "Md.",
+      "case_ids": [
+        1034832,
+        1691516
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/h-mch/2/0457-01",
+        "/md/2/0457-01"
+      ]
+    },
+    {
+      "cite": "18 Mo. 243",
+      "category": "reporters:state",
+      "reporter": "Mo.",
+      "case_ids": [
+        8854793
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mo/18/0243-01"
+      ]
+    },
+    {
+      "cite": "56 Pa. St. 286",
+      "category": "reporters:state",
+      "reporter": "Pa.",
+      "case_ids": [
+        1009145
+      ],
+      "weight": 2,
+      "opinion_index": -1,
+      "case_paths": [
+        "/pa/56/0286-01"
+      ]
+    },
+    {
+      "cite": "22 Am. Dec. 248",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "14 N. J. Eq. 40",
+      "category": "reporters:state",
+      "reporter": "N.J. Eq.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "3 Wash. T. 286",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        286985
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-terr/3/0286-01"
+      ]
+    },
+    {
+      "cite": "11 Or. 269",
+      "category": "reporters:state",
+      "reporter": "Or.",
+      "case_ids": [
+        2287963
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/or/11/0269-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 1076,
+    "char_count": 27300,
+    "ocr_confidence": 0.473,
+    "pagerank": {
+      "raw": 1.1111243486057112e-06,
+      "percentile": 0.98581674066712
+    },
+    "sha256": "349b29518a706ebb3421809eea7ba58856567fc1cc04b8d119a9a648b598d170",
+    "simhash": "1:5622a53766e63401",
+    "word_count": 4731
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "ÁNDERS, 0. J., and Hoyt and Scott, JJ., concur."
+    ],
+    "parties": [
+      "Ina Brotton v. Charles Langert and J. H. Wilt."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nDunbar, J.\nThe appellant by her complaint filed in the district court of Pierce county, sought to prevent a judgment lien being extended over community real estate, and to obtain a writ of injunction to prevent the appellee from selling the community property of appellant, under and by virtue of a judgment obtained by the appellee, Charles Langert, in a suit against appellant’s husband as constable, he, as said constable, having sold personal property in which appellee had a special property, in execution against a person other than appellee. The appellant obtained a temporary restraining order. On the hearing of the case appellee demurred to the petition, and assigned as grounds of demurrer that it did not state facts sufficient to constitute a cause of action. The demurrer was sustained and the case dismissed; from w'hich orders and decrees the appellant appealed to this court. In this case it is conceded that the property in question is community property, and that the judgment obtained against M. Brotton was a personal judgment for a tort. Hence, the primary question involved is, whether or not community real estate is exempt from execution on a judgment rendered against an individual member of the community when the debt for which the judgment was obtained was not incurred for the benefit of the community.\nThe community, composed of husband and wife, is purely a statutory creation; and to the statute alone must we look for its powers, its liabilities and its exemptions. Nor are we much enlightened by quotations from the common law in relation to the property rights and liabilities of husband and wife; for, while we ordinarily look to the rules and maxims of the common law to aid us in the construction and analysis of statutes, it was plainly the intention of the legislature, in the session of 1879, in the passage of the chapter denominated “ Property rights of married persons,” Code Wash. T., chap. 183, to depart from the common law and breathe into legal existence a distinct and original creation, partaking, somewhat, of the nature of a partnership and of a corporation, but differing in some essentials from both; and this creature is termed a “community.” The statute alone determines who the members of the community shall be, the manner in which it shall acquire property, and defines and limits not only the powers of the members of the community over said property, but protects it from acquisition by others, excepting in the manner specified. It also lays down its own vnle of construction in the language of the act itself: “ The rule Of common law that statutes in derogation thereof are to be strictly construed, has no application to this chapter. This chapter establishes the law of this territory respecting the subject to which it relates; and its provisions and all proceedings under it shall be liberally construed with a view to effect its object.” Then the pertinent and vital question becomes, What was the object sought to be effected? Section 2398 provides, “ That every married person shall hereafter have the same right and liberty to acquire, hold, enjoy and dispose of every species of property and to sue and to be sued as if he or she were unmarried,” and $2398 abolishes “ all laws imposing civil disabilities upon a wife which are not imposed upon a husband,” and succeeding sections define what separate property is, and provide how it may be acquired and in what manner disposed of. So far the evident object of the law is, to place husband and wife on an equal footing in relation to property matters. Section 2409 is as follows: “Property not acquired or owned, as prescribed in §§ 2400 and 2408, acquired after marriage by either husband or wife, or both, is community property. The husband shall have the management and control of community personal property, with a like power of disposition as he has of his separate personal property, except that he shall not devise by will more than one-half thereof.” This section discriminates in favor of one spouse only so far as is actually necessary for the transaction of ordinary business. Section 2407 provides that the expenses of the family and the education of the children are chargeable upon the property of both husband and wife, or either of them, and in relation thereto they may be sued jointly or separately. Section 2410 reads as follows: “ The husband has the management and control of the community real property, but he shall not sell, convey or encumber the community real estate, unless the wife join with him in executing tbe deed or other instrument of conveyance by which the real estate is sold, conveyed or encumbered, and such deed or other instrument of conveyance must be acknowledged by him and his wife: Provided, hoivever, That all such community real estate shall be subject to the liens of mechanics, and others, for labor and material furnished in erecting structures and improvements thereon, as provided by law in other cases, to liens of judgments recovered for community debts, and to sales on execution issued thereon.” Construing all the provisions of the chapter together, we cannot escape the conclusion that the object of the law was to protect (so far as is consistent with the transaction of ordinary business, as we before observed) one spouse from the misdeeds, improvidence or mismanagement of the other concerning property which is the product of their joint labors. It is in the nature of an exemption, and, as has been well said, “ exemption laws are upheld upon principles of justice and humanity.” The statute provides the ways in which this property can be alienated: First, the voluntary alienation by the husband and wife joining in the deed; second, by making it responsive to certain demands, constituted liens by the statute; and there is no other way contemplated. In fact, the very object of the law is to prevent its alienation in any other way. It expressly provides that the husband shall not sell, convey or encumber it, and he will not be allowed to do, by indirection or fraud, that which he is directly prohibited from doing. The practical result to the non-contracting spouse would be the same whether the law allowed the other spouse to directly convey the property, or allowed the title to pass through the medium of a sale on an execution flowing from a judgment to which he, or she, was not a party. It is the results the law regards; the modes are not important.\nIf the theory of the appellee is correct, that a personal judgment against the husband will become a lien on the community real estate, then certainly there is no meaning in the proviso to § 2410, for the liens there specified would attach without the proviso. If a judgment which is not obtained for a community debt becomes a lien upon community real property without any special proviso, why make a special proviso for a judgment which is obtained for a community debt ? It is very evident that the intention of the statute was, that community real estate should not be subject to liens on any judgments excepting those mentioned in the proviso and for the causes mentioned in § 2407; and these exceptions are founded on reason and right, because the labor and material furnished by mechanics in erecting structures on the land enhance the value of the community realty, thereby benefiting the community and becoming practically a community debt; and the reason for charging the expenses of the family or the education of the children to the community are too obvious for discussion. It was held by the supreme court of Oregon in the ease of Smith v. Sherwin, 11 Or. 269, that the wife could not be held liable in an ordinary action for goods sold and delivered when such goods were sold upon the order of the husband, although the same were devoted- to family use, under a statute which provides: “That contracts may be made by a wife and liabilities incurred by or against her to the same extent and in the same manner as if she were unmarried;” and which further provides that the property of both husband and wife shall be chargeable with family expenses; being substantially the same as §§ 2896 and 2407 of the code. This decision was based on the ground that the complaint did not affirmatively show that the goods sold were for the benefit of the family. In the case of Andrews v. Andrews, 3 Wash. T. 286, the court says: “ So long as there is only a judgment lien confessed or suffered by the husband alone, the community interest in real estate is not affected, unless in fact the debt upon •which the judgment was given was a community debt. The, force and qualification of the lien of a judgment to which the husband only is a party, as affecting real estate, is given in \\ 2410 of the code, by way of proviso to the restriction on the power of the husband to alienate or encumber such property. In the statute itself, the wife and all the world had notice of the limitation of such a lien in regard to such property. Indeed, the judgment not being determinative of any issue as to the character of the property which is to be included in its lien, the husband himself would be at liberty to contest the extension of the lien over community real estate.” But we are met by arguments, in the brief of counsel for appellee, asserting that this construction of the statutes will lead to unsettling business relations, and many supposable cases of hardship to creditors are earnestly dwelt upon; but this is a branch of the subject entirely within the jurisdiction of the legislature. Once it is conceded that this is a rightful subject for legislation, which will scarcely be denied, there is no limit to legistative authority, and it is not the province of a court to speculate or theorize upon the practicability or impracticability of the laws, or the good or bad effects which may result from such laws. These are subjects for legislative consideration, and not for judicial determination. Wethinkthe judgment obtained against Brotton was not a judgment for a community debt, that the petition did state facts sufficient to constitute a cause of action, and that the sale should have been restrained.\nIt follows that the judgment will be reversed, and the cause remanded to the court below, with instructions' to proceed in accordance herewith.\nÁNDERS, 0. J., and Hoyt and Scott, JJ., concur.",
+        "type": "majority",
+        "author": "Dunbar, J."
+      },
+      {
+        "text": "Stiles, J.\n(dissenting). — I dissent. It was contended in this case that the “ community debts” mentioned as chargeable upon community real property in the act of 1881 (Code, g 2410) do not include a judgment against a husband who was a constable, aad who, while acting as such officer, took property in execution upon which there was a chattel mortgage, and sold the property so that it became scattered and lost to the mortgagees, the judgment being for damages for that wrong. The act in question nowhere undertakes to say what a community debt is; nor does it use any language by which it can be said that a community debt is to be anything different under this act from what it was under the previous community property statutes of 1869, 1871, 1873 and 1879. “Debts’* are spoken of in all these acts as liabilities to pay, without any regard to the technical difference between “debts ” and “torts.” In numerous instances in each of them there are negative provisions like these: “ The earnings of the wife are not liable for the debts of the husband;” “the separate property of the husband (or wife) is not liable for the debts of the wife (or husband) contracted before marriage;” and in 2400 and 2408 of the act in question the separate property of husband and wife is not subject to the “debts or contracts” of the other. Would it be contended that because these terms “debts” and “contracts” are used, and no reference is made to “torts,” therefore, the separate property of the husband and wife would be liable for the torts of the other? In \\ 25 of the act of 1879, the term “debts” was used as synonymous with “judgment or decree,” no matter for what cause of action rendered. And so here, while there may possibly be some purely personal wrongs by a married person that should be first compensated out of the separate property of the wrong-doer, where, as in the case at bar, the constable was pursuing his usual avocation for the benefit of the community and not maliciously, but through a mistaken idea of his duty, he incurred a liability to recompense the mortgagee, I see no reason whatever for holding this not to be a liability or debt for which the community real estate is, by the statute, answerable.\nThe fact that the result of the liability has not been to the pecuniary advantage of the community, certainly' can make no difference in a court of justice, where advantages are not material. A good or a bad bargain cannot make the difference between right and wrong, and the community of husband and wife has not yet become so helpless a thing that we need presume in its favor as though it were a minor or an imbecile. Under all former community property acts this judgment could have been made out of community property without any statute provision on the subject. Section 19 of the act of 1871, .which was the least liberal of all these acts, had this provision : “ When real estate, common property, shall be sold for indebtedness of the wife or the husband only, no more shall be sold than shall be necessary to satisfy the indebtedness and cover costs,” etc. Yet under that act the husband could not sell community property without the wife’s joinder. By the act of 1879 no real property, either separate or community, could be sold, encumbered or in any way disposed of without the joinder of the husband and wife in the instrument; but I have never heard or read a suggestion that under that act a separate debt of either husband or wife could not be collected out of the separate real property of either without the consent or deed of the other. Obviously, it was considered by the framers of that act that the matter of the voluntary alienation of lands had nothing to do with the rights of creditors, and while they hampered the husband and wife to an excessive degree, as between themselves, they placed no restrictions against the collection of just debts. Yet if we were to hold in this case, that because the husband cannot sell, convey or voluntarily encumber without the wife’s joinder, no liability incurred by him, as this one was, can be charged against community property, then we should be bound to hold, in any case arising under the act of 1879, that without the wife’s consent, by deed, the husband’s debt incurred before marriage could not be collected out of bis real property acquired before marriage; for the language of the two acts is precisely alike.\nThe only ground urged for the decision of the majority seems to be under the claim that the wife has a veto upon voluntary conveyances and encumbrances of community real estate for her protection against her husband; and that the husband must not be allowed to do that by fraud or indirection which he cannot do directly. The same argument would apply to the incurrence of every debt under the act of 1879, and to the collection of ante-nuptial debts as well. But there is no question of fraud in this case, and there is now no propriety in using that argument. Here the question is simply whether the wife shall, while she is fully protected in the possession of her separate property, and of her earnings, take her share of the risk that her husband will conduct the business of the community without loss; nay, it is not that only, but whether the husband himself shall be allowed to hide behind the ample skirts of his wife, in case of his “ torts,” to the ruin of the victim of his ill-advised action. So far as the proviso at the end of § 2410 is concerned, I fail to see what importance it has there. It is merely declaratory of what would be the law without it, and adds no force to this section of the act. It is a literal copy of a section in the act of 1879, and had all the force in that act which it has in this. It has been argued, however, that since this proviso says that liens for labor and materials and judgments for community debts are chargeable upon community real estate, it is to be taken as an instance of “ expressio unius alterum exeludit,” and therefore no other obligation is to be recognized. But let it be remembered that the maxim quoted is a common-law maxim, and the argument is one for strictness of construction; whereas it is one of the requirements of the act in question that the common-law rules of construction are not to prevail here, and that all its provisions are to be construed liberally; but liberality can certainly not be predicted of a ruling that shields property from levy for a debt of the owner-A community debt, within the meaning of the act of 1881, ought to be any liability incurred by either husband or wife during their marriage, and which is not a separate debt by its express terms, or by reason of its being patently for the exclusive benefit of the separate property of the party contracting it. This has been substantially the construction put upon the term ever since the community property laws have existed here, by the business men of the state as well as the legal fraternity. To depart from it now will, in my judgment, greatly disturb the safety of business interests, and unsettle titles to an alarming extent; and to hold with the appellant is not logically necessary under the terms of the statute.\nI cannot believe that it was the intention of the legislature of 1881 to withdraw all this community real estate-from liability for accommodation endorsements, guarantees, and especially official bonds, as well as the hundred engagements that married men enter into every day, but which have no relevancy to their community interests, and cannot be said to benefit them. It is said that these obligations can be made good by securing the signature of the wife; but I deny it. If the signature of a husband to the bond of a county treasurer does not make the obligation collectible out of his community real property, because the debt is not one for the benefit of the community, it is idle to say that adding the signature of the wife will change the character of the debt and make it so collectible. And so on. The combinations and confusions are endless, if this doctrine is once announced..\nThe judgment should be affirmed.",
+        "type": "dissent",
+        "author": "Stiles, J."
+      }
+    ],
+    "attorneys": [
+      "E. W Taylor, for appellant.",
+      "Ju-ison, Sharpstein & Sallivan, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 13.\nDecided February 5, 1890.]\nIna Brotton v. Charles Langert and J. H. Wilt.\nCOMMUNITY PROPERTY — NOT HABLE POR PERSONAL JUDGMENT AGAINST HUSBAND.\nUnder the laws of this state (Code Wash. T., ch. 183), community real estate is exempt from execution, on a judgment rendered against the husband, who, as constable, wrongfully sold mortgaged personal property, under execution. (Stiles, J., dissents.)\nAppeal from District Court, Pierce County.\nThe appellee, Charles Langert, obtained a judgment against appellant’s husband, M. Brotton, for $1,000, because the latter, as constable, had sold on execution personal property in which the appellee had a special property, as mortgagee. Appellant sought to prevent a judgment lien being extended over community real estate, and to obtain a writ of injunction to prevent appellee from selling the community property of appellant, under and by virtue of the judgment obtained by Charles Langert against appellant’s husband. Appellee Langert demurred to the petition, and also moved the court to dismiss the action. The court sustained the demurrer and dismissed the action, and plaintiff appealed.\nE. W Taylor, for appellant.\nAs a general rule, only such property as the owner or debtor himself might sell, can be taken on execution against him. Its operation is always limited by the exr. tent of the debtor’s power of alienation. Thomas v. Baum, 14 N. J. Eq. 40] Combs v. Jordon, 22 Am. Dec. 248; French v. Mehan, 56 Pa. St. 286; Gentry v. Wagstqff, 3 Dev. (N.. C-) 270; Knox v. Hunt, 18 Mo. 243; Patton v. Ranhin, 68 . Ind. 245; 7 Am. & Eng. Ency. Law, § 5, p. 127; Bac. Abr., Dower, G.\nThe same law that created the community of interestán Washington Territory, also placed restriction on the..forced sale of the real property thereto belonging. Code Wash. T., 2407, 2410.\nThe grant of right of forced sale in the ease of community property is limited to family expenses, education of the children, and debts contracted for the benefit of the community; that is, community debts. Section 2410, after limiting the husband’s power to dispose of community real estate; says: “Provided, however, That the community real estate shall be subject to the lien of mechanics and others for labor and materials in erecting structures and improvements thereon, as provided by law in other cases, to liens of judgments recovered for community debts, and to sales on execution issued thereon.” This proviso is a limitation on the power of a creditor to compel the involuntary sale of community real estate, and expressly says that such property is subject to sale only for the causes therein mentioned. The effect of that proviso is, that a j udgment shall not be a lieu, nor shall an execution issue against the same unless clearly within the cases therein provided; and if the power of sale could be found in the common law, then the common-law rule, that an estate held by entirety could not be taken under execution, would be as strong a barrier to such sale as is said proviso.\nThe community interest is blended in one, and is held as a unity by the husband and wife. Holyoke v. Jaclcson, Wash. T. 239; Sorer on Judicial Sales, 644.\n■ A tort committed by a husband cannot become a community debt.\nReferring to § 2410 of the Code of Washington, it will be seen that the judgment must be obtained upon a debt of a certain class — lien on the property, family expenses, community claim, or debts. The consideration of the judgment, the cause of the action,- must be a community debt. Do the acts complained of entitle the defendant, Langert, to maintain a suit against Ina Brotton, the appellant ? Gould this judgment be enforced against her separate ea-tate ? She is nowise responsible for the tort. But, say tbe respondents, the cause of action was merged in judgment; the judgment is a debt, and being subsequent so the creating of the community, can be enforced against this species of property.\nThe merger of the claim in a judgment does not change the nature of the claim in toto; the contention over which the parties were engaged is merged into the judgment, and nothing more. Freeman on Judgments (2d ed.), § 244;. Field’s Lawyer’s Briefs, vol. 3, p. 215, § 225. In this case, if the cause of action is looked into, it will be seen that it is based on a tort and not on a debt. Evans v. Sprague, 2 Md. 457; Wyman v. Mitchell, 1 Cow. 316; Clark v. Bowling, 3 N. Y. 216.\nThere is no way for a creditor to get a judgment lien conclusively operative upon community real estate, except as a result of an action or proceeding to which both husband and wife were parties, and in which the community character of the debt is admitted or in issue. Andrews v. Andrews, 3 Wash. T. 290; Smith v. Sherwin, 11 Or. 269; Rogers v. Neioberry, 105 Mass. 553.\nThe restraint placed upon the power of the husband to alienate community real estate nolens volens, is an absolutely positive and direct inhibition, and cannot be defeated by an indirect and circuitous contrivance. When anything is prohibited directly, it is prohibited also indirectly. Coke’s Littleton, p. 223; 2 Inst., p. 248; Broom’s Legal Maxims (17th ed.), p. 489; Kendall v. United States, 12. Pet. (U. S.) 605; 2 Fish. Dig. 2119. Unless the wife join in the act of alienation, or unless the foundation of the right to enforce an alienation be within the class named in §§ 2405, 2407 and 2410 of the code, the courts will not, by the mere fiction of merger, contravene the positive letter of the law, and make meaningless a plain statute of the state, unsettle the law and override well-considered cases settling the status of real property. Holyoke v. Jackson, 3 Wash. T. 235; Hoover v. Chambers, 3 Wash. T. 27; Lee v. Be Deiabler, 12 Cal. 330.\nJu-ison, Sharpstein & Sallivan, for appellees.\nWe do not concede appellant’s proposition that only such property as the legislature says can be sold on execution may be seized. The legislature of Washington Territory, at its first session, enacted that “ all property, real and personal, of the judgment debtor not exempt by law, shall be liable to execution;” Acts 1854, p. 177, §251; and this has continued to be the law until the present time. Code, § 333.\nThe only real estate exempt from execution is a homestead to a “householder, being the head of a family,” equal to $1,000 in value.\nCounsel contends that as to community real estate the legislature has made a special exemption. He refers to § 2410 of the code, which reads as follows: “The husband has the management and control of the community real property, but he shall not sell, convey or encumber the community real estate, unless the wife join with him in executing the deed or other instrument of conveyance by which the real estate is sold, conveyed or encumbered, and such deed or other conveyance must be acknowledged by him and his wife: Provided, however, That all such community real estate shall be subject to the liens of mechanics and others for labor and material furnished in erecting structures and improvements thereon as provided by law in other cases, to liens of judgments recovered for community debts, and to sale on execution issued thereon.”\n. The language of section 2410, preceding the proviso, m so sweeping and positive that it might be construed to mean that as a husband could not directly convey or encumber real estate without the joinder of his wife, this could not be done indirectly by permitting him to contract debts or liabilities, which, being reduced to judgment, would become liens and encumbrances on the community real estate. To prevent any such construction the proviso was inserted. “The proviso is generally intended to restrain the enacting clause and to except something which would otherwise have been within it, or in some measure to modify the enacting clause.” Waymon v. Southard, 10 Wheat.\nThe language of the proviso under discussion is, “Provided, however,” that is to say, that the first part of the section shall not affect the liability of the community real estate for debts or liabilities contracted during the existence of the community.\nCounsel’s piece de resistance is his argument likening the community real estate to the common-law estate by entireties. But a husband could convey and encumber his life estate in the property held by entireties, and the same interest could be sold on execution. for a judgment obtained against him alone. Barber v. Harris, 15 Wend. 615; French v. Mehan, 56 Pa. St. 286; Stoébler v. Kneer, 5 Watts, 181; Brownson v. Hull, 16 Yt. 309; Bennett v. Child, 19 Wis. 365.\nThe very reason the husband’s interest in the estate by entireties could be sold, was because he had the control and management of the estate; precisely the power given the husband over the community realty."
+  },
+  "file_name": "0073-01",
+  "first_page_order": 101,
+  "last_page_order": 114
+}

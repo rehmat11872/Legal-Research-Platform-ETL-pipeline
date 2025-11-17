@@ -1,0 +1,66 @@
+{
+  "id": 8530648,
+  "name": "B. F. Burch v. James N. Glover",
+  "name_abbreviation": "Burch v. Glover",
+  "decision_date": "1890-05-28",
+  "docket_number": "No. 5",
+  "first_page": "250",
+  "last_page": "250",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 250"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 71,
+    "char_count": 557,
+    "ocr_confidence": 0.505,
+    "sha256": "959f09cc3e1ea4991c1f64c857a18f914de914d1fc85228ffe5cb42d9c7b03fb",
+    "simhash": "1:e8404ebe8755013b",
+    "word_count": 98
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Hoyt, J., concurs.",
+      "Anders, C. J., and Scott, J., concur in the result.",
+      "Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "B. F. Burch v. James N. Glover."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nStiles, J.\nThis cause presents precisely the same state of facts as that of Burch v. Taylor, ante, p. 245, and for the reasons given in that case the judgment of the court below is affirmed.\nHoyt, J., concurs.\nAnders, C. J., and Scott, J., concur in the result.\nDunbar, J., not sitting.",
+        "type": "majority",
+        "author": "Stiles, J."
+      }
+    ],
+    "attorneys": [
+      "Turner, Forster & Turner, for plaintiff in error.",
+      "Griffitts, Moore & Feighan, and Frank II. Graves, for defendant in error."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 5.\nDecided May 28, 1890.]\nB. F. Burch v. James N. Glover.\nError to District Court, Spokane County.\nTurner, Forster & Turner, for plaintiff in error.\nGriffitts, Moore & Feighan, and Frank II. Graves, for defendant in error."
+  },
+  "file_name": "0250-01",
+  "first_page_order": 278,
+  "last_page_order": 278
+}

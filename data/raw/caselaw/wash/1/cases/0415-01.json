@@ -1,0 +1,68 @@
+{
+  "id": 8530937,
+  "name": "Eugene W. Way v. The Territory of WASHINGTON",
+  "name_abbreviation": "Way v. Territory of Washington",
+  "decision_date": "1890-12-03",
+  "docket_number": "No. 91",
+  "first_page": "415",
+  "last_page": "416",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 415"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 185,
+    "char_count": 2513,
+    "ocr_confidence": 0.497,
+    "pagerank": {
+      "raw": 2.0446031217563963e-07,
+      "percentile": 0.7517963402499528
+    },
+    "sha256": "4da52cdfc3850a5f05685167a3c06b7a55e4850a64efb3b634e974bc5dee1453",
+    "simhash": "1:60adcce6ddeeb71c",
+    "word_count": 420
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Durbar, Hoyt, Scott and Stiles, JJ., concur."
+    ],
+    "parties": [
+      "Eugene W. Way v. The Territory of WASHINGTON."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nÁNDErs, C. J.\nThe facts in this case are similar in all respects to those of the case of Foster v. Territory, ante, p. 411, just decided by this court, except that in this action the court ordered the destruction by the sheriff, of certain gambling apparatus which was seized in the possession of the defendant and held as evidence upon the trial. Appellant claims that the statute permits the destruction of such gambling implements only as have been seized under the authority of a search warrant and retained as evidence, and that the property destroyed was not so obtained. It is difficult to see how the method of obtaining the possession of things liable to destruction on account of their character and the purposes for which they are used could affect the power of the court over them. But it is not necessary to determine that question in this instance, for the reason that the record is silent upon the question of how this “gambling apparatus” came into the possession of the sheriff, and we cannot presume that such possession was wrongfully obtained, or that the recitals and order of the court were unauthorized. And,, besides, the record fails to show that any objection or exception was made or taken to the order, and the assignment of errors fails to mention it.\nFor the foregoing reasons, and those given in the case of Foster v. Territory, above mentioned, the judgment of the court below must be sustained.\nDurbar, Hoyt, Scott and Stiles, JJ., concur.",
+        "type": "majority",
+        "author": "ÁNDErs, C. J."
+      }
+    ],
+    "attorneys": [
+      "Robinson & Farwell, for appellant.",
+      "E. if. Carr, Prosecuting Attorney, for The Territory."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 91.\nDecided December 3, 1890.]\nEugene W. Way v. The Territory of WASHINGTON.\nGAMING — DESTRUCTION OP GAMBLING APPARATUS — PRESUMPTIONS.\nUnder a statute permitting the destruction of gambling apparatus seized and held as evidence upon the trial, where the record is silent as to how the apparatus came into the possession of the sheriff, the court cannot presume that such possession was wrongfully obtained, or that the recitals and order of the court directing the destruction were unauthorized.\nAppeal from District Gourt, King County.\nIndictment against E. W. Way for the crime of permitting faro to be dealt upon his premises. Plea of guilty, motion in arrest of judgment denied, and defendant sentenced to pay a fine of $500 and costs amounting to twenty dollars. The court also ordered the destruction of certain gaming apparatus which was seized in the possession of defendant. Defendant appeals.\nRobinson & Farwell, for appellant.\nE. if. Carr, Prosecuting Attorney, for The Territory."
+  },
+  "file_name": "0415-01",
+  "first_page_order": 443,
+  "last_page_order": 444
+}

@@ -1,0 +1,68 @@
+{
+  "id": 8530959,
+  "name": "T. M. Reed, Jr., Administrator of the Estate of Julia S. Israel, deceased, v. Mary M. Miller",
+  "name_abbreviation": "Reed v. Miller",
+  "decision_date": "1890-12-08",
+  "docket_number": "No. 126",
+  "first_page": "426",
+  "last_page": "428",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 426"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 324,
+    "char_count": 5062,
+    "ocr_confidence": 0.513,
+    "pagerank": {
+      "raw": 9.339817809122162e-08,
+      "percentile": 0.5136697158791883
+    },
+    "sha256": "b973a51d23bee916c29b5ba4f298b06182217343843b78d504a4735eb7dd63d7",
+    "simhash": "1:9359e106294344f3",
+    "word_count": 881
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "ÁNDers, C. J., and Durbar, Stiles and Hoyt, JJ., concur."
+    ],
+    "parties": [
+      "T. M. Reed, Jr., Administrator of the Estate of Julia S. Israel, deceased, v. Mary M. Miller."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nScott, J.\nThe record in this case shows that on August 14, 1884, the defendant, Julia S. Israel, with her husband, George ’ C. Israel, executed a note to the plaintiff, the principal sum being $1,000.00, due one year from its date, and bearing interest from date at the rate of 1J per cent, per month until paid, the interest payable semiannually, and if not so paid to be added to the principal and draw like interest, and at the same time secured the payment thereof by a mortgage upon certain lands in said county. On the 28th day of October, 1885, the note being unpaid, plaintiff instituted a suit in the territorial district court for said county to foreclose the mortgage, and on October 21, 1886, during its pendency, said Julia S. Israel died intestate.\nIt is conceded that on December 6, 1886, T. M. Reed, Jr., was appointed administrator of her estate, and duly qualified as such, and on the same day caused the usual notice to be published requiring all creditors of said deceased to present their claims to him within one year thereafter, and that the claim in question was not so presented. June 11, 1888, the administration being still pending, said administrator was substituted as defendant in the action in place of deceased.\nAt the trial the court found $2,449.00 to be due the plaintiff upon the note; and in arriving thereat, computed interest upon the principal sum, less a small payment which had been made, at the rate of TJ- per cent, per month, and compounded the same semi-annually. The court also found the additional sum of $244.90 to be due as attorney’s fees in said action, and on April 29, 1890, decreed a sale of the mortgaged lands, and directed the proceeds to be applied in payment of the amounts so found to be due the plaintiff, together with the other costs and expenses. No judgment for any deficiency over was rendered.\nThe mortgage provided, in case of a foreclosure, that the plaintifE might have her counsel fees to the amount of ten per cent, upon the principal and interest found to be due, paid out of the moneys arising from the sale of the land.\nThe defendant appealed the cause to this court. He alleges that the plaintiff’s claim was barred by reason of a failure to present the same to the administrator in the probate proceedings. That it was error to compound the interest, and that the plaintiff could not recover her costs and attorney’s fees’without having presented such a claim to the administrator.\nThe first point is disposed of in the case of Scammon v. Ward, ante, p. 179, wherein this court decided that a failure to present such a claim would not prevent a foreclosure of the mortgage where no recovery is sought beyond the proceeds of the mortgaged lands.\nThe findings of the court as to interest and attorney’s fees is in entire accord with the terms of the note and mortgage. Neither of these instruments is attacked upon the ground of being unconscionable, nor is the amount of the attorney’s fees claimed to have been unreasonable. There is no law in this state prescribing a different rate of interest in case of the death of a party, from that provided by the contract, and was none at the time the same was entered into. The objections urged in this case cannot be allowed to prevail, whatever opinion the court might entertain as to the advisability of a different rule. The code provides, §2369, that “any rate of interest agreed upon by the parties to a contract, specifying the same in writing, shall be valid and legal,” and this is the law until changed by legislative enactment, excepting cases where contracts should be set aside upon some of the recognized grounds for which the same may be annulled.\nThe judgment is affirmed.\nÁNDers, C. J., and Durbar, Stiles and Hoyt, JJ., concur.",
+        "type": "majority",
+        "author": "Scott, J."
+      }
+    ],
+    "attorneys": [
+      "James Kiefer, for appellant.",
+      "Allen & Ayer, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 126.\nDecided December 8, 1890.)\nT. M. Reed, Jr., Administrator of the Estate of Julia S. Israel, deceased, v. Mary M. Miller.\nDECEDENT’S ESTATES — MORTGAGE—PRESENTATION OE CLAIM — INTEREST — ATTORNEY’S PEES.\nThe failure to present a claim secured by mortgage upon a decedent’s land to the administrator ,of the estate within one year after notice of his appointment, will not prevent a foreclosure of the mortgage where no recovery is sought beyond the proceeds of the mortgaged lands.\nAn agreement in a mortgage to pay interest semi-annually at the rate of li per cent, per month, which, if not so paid, is to be added to the principal and draw like interest, and further providing for 10 per cent, attorney’s fees upon principal and interest, in case of foreclosure, is valid under the laws of this state.\nIn a suit for foreclosure of a mortgage on real estate, where the mortgagor dies pending the suit, it is not necessary, in order to recover costs and attorney’s fees, that the claim should have been presented to the administrator of the mortgagor’s estate within one year after his appointment.\nAppeal from Superior Court, Thurston County.\nThe facts are fully stated in the opinion.\nJames Kiefer, for appellant.\nAllen & Ayer, for appellee."
+  },
+  "file_name": "0426-01",
+  "first_page_order": 454,
+  "last_page_order": 456
+}

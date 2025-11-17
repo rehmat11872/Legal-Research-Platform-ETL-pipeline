@@ -1,0 +1,177 @@
+{
+  "id": 8531177,
+  "name": "Charles Q. Martin v. Whitman County",
+  "name_abbreviation": "Martin v. Whitman County",
+  "decision_date": "1889-01-29",
+  "docket_number": "No. 605",
+  "first_page": "533",
+  "last_page": "538",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 533"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "48 Iowa, 472",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2329915
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/48/0472-01"
+      ]
+    },
+    {
+      "cite": "46 Iowa, 138",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2333258
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/46/0138-01"
+      ]
+    },
+    {
+      "cite": "13 Cal. 531",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2217607
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/13/0531-01"
+      ]
+    },
+    {
+      "cite": "35 Cal. 664",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2305311
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/35/0664-01"
+      ]
+    },
+    {
+      "cite": "50 Iowa, 254",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2326020
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/50/0254-01"
+      ]
+    },
+    {
+      "cite": "72 Ind. 226",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1938162
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ind/72/0226-01"
+      ]
+    },
+    {
+      "cite": "102 U. S. 625",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        5629558
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/102/0625-01"
+      ]
+    },
+    {
+      "cite": "3 Wall 327",
+      "category": "reporters:scotus_early",
+      "reporter": "Wall",
+      "case_ids": [
+        3476495
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/70/0327-01"
+      ]
+    },
+    {
+      "cite": "2 Denio, 110",
+      "category": "reporters:state",
+      "reporter": "Denio",
+      "case_ids": [
+        2186136
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/denio/2/0110-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 427,
+    "char_count": 8332,
+    "ocr_confidence": 0.506,
+    "pagerank": {
+      "raw": 2.430885305500517e-07,
+      "percentile": 0.8020098855184221
+    },
+    "sha256": "8cf52e831470e2c42ee1ac60fa777afe7ae02f3f918c25b5fbee10ec73494c30",
+    "simhash": "1:7c02be24c879ee7a",
+    "word_count": 1444
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Allan and Nash, JJ., concur."
+    ],
+    "parties": [
+      "Charles Q. Martin v. Whitman County."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nBuekb, C. J.\nThis ease comes before us by appeal from the judgment of the court below sustaining a demurrer to the plaintiff’s complaint. It appears from the complaint in the action, that in August, 1886, at a regular session of the board of county commissioners of Whitman county, held at Colfax, the county seat, the following order was made by the board, and regularly entered in their proceedings:\n“ It is hereby ordered that C. Q. Martin make a tax list of all taxes delinquent in Whitman county, and that he receive therefor five per cent, on the total amount of said tax-list; that said five per cent, is to be paid out of the tax due Whitman county on said tax-list, as it is collected.”\nThe plaintiff, acting under and upon the faith of this order, made a tax-list of all taxes delinquent in Whitman county, and delivered the same to the board of county commissioners at a subsequent term, in open session, and the board formally accepted the list thus made, by tbe following order:\n“ And now comes C. Q. Martin, and presents bis bill for compiling a delinquent tax-list, according to an agreement and by order of the commissioners, made at tbe August, 1886, term, and tbe county commissioners hereby order that tbe said Martin be paid five per cent, of all tbe moneys collected as such delinquent tax, as it is collected; that said order was made before any money was collected on said delinquent tax-list.”\nAt tbe regular session of tbe board held in May, 1887, tbe plaintiff presented tbe following bill to tbe board:\nColfax, Washington Territory, May 4th, 1887.\n“ Whitman County, to C. Q. Martin, Dr.\n“To making delinquent tax-list of Whitman County, Washington Territory (as per contract made with Whitman county, W. T.) at their August, 1886, term of said commissioners’ court.83,428.81.\n“I hereby certify that the above bill is correct.\n“[Signed] C. Q. Martin.”\nUpon tbe presentation of this bill, tbe board made tbe following order in relation thereto:\n“ And now comes O. Q. Martin, and presents to tbe board bis bill for compiling a delinquent tax-list, according to an agreement and by order of the board of county commissioners of Whitman county, W. T., made at their regular August, 1886, term; and it is hereby ordered that said C. Q. Martin be paid five per cent, of all tbe money collected from said delinquent tax roll, as it is collected, in accordance with all former orders of commissioners in this matter.”\nIt appears, further, from tbe complaint that tbe total amount of tbe delinquent taxes of Whitman county was '$68,576.25, and that, since tbe delivery of plaintiff’s list to tbe county, $2,000 of tbe delinquent taxes has been paid to the county. The court below sustained tbe demurrer to tbe complaint, on the ground that tbe board of county commissioners bad no power to make tbe contract set forth in the complaint, and tbe counsel for tbe appellee urges this view upon us here with earnestness and ability.\nIt is a familiar principle that a board of county commissioners can exercise no powers which are not in express terms or by fair implication conferred upon it by law, and whenever the board ventures beyond the scope of its powers its acts are void, and not binding upon the county. Hodges v. City of Buffalo, 2 Denio, 110; Thomas v. Lee County, 3 Wall 327; Wells. v. Supervisors, 102 U. S. 625; Turnpike Co. v. Commissioners, 72 Ind. 226.\nTurning to the statutes of the territory, we find that among the powers conferred upon the boards of county commissioners are the following:\nSec. 2673. The several boards of county commissioners are authorized and required: . . . (5) To allow all accounts legally chargeable against such county not otherwise provided for, and to audit the accounts of all officers having the care, management, collection or disbursement of any money belonging to the county, or appropriated to its benefit. (6) To have the care of the county property and-the management of’the county funds and business, and in the name of the county to prosecute and defend all actions for and against the county, and such other powers as are or may be conferred by law.”\nBy this section, taken in connection with other provisions of the statute not necessary to cite here, the board of county commissioners are given a sort of supervisory power over the affairs of the county. They are made the business agents, so to speak, of the county. They have the care and management of the county funds and county business. And while they have no direct authority over, or power to interfere with, the several county officers in the discharge of their respective duties, yet. they have the power, and it is made their duty, to care for the county property, and manage the county funds and business, and in the exercise of such powers they may, if they see fit, employ experts to examine the books of county officers; they may employ private counsel to assist the district attorney in defending the county against suits brought against it, or in prosecuting suits in behalf of the county against others; and, as in the case at bar, they may employ persons to make compilations or transcripts from any of the county records whenever, in their judgment, the interests of the county may require it. In this case there was a very large amount of delinquent taxes, extending over a period of several years. It was important to the county to secure the collection of these delinquent taxes, and it was plainly the duty of that body having the care and management of the county business to employ such persons, and take such measures as, in their judgment, would best accomplish that end. Wilhelm v. Cedar County, 50 Iowa, 254; Hornblower v. Duden, 35 Cal. 664; Smith v. Mayor of Sacramento, 13 Cal. 531; Tatlock v. Louisa County, 46 Iowa, 138; Hawk v. Marion County, 48 Iowa, 472.\nIt is further urged in behalf of the county that, even if the contract sued upon is valid, the complaint does not state facts sufficient to constitute a cause of action against the county; that by the orders which they made the county commissioners had done all they could do; that the remedy of plaintiff, if he has any, is against the auditor personally; and that, even if this should not be so, the action is premature, because plaintiff’s claim is payable out of the delinquent taxes as collected, and sufficient had not been collected at the time of the commencement of suit to pay the amount he claimed.\nWe are not called upon in this case to decide upon the proper construction of the contract in question, and expressly refrain from doing so. But, whatever may be the true construction of this contract, we think it clear that the plaintiff has stated a good cause of action against the county. Nor has he brought his action prematurely. He presented his claim to the board of county commissioners, and they made an order which amounted to a disallowance of it, and he was then entitled under our statutes to bring his action. Code Wash. T., § 2695.\nThe judgment of tbe district court is reversed, with costs, and the cause remanded for trial.\nAllan and Nash, JJ., concur.",
+        "type": "majority",
+        "author": "Buekb, C. J."
+      }
+    ],
+    "attorneys": [
+      "P. O. Sullivan, Frank H. Broivn and D. J. Crowley, for appellant.",
+      "Mark A. Fullerton, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 605.\nDecided January 29, 1889.]\nCharles Q. Martin v. Whitman County.\nCOUNTIES — COUNTY COMMISSIONERS — EXPENSES OP TAX LIST— CONTRACT— CAUSE OP ACTION.\nCode Wash, T., § 2673, subds. 5, 6, authorizes the county commissioners to allow accounts chargeable against the county not otherwise provided for, and to have the care of county property and management of county funds and business. Held, that they could make a contract to pay five per cent, for making a tax list of all delinquent taxes in a county.\nThe contract being to pay five per cent, on the total amount of the tax-list, and the list being made and presented, and the board having made an order that five per cent, of the delinquent taxes be paid on the contract as collected, a cause of action arises immediately against the county, under Code Wash. T., § 2695, such order being a substantial disallowance of plaintiff’s claims.\nAppeal from District Gourt, Whitman County.\nAction by Charles Q. Martin against Whitman county, to recover for making a tax list. A demurrer to the complaint was sustained, and plaintiff appeals.\nP. O. Sullivan, Frank H. Broivn and D. J. Crowley, for appellant.\nMark A. Fullerton, for appellee."
+  },
+  "file_name": "0533-01",
+  "first_page_order": 561,
+  "last_page_order": 566
+}

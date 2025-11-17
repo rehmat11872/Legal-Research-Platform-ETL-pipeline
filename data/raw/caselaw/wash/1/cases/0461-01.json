@@ -1,0 +1,68 @@
+{
+  "id": 8531002,
+  "name": "A. M. Hansen and J. B. Hansen, Co-partners, v. M. J. Doherty",
+  "name_abbreviation": "Hansen v. Doherty",
+  "decision_date": "1890-12-19",
+  "docket_number": "No. 53",
+  "first_page": "461",
+  "last_page": "463",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 461"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 258,
+    "char_count": 4794,
+    "ocr_confidence": 0.484,
+    "pagerank": {
+      "raw": 1.9645056040283448e-07,
+      "percentile": 0.7385264546311388
+    },
+    "sha256": "2db1c25fcda7c0ce8fb628f864c8044957c5c88c7d44a02983fbd3fc4a0a245b",
+    "simhash": "1:c84a7dfe50deaecd",
+    "word_count": 822
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Hoyt, Dunbar, Stiles and Scott, JJ., concur."
+    ],
+    "parties": [
+      "A. M. Hansen and J. B. Hansen, Co-partners, v. M. J. Doherty."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nAnders, C. J.\nThis action was brought by appellants against appellee to recover a balance alleged to be due on account of goods, wares and merchandise sold and delivered by the former to the latter. An affidavit and bond were duly filed, and a writ of attachment was issued on the following statutory grounds set forth in the affidavit: “ That the defendant is about to convert his property into money for the purpose of placing it beyond the reach of his creditors. The said defendant is about to assign, secrete and dispose of his property with intent to delay and defraud his creditors.”\nThe defendant applied to the court to discharge the attachment for the alleged reason that the same was improperly issued, and, in support of his motion, filed his own affidavit which contains this allegation: “And says he is not about to convert his property into money for the purpose of placing it beyond the reach of his creditors; neither is he about to assign, secrete and dispose of his property with intent to delay and defraud his creditors, as alleged in said affidavit of J. J. Hansen.” In addition to the above affidavit, the defendant was permitted, over plaintiff’s objection, to introduce oral testimony on the hearing of the motion. Having heard the testimony of the witnesses produced on both sides, the court made an order discharging the attachment, whereupon plaintiffs filed a motion for a new trial. The motion was overruled and exception duly taken. From the order discharging the attachment the plaintiffs appeal to this court.\nCounsel for appellants claim that the truth of the allegations of the affidavit for attachment was not controverted or put in issue by the motion or affidavit of defendant, and that the attachment should therefore have been sustained. In this we think counsel are correct. The denials of the traversing affidavit should be as direct and positive as if the affidavit were an answer to a complaint in an ordinary action, and must be tested by the same rules of pleading. To allege that the defendant is not about to assign, secrete and dispose of his property with intent to delay and defraud his creditors, is, in effect, to admit that he is about to do any one of the acts mentioned, but not all of them conjointly. Such a denial raised no issue, and the attachment should have been sustained on the grounds set forth in that portion of plaintiff’s affidavit thus attempted to be traversed.\nWe are of the opinion that no oral testimony should have been admitted on the part of defendant, for the reason that there was no issue to be tried, and for the further reason that defendant, having made his motion to discharge upon affidavit, had no right to depart from that mode of proof. We do not think our statute contemplates that the defendant in attachment may support his motion to discharge both by affidavits and oral testimony. Laws 1885-6, p. 45, § 32. When the motion is made upon affidavits, the hearing should be had upon affidavits and counter affidavits. And such is the usual practice. But it would seem that the above is not the only course open to the defendant. Should he not desire to use affidavits on the hearing, we see no reason why he may not set forth specifically in his notice and motion the facts showing wherein the attachment was improperly issued, and prove the same by the testimony of witnesses before the court. The plaintiff would then be at liberty to support his original affidavit in like manner.\nThe order of the court below discharging the attachment is reversed, and the attachnent proceedings remanded for further proceedings in accordance with this opinion.\nHoyt, Dunbar, Stiles and Scott, JJ., concur.",
+        "type": "majority",
+        "author": "Anders, C. J."
+      }
+    ],
+    "attorneys": [
+      "Town & Likens, for appellants.",
+      "A. A. Knight, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 53.\nDecided December 19, 1890.]\nA. M. Hansen and J. B. Hansen, Co-partners, v. M. J. Doherty.\nATTACHMENT — DISCHARG-E—AFFIDAVITS—OBAL TESTIMONY.\nWhere an affidavit in attachment alleges that the “ defendant is about to assign, secrete and dispose of his property with intent to delay and defraud his creditors,” an affidavit in support of a motion to discharge the attachment, averring that the defendant is not “about to assign, secrete and dispose of his property with intent to delay and defraud his creditors,” raises no issue, as it, in effect, admits that the defendant is about to do any one of the acts mentioned, but not all of them conjointly.\nUnder the statutes of this state (Laws 1885-6, p. 45, ? 32), where a defendant in attachment has made a motion to discharge the attachment upon affidavit, he has no right to depart from that mode of proof, and introduce oral testimony in support of the motion.\nAppeal from Superior Court, Pierce County.\nTlie facts are fully stated in tlie opinion.\nTown & Likens, for appellants.\nA. A. Knight, for appellee."
+  },
+  "file_name": "0461-01",
+  "first_page_order": 489,
+  "last_page_order": 491
+}

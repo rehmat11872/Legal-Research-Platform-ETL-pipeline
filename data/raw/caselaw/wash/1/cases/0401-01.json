@@ -1,0 +1,69 @@
+{
+  "id": 8530911,
+  "name": "E. B. Cade v. Robert Brown",
+  "name_abbreviation": "Cade v. Brown",
+  "decision_date": "1890-11-21",
+  "docket_number": "No. 84",
+  "first_page": "401",
+  "last_page": "404",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 401"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 263,
+    "char_count": 4838,
+    "ocr_confidence": 0.467,
+    "pagerank": {
+      "raw": 1.5238407853906803e-07,
+      "percentile": 0.6697772727290279
+    },
+    "sha256": "9a6fe6bfdf0c84e451587c1bd65dc18a12bee612b38ee2598e4a0ed190698be4",
+    "simhash": "1:09617437a646d13b",
+    "word_count": 813
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Stiles, Hoyt and Dunbar, JJ-., concur.",
+      "Anders, C. J., not sitting."
+    ],
+    "parties": [
+      "E. B. Cade v. Robert Brown."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nScott, J.\nPlaintiff claims he entered into a parol agreement with defendant for the purchase of a tract of land, being part of a larger tract owned by defendant. He also claims the defendant took him upon the premises, traced the boundaries of the land in question, and placed him in the possession thereof. That in pursuance of the agreement plaintiff kept possession of the premises and made valuable improvements thereon, with the knowledge and consent of defendant, and also purchased and placed upon the land certain lumber to be used by him in erecting a building thereon, which lumber subsequently became valueless to him through the breach of the defendant; and further, that he tendered full compliance with the contract upon his part. That the defendant refused to comply therewith, and sold the land to another person. Whereupon plaintiff brought this action at law to recover his damages. Upon the trial, plaintiff asked the court to in-structthe jury that the measure of damages he was entitled to was the value of the land at the date of defendant’s breach of the contract, together with the amount expended by plaintiff in making said improvements, less the purchase price plaintiff was to pay for the land. The court refused to give the instructions, but directed the jury, if they found for the plaintiff, to assess as his damages an amount equal to the reasonable value of the improvements made by him, to which plaintiff excepted.\nIt fairly appears from the whole case that the proof tended to show the land had greatly increased in value, and while the instructions asked by plaintiff were not correct in asking pay for his improvements in addition to the value of the land at the time of the defendant’s breach, as the value of the land at that time would include the improvements made thereon, and would have resulted in giving plaintiff pay twice for his improvements, which was properly refused, yet the instruction given by the court was also erroneous. The measure of the damages was the value of the land at the time of the breach, less the price plaintiff was to pay therefor, together with any special damages plaintiff might prove in purchasing lumber to erect a building upon the premises, which could not be considered an improvement before its erection.\nIt is urged by appellee that an action at law will not lie in such a case. That the plaintiff’s remedy, if he had any, was an action for specific performance of the contract, it not having been putin writing, and the purchaseprice not having been actually paid, but only tendered by plaintiff and refused by defendant; and that where a specific performance cannot be had because of the inability of the defendant to convey, he having previously parted with the title, and where the action cannot be maintained against the vendee by reason of his not having had actual notice of plaintiff’s rights, or where the possession of plaintiff was not sufficiently open and notorious to be held a constructive notice, that the plaintiff would be without a remedy, although a specific enforcement in consequence of a part performance by plaintiff might have been decreed against the defendant had he retained the title. We think otherwise, and hold that in such a case an action at law for damages can be maintained.\nThe judgment is reversed, and the cause remanded.\nStiles, Hoyt and Dunbar, JJ-., concur.\nAnders, C. J., not sitting.",
+        "type": "majority",
+        "author": "Scott, J."
+      }
+    ],
+    "attorneys": [
+      "Ronald & Piles, for appellant.",
+      "Jacobs & Jenner, and Lewis & Oilman, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 84.\nDecided November 21, 1890.]\nE. B. Cade v. Robert Brown.\nVENDOR AND VENDEE-BREACH 03? CONTRACT — DAMAGES.\nWhere plaintiff, under a parol agreement to convey land, takes possession thereof, makes improvements, and purchases lumber for the purpose of erecting a house thereon, and the defendant subsequently conveys the land to another, the measure of damages in au action for breach of the contract is the value of the land at the time of the breach, less the price the plaintiff was to pay therefor, together with any special damages the plaintiff might prove in purchasing lumber to erect buildings on the premises.\nWhere an action for specific performance of contract cannot be had because of the inability of the defendant to convey, he having parted with the title, and the action cannot be maintained against his vendee, the plaintiff may maintain an action at law against defendant for damages for breach of the contract.\nAppeal from Superior Court, King County.\nAction for damages for breach of contract to convey certain lands, together with the amount expended by plaintiff in making improvements thereon. The jury returned a verdict for plaintiff for the sum of |175, being the value of plaintiff’s improvements only. From the judgment on the verdict, plaintiff appeals to this court.\nRonald & Piles, for appellant.\nJacobs & Jenner, and Lewis & Oilman, for appellee."
+  },
+  "file_name": "0401-01",
+  "first_page_order": 429,
+  "last_page_order": 432
+}

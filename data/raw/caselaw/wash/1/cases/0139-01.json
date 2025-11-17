@@ -1,0 +1,446 @@
+{
+  "id": 8530543,
+  "name": "Ezra Meeker v. Agustus Gardella, Alexander S. Farquharson, Christena Wagner and Allen J. Miller, Administratrix and Administrator of the estate of William; Wagner, deceased",
+  "name_abbreviation": "Meeker v. Gardella",
+  "decision_date": "1890-02-24",
+  "docket_number": "No. 602",
+  "first_page": "139",
+  "last_page": "148",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 139"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "48 Mich. 148",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1398596
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mich/48/0148-01"
+      ]
+    },
+    {
+      "cite": "33 Wis. 185",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8706565
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wis/33/0185-01"
+      ]
+    },
+    {
+      "cite": "93 U. S. 46",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        5645416
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/93/0046-01"
+      ]
+    },
+    {
+      "cite": "47 N. Y. 576",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "14 Pac. Rep. 759",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "17 Fed. Rep. 30",
+      "category": "reporters:federal",
+      "reporter": "F.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "4 Cow. 388",
+      "category": "reporters:state",
+      "reporter": "Cow.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "39 Iowa, 18",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "opinion_index": -1
+    },
+    {
+      "cite": "11 Am. Dec. 562",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "5 Am. Rep. 189",
+      "category": "reporters:state_regional",
+      "reporter": "Am. Rep.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "33 Ind. 191",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "11 Tex. App. 483",
+      "category": "reporters:state",
+      "reporter": "White & W.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "29 Ohio St. 190",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "45 Iowa, 486",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2312662
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/45/0486-01"
+      ]
+    },
+    {
+      "cite": "7 Mont. 42",
+      "category": "reporters:state",
+      "reporter": "Mont.",
+      "case_ids": [
+        2282315
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mont/7/0042-01"
+      ]
+    },
+    {
+      "cite": "3 Wash. T. 518",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        287390
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wash-terr/3/0518-01"
+      ]
+    },
+    {
+      "cite": "3 Wash. T. 3326",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "pin_cites": [
+        {
+          "page": "342"
+        }
+      ],
+      "opinion_index": -1
+    },
+    {
+      "cite": "102 Mass. 80",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        2142921
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mass/102/0080-01"
+      ]
+    },
+    {
+      "cite": "60 Ill. 474",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        8502060
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/60/0474-01"
+      ]
+    },
+    {
+      "cite": "60 Ill. 219",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "43 Ind. 30",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1406951
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/43/0030-01"
+      ]
+    },
+    {
+      "cite": "47 N. Y. 570",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        509478
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ny/47/0570-01"
+      ]
+    },
+    {
+      "cite": "84 Pa. St. 333",
+      "category": "reporters:state",
+      "reporter": "Pa.",
+      "case_ids": [
+        1053526
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/pa/84/0333-01"
+      ]
+    },
+    {
+      "cite": "23 Cal. 306",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2262769
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/23/0306-01"
+      ]
+    },
+    {
+      "cite": "41 Pa. St. 291",
+      "category": "reporters:state",
+      "reporter": "Pa.",
+      "case_ids": [
+        480006
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/pa/41/0291-01"
+      ]
+    },
+    {
+      "cite": "17 Wis. 550",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8709774
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wis/17/0550-01"
+      ]
+    },
+    {
+      "cite": "81 Ill. 359",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        2676466
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill/81/0359-01"
+      ]
+    },
+    {
+      "cite": "45 Iowa, 429",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2312600
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/45/0429-01"
+      ]
+    },
+    {
+      "cite": "38 Iowa, 518",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2303112
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/38/0518-01"
+      ]
+    },
+    {
+      "cite": "34 N. Y. 363",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        16473
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ny/34/0363-01"
+      ]
+    },
+    {
+      "cite": "39 Cal. 412",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2266304
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/39/0412-01"
+      ]
+    },
+    {
+      "cite": "36 N. Y. 639",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        498922
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ny/36/0639-01"
+      ]
+    },
+    {
+      "cite": "14 Pac. Rep. 768",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "pin_cites": [
+        {
+          "page": "774"
+        }
+      ],
+      "opinion_index": 0
+    },
+    {
+      "cite": "93 U. S. 46",
+      "category": "reporters:federal",
+      "reporter": "U.S.",
+      "case_ids": [
+        5645416
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/93/0046-01"
+      ]
+    },
+    {
+      "cite": "45 Iowa, 486",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2312662
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/45/0486-01"
+      ]
+    },
+    {
+      "cite": "7 Mont. 42",
+      "category": "reporters:state",
+      "reporter": "Mont.",
+      "case_ids": [
+        2282315
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mont/7/0042-01"
+      ]
+    },
+    {
+      "cite": "102 Mass. 80",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        2142921
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mass/102/0080-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 919,
+    "char_count": 20543,
+    "ocr_confidence": 0.496,
+    "pagerank": {
+      "raw": 4.03580807328026e-08,
+      "percentile": 0.2056455801091106
+    },
+    "sha256": "7c603287f73c8f88b148fcdb7bd421aa3dccbc7df4d818931c5c6b9c145a8373",
+    "simhash": "1:a261fc1d2f2696d7",
+    "word_count": 3605
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "DuNbaR, Scott and Stiles, J-J., concur.",
+      "Hoyt, J., not sitting."
+    ],
+    "parties": [
+      "Ezra Meeker v. Agustus Gardella, Alexander S. Farquharson, Christena Wagner and Allen J. Miller, Administratrix and Administrator of the estate of William; Wagner, deceased."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nAnders, C. J.\nOn the 24th day of March, 1885, a judgment wras rendered in the district court of the Second judicial district of Washington Territory, holding terms at Tacoma, against appellant, who was defendant, and in favor of appellees, who -were plaintiffs, for the recovery of the possession of certain lands in Pierce county, described in the complaint in this action. Appellant, however, did not relinquish the premises to appellees, but appealed the cause to the supreme court of the territory, which court, on the 4th clay of February, 1886, affirmed the judgment of the court below. Soon after the last mentioned date, appellant surrendered the premises in dispute to appellees. The present action was brought to recover damages for the wrongful withholding, and for use and occupation of the land and premises, during the pendency of the appeal of the former cause to the supreme court, and for the conversion, by appellant, of certain hop poles claimed by ap-pellees. On the land in controversy, there was a cultivated hop yard of about twenty-five acres, a fruit-bearing orchard, and about twenty-five acres of meadow land, besides considerable pasture. Appellant, while in possession from March, 1885, to March, 1886, gathered the hops and fruit, and cut the hay grown on the land, and disposed of the same for his own benefit, and also had the use of the pasture. The principal controversy, during the trial in the lower court, was as to the measure of plaintiff’s damages. But before entering into the discussion of that question, we will advert to some other matters which arose in the course of the trial.\nIt appears from the transcript that in getting a jury to try the cause, the regular panel became exhausted, and while the sheriff of the county was present in the court room, the judge ordered the United States marshal to summon a talesman from the bystanders, which he accordingly did. To this proceeding the defendant objected, and he now assigns the action of the court, in that behalf, as error. For the court to thus order a venire or summons to be served by some other person, when the duly elected and qualified sheriff was present, and, so far as the record shows, not disqualified, was to depart from the usual and regular course of practice; but, as it does not appear that appellant interposed any challenge to the juror so summoned, or that the juror was in any way unfit to try the case, we think that, if the court erred, it was error without prejudice to the defendant. State v. Elliott, 45 Iowa, 486; Territory v. Hart, 7 Mont. 42 (14 Pac. Rep. 768, 774).\nAppellant also claims that the court erred in permitting evidence to go to tbe jury as to the custom of farmers of selling hops while growing and before maturity, and that the court wrongfully allowed plaintiff to show the highest market value of hops before they were gathered or ripe, as well as afterwards. And, under the pleadings, we are of the opinion that such testimony should not have been permitted by the court. It related to a matter of special damage not set up in the pleadings; and, besides, it does not appear that appellees would or could have sold the hops before maturity if they had been in possession of the farm and hop yard themselves.\nCounsel for appellant further contends that the court erred in overruling the demurrer to the amended complaint. He bases his objection to the complaint on the ground that the action should have been brought on the appeal bond of appellant, filed in the action of ejectment. The position of counsel is not tenable. The bond was given to the appellees, not to provide, them any exclusive remedy against appellant for damages, but to indemnify them against payment of costs, and secure to them their damages for being kept out of possession of their property and the satisfaction of the judgment appealed from, in case of its affirmance. Appellees were not bound to sue on the bond, but were at liberty to bring their action for use and occupation directly against the defendant Meeker alone.\nIn proving damages in the court below, plaintiffs were permitted to show the highest market value of the produce of the farm during the year 1885. They claimed that the measure of their damages was the highest market price of the crops taken by defendant, without any diminution on account of expense of gathering and fitting them for market or for use. On the other hand, the defendant insisted that the market price of the various crops at maturity and ungathered, with interest thereon, was the correct measure of damages, and all he ought to pay. We do not think that, in the case as presented on the argument, either rule contended for by the respective counsel is the correct measure of damages. As before stated, the action is for use and occupation. The defendant was not a mere naked trespasser; he was holding under color of right adversely to plaintiffs. And, in that ease, the true measure of damages is the fair rental value of the premises, together with interest thereon to the time of the trial. Sedgwick and Wait on the Trial of Title to Land, 665, 666, and cases cited; Vandevoort v. Gould, 36 N. Y. 639. And the value of the crops raised and harvested by the defendant was immaterial, except so far as it might assist in determining the fair rental value of the premises; and this, no doubt, was the real object of counsel in introducing the testimony above mentioned. Where the action is for use and occupation, the crops raised and harvested by the defendant^ while in exclusive possession, belong to him, and not to the owner of the land. Page v. Fowler, 39 Cal. 412; Stockwell v. Phelps, 34 N. Y. 363; Field on Damages, 593.\nAppellant concedes the highest market value of the crops to be the measure of damages if the detention of the lands was willful, which he claims, however, was not the case. The complaint in this action states that the defendant wrongfully continued to hold the exclusive possession of said premises, notwithstanding the judgment and decree of said district court, from the date of the rendition of said judgment to the month of March, 1886, when he yielded possession to plaintiffs. On the trial in the district court appellees introduced in evidence the pleadings, findings of fact and conclusions of law and judgment of the district court in the original action, as well as the opinion and judgment of the supreme court in the case. The district court in that action found that the defendant held the premises in controversy by color of title adverse to plaintiffs, and allowed him the value of improvements be had placed on the land as a set-off against the damages for detention, but canceled the lease under which he claimed, for the reason that “ the defendant did not, at the time of the making of the lease or at the time of the making of the so-called extension of the same, so fully disclose the facts relating to said premises, to the said Mary I. Walker” (plaintiff’s grantor) “as to enable her to contract intelligently and prudently in reference thereto, nor had she been informed by anybody of the facts necessary to give her an intelligent and correct idea of the character and value of the land described in the so-called lease and extension; her agent, the defendant, was fully informed in regard to these matters, but she had but little or no knowledge in reference thereto, having been absent and away from said premises for a long period of time.” The court gave judgment for the possession of the premises in favor of plaintiffs, as before stated, but awarded no damages for the detention, beyond the value of the improvements, Appellees claim that this documentary evidence shows that the appellant not only wrongfully, but willfully, detained the land from them, up to the time of the judgment in the former action; and that he continued to hold in the same manner, during the time for which damages are now sought. But we think there was no evidence of willfulness in the case, and that the value of the several crops and of the pasturage, less the value of the labor bestowed thereon, is the amount of the damages, upon the theory of the case apparently adopted by counsel. That sum, in the absence of injury to the premises, is all appellees lost by being out of possession, and they should receive no more than a just compensation for the damages suffered.\nThe defendant requested the court below to instruct the j nry as follows:\n“ First: Plaintiffs are entitled to recover fair compensation for whatever actual damages they have suffered by reason of the acts proved in evidence, and complained of in their complaint. Second: They are not entitled to recover anything in excess of such fair compensation. Third: You will decide all the issues in this case according to the weight of evidence. Fourth: The plaintiffs are not entitled to recover any sum whatever, unless the fair preponderance of the evidence shows that a sum as large as that is a just and fair compensation to them for the damage actually suffered by them and complained of in the complaint. Fifth: The amount of your verdict for the plaintiffs will be based upon the evidence, and will consist of the aggregate of the following items: 1. The value of the hay crop at the date proper to harvest it, and as it stood in the field unharvested, together with interest upon that value from that date to the day of your verdict. 2. The value of the fruit crop at the date proper to gather it, and as it hung on the trees ungathered, together with interest thereon from that date to the day of your verdict. 3. The value of the hop crop at the date proper to pick it, and as it hung on the vines unpicked, together with interest on that value from that date to the day of your verdict. 4. The value of the pasturage for each month of the pasturing season, together with interest on each month’s value from the close of the month to the date of your verdict. 5. The value of the hop poles of the plaintiff, removed by the defendant, at the time and place of removal, together with interest thereon from such time to the day of your verdict. 6. There is no evidence in this case that defendant willfully, wantonly, or maliciously, has. withholden from Mary I. Walker, or from plaintiffs, or any of them, possession of the lands described in the complaint. 7. There is no evidence before you that Mr. Ezra Meeker acted otherwise than in actual good faith, under color of title, and in an honest belief that he was in the right in holding possession of the premises described in the complaint pending the appeal to the supreme court. 8. In the absence of willfulness or malice or actual bad faith on Mr. Meeker’s part in using and occupying the premises, pending the appeal to the supreme court, the plaintiffs have no right to claim or recover in this action, on account of the crops taken, a sum as damages which shall include more than the actual value of the crops at the time when taken,together with interest from that time after deducting all that part of such value which is due to the labor and expense of getting and harvesting the crops.”\nTbe court refused to give any of these instructions, and failed to give the same or the substance thereof in any other form or language. They were as favorable to the plaintiffs, under the circumstances of the case, as the law would warrant, and should have been given, especially the last instruction asked. Smith v. Chicago, etc., R. R. Co., 38 Iowa, 518; Chamberlain v. Collinson, 45 Iowa, 429; McLean County Coal Co. v. Long, 81 Ill. 359; Weymouth v. Chicago & Northwestern R. R. Co., 17 Wis. 550; Forsyth v. Wells, 41 Pa. St. 291; Maye v. Yappen, 23 Cal. 306; Ege v. Kills, 84 Pa. St. 333; Stockbridge Iron Co. v. Cone Iron Works, 102 Mass. 80.\nThe court of its own motion instructed the jury upon the law of the case. The defendant’s exception to the charge is “to the giving of which and to the giving of each part thereof.” He did not point out the specific parts of the same to which exception was taken, otherwise than as stated above. The instruction, as given, consisted of a series of separate propositions. And as we cannot say that no part, of the charge was sound, the exception thereto is insufficient. Beaver v. Taylor, 93 U. S. 46; Code of Washington, § 221, subdivision 6; Ayrault v. Pacific Bank, 47 N. Y. 570.\nThe jury returned the following verdict: “ We, the jury in the above entitled cause, find for the plaintiffs, and assess the damages at 13,050 and legal interest.” The verdict was bad for uncertainty, and would not sustain a judgment for any sum whatever, except by treating the words “ and legal interest ” as surplusage. It was the exclusive province of the jury to fix the exact amount of damages by their verdict; and it was error to include in the judgment $600 more than was found by the jury.\nFor the errors above indicated, the judgment of the court below must be reversed, and the cause remanded for a new trial in accordance with this opinion; and it is so ordered.\nDuNbaR, Scott and Stiles, J-J., concur.\nHoyt, J., not sitting.",
+        "type": "majority",
+        "author": "Anders, C. J."
+      }
+    ],
+    "attorneys": [
+      "Roger 8. Greene, for appellant.",
+      "Judson, Sharpstein & Sullivan, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 602.\nDecided February 24, 1890.]\nEzra Meeker v. Agustus Gardella, Alexander S. Farquharson, Christena Wagner and Allen J. Miller, Administratrix and Administrator of the estate of William; Wagner, deceased.\nUSE AND OCCUPATION — MEASURE OP DAMAGES — EVIDENCE-EXCEPTION TO INSTRUCTIONS — UNCERTAIN VERDICT — SUMMONING TADESMAN.\nWhere the court orders the United States marshal to summon a talesman from the bystanders to fill an exhausted panel, the sheriff being present, and, so far as the record shows, not disqualified, and the defendant objects but does not interpose any challenge to the juror, and it does not appear that the juror was in any way unfit to try the case, there is no error prejudicial to the defendant-.\nIn an action for damages for the detention of premises on which there was a hop yard, it is error to permit the introduction of evidence to show the custom of farmers of selling hops while growing, and to show the highest market value of hops before they were gathered or ripe.\nWhere plaintiff has obtained judgment in an action of ejectment, and defendant appeals, filing bond therefor, in a subsequent action by plaintiff against defendant to recover damages for use and occupation pending the appeal, plaintiff is not bound to sue on the appeal bond.\nIn an action for use and occupation the true measure of damages where defendant holds under color of title adversely to plaintiff, is the fair rental value of the premises, together with interest thereon, to the time of the trial, and it is error to permit evidence of the highest market value of the produce of a farm during the year, for the purpose of proving damages.\nWhere instructions consisted of a series of separate propositions, and defendant’s exception to the charge was “to the giving of which and to the giving of each part thereof,” not otherwise pointing the specific parts to which exception was taken, the exception is insufficient, as the court can not say that no part of the charge was sound.\nIn an action for use and occupation a verdict assessing “damages at $3,050, and legal interest,” is bad for uncertainty, and will not sustain a judgment unless the words “and legal interest ” be treated as surplusage.\nAppeal .from District Gourt, Pierce Gounty.\nThe facts are sufficiently stated in the opinion.\nRoger 8. Greene, for appellant.\nUnder Code Wasb. T., §§ 468, 762, the facts stated in the complaint did not constitute a good cause of action. For the time covered by any stay bond plaintiffs were by statute limited to their remedy upon that bond. The penalty, terms and conditions of that bond are essential facts to constitute a cause of action for withholding possession during the appeal for which it was given.\nExpress statute makes it the course of the court for the sheriff to select the talesmen. Code Wash. T. § 206.\nEvidence of any highest market value was inadmissible unless prefaced by issue of willfulness and evidence of willfulness. No evidence of market value was so prefaced, and the true measure of damages was actual value of crops and pasturage, unharvested and ungrazed, at the place and fit times for harvesting and depasturage; or, to put it differently, the actual values then and there of the pasturage when grazed, and of the harvested crops, less the reasonable expenses of harvesting, curing and baling. StocJcbridge Iron Go. v. Gone Iron Worlcs, 102Mass. 80; Egev. Kille, 84Pa. St. 883 ; E. E. Bolles Wooden Ware Go. v. United States, 16 Otto, 432; Code Wash. T., §541. Evidence of any market value prior to the time of harvesting, or taking away the crops or pasturage, was inadmissible, no matter what the custom of farmers as to selling crops before ripe may have been. For no damage mentioned in the complaint accrued, until the crops, etc., were taken and appropriated; and no evidence of custom was admissible, unless in aid of the admissibility of such prior market value. A special damage, by reason of the withholding possession during that part of the year prior to harvest, making it impracticable for plaintiffs to dispose of the crops for prices that might otherwise have been realized, should have been averred in the complaint to prepare the way for proof of the custom, and of the prior market value. The district judge erred in giving the jury as a measure of damages, “the highest market price during the year for any or all the produce or use of the farm, allowing nothing to the defendant for any expense or labor on the same.” Moore, v. Oróse, 43 Ind. 30-34; Stilwell v. Barnett, 60 Ill. 219; Tripp v. Qrouner, 60 Ill. 474; Stockbridge Iron Go. v. Cone Iron Works, 102 Mass. 80.\nThough there are cases in our reports deciding that specification by assignment of error is necessary, there is no case to the effect that it is necessary to specify exclusively in an exception the particular instruction complained of. The British Bark Latona v. McAllep, 3 Wash. T. 3326, 342; Swift v. Stine, 3 Wash. T. 518-520.\nJudson, Sharpstein & Sullivan, for appellees.\nAppellant contends, that for the time covered by the stay bond plaintiffs in the court below were by statute limited to their remedy upon that bond. We answer, that there could be no liability upon the bond until the damages sustained had been fixed by the judgment of some court of competent jurisdiction. In an action to so establish the damages sustained, the bond would be wholly immaterial.\nCalling talesmen is no exclusive right of the sheriff. In contemplation of law, the court calls the talesmen. The sheriff only acts under the direction of' the court. Code Wash. T., § 206.\nWhen appellant accepted the juror without objection he waived all objection to the manner in which he was called. Territory v. Hart, 7 Mont. 42 (14 Pac. Eep. 768, 774); State v. Elliott, 45 Iowa, 486; Erwin v. State, 29 Ohio St. 190; Lum v. State, 11 Tex. App. 483.\nEvidence of the market value of hops before harvesting was properly admissible, it being shown that it was the custom of farmers to sell tbeir hops before they are ripe. It being admitted by appellant that if Meeker’s conduct was willful, that then he was liable for the highest market price obtainable for the hops, and his willfulness being shown, it follows that plaintiffs had the right to show the value of this crop from the time it had an established market value up to and including the time of its removal from the premises. Defendant is not charged with taking and carrying away this crop, but he is charged with unlawfully withholding these premises from plaintiffs. For doing this, without right, the highest market value of the crops raised has been fixed by the decisions of numerous courts as the measure of damages. Ellis v. Ware, 33 Ind. 191 (5 Am. Rep. 189); Willie v. Carter, 11 Am. Dec. 562, and note; Stewart v. Phillips, 39 Iowa, 18; Silslmry v. McCoon, 3 Comst. 379; Patckin v. Kelley,Pac. Rep. 347; Dewey v. Osborn, 4 Cow. 388; Gaines v. City of New Orleans, 17 Fed. Rep. 30.\nThis court will not review the action of the court below in giving and refusing to give certain instructions because the exceptions to the ruling of the court were general. Woods v. Berry, 14 Pac. Rep. 759; Cadwell v. Murphy, 11 N. T. 416; Walsh v. Kelley, 40 N. T. 556; Ayrault v. Pacific Bank, 47 N. Y. 576; Beaser v. Taylor, 93 U. S. 46; Yates v. Bachley, 33 Wis. 185; Hopkins Manufacturing Go. v. Aurora, etc., Co., 48 Mich. 148."
+  },
+  "file_name": "0139-01",
+  "first_page_order": 167,
+  "last_page_order": 176
+}

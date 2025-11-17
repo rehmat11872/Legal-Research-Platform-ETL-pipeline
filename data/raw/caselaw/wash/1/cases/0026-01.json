@@ -1,0 +1,369 @@
+{
+  "id": 8530472,
+  "name": "Mary J. McMillan v. Othelia Mau and Herman J. Saddler",
+  "name_abbreviation": "McMillan v. Mau",
+  "decision_date": "1890-01-28",
+  "docket_number": "No. 596",
+  "first_page": "26",
+  "last_page": "29",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 26"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "27 Ill. 393",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5249304
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/27/0393-01"
+      ]
+    },
+    {
+      "cite": "23 Ind. 208",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "20 Ind. 510",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "18 Ind. 580",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "16 Ind. 457",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "14 Ind. 523",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1440099
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/14/0523-01"
+      ]
+    },
+    {
+      "cite": "14 Iowa, 438",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2294925
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/14/0438-01"
+      ]
+    },
+    {
+      "cite": "46 Tex. 478",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "case_ids": [
+        2158971
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/tex/46/0478-01"
+      ]
+    },
+    {
+      "cite": "44 Tex. 236",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "51 Tex. 559",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "57 Tex. 31",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "case_ids": [
+        2177523
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/tex/57/0031-01"
+      ]
+    },
+    {
+      "cite": "12 Kan. 98",
+      "category": "reporters:state",
+      "reporter": "Kan.",
+      "case_ids": [
+        586563
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/kan/12/0082-01"
+      ]
+    },
+    {
+      "cite": "15 Iowa, 145",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2293349
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/15/0145-01"
+      ]
+    },
+    {
+      "cite": "15 Iowa, 141",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2293385
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/15/0141-01"
+      ]
+    },
+    {
+      "cite": "23 Minn. 435",
+      "category": "reporters:state",
+      "reporter": "Minn.",
+      "case_ids": [
+        549681
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/minn/23/0435-01"
+      ]
+    },
+    {
+      "cite": "50 Cal. 544",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2318149
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/50/0544-01"
+      ]
+    },
+    {
+      "cite": "14 Minn. 147",
+      "category": "reporters:state",
+      "reporter": "Minn.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "60 Mich. 643",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1421434
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mich/60/0643-01"
+      ]
+    },
+    {
+      "cite": "3 Nev. 182",
+      "category": "reporters:state",
+      "reporter": "Nev.",
+      "case_ids": [
+        4648155
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/nev/3/0182-01"
+      ]
+    },
+    {
+      "cite": "22 Ark. 400",
+      "category": "reporters:state",
+      "reporter": "Ark.",
+      "case_ids": [
+        8726950
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ark/22/0400-01"
+      ]
+    },
+    {
+      "cite": "38 Ohio St. 530",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "case_ids": [
+        912539
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ohio-st/38/0530-01"
+      ]
+    },
+    {
+      "cite": "35 Cal. 385",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "12 Cal. 114",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2200568
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/12/0114-01"
+      ]
+    },
+    {
+      "cite": "41 Cal. 34",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        4391748
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/41/0034-01"
+      ]
+    },
+    {
+      "cite": "23 Cal. 415",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2262907
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/23/0415-01"
+      ]
+    },
+    {
+      "cite": "57 Cal. 437",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2290344
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/57/0437-01"
+      ]
+    },
+    {
+      "cite": "63 Cal. 36",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2286592
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/63/0036-01"
+      ]
+    },
+    {
+      "cite": "69 Cal. 458",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2312980
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/69/0458-01"
+      ]
+    },
+    {
+      "cite": "45 Cal. 696",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2335240
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/45/0696-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 452,
+    "char_count": 6228,
+    "ocr_confidence": 0.474,
+    "pagerank": {
+      "raw": 4.03580807328026e-08,
+      "percentile": 0.2056430703102768
+    },
+    "sha256": "002a77580880c77b18dedee77dd803f035440192fef4441f63daa4b3d8f146ab",
+    "simhash": "1:a8edbcca334a649e",
+    "word_count": 1122
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Andebs, C. J., and Hoyt, Stiles and Dunbar, JJ., concur."
+    ],
+    "parties": [
+      "Mary J. McMillan v. Othelia Mau and Herman J. Saddler."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nScott, J.\nAppellees move to dismiss the appeal herein for various reasons. The only one that seems to need •consideration is as to whether the notice of an appeal was sufficient.\nIt appears that the notice was given in open court within the time allowed by law, but at a subsequent term of the court. It does not appear that appellees were present, and they contend that notice should have been served upon them to appear, as the appeal notice was not given at the term of court when judgment was rendered. We do not think the point well taken, and hold that the notice was sufficient under the law. The motion is therefore denied.\nThis case comes here upon an agreed statement of facts.\nAppellant is the widow of James McMillan, who at the time of his death owned certain lands in Pierce county. He left several minor children. While his estate was-being administered upon in the probate court, appellant petitioned said court to set aside a homestead under \\ 1460 of the code, as subsequently amended in the laws of 1885-6, at page 170.\nIt appears that appellees obtained a judgment against James McMillan and filed a transcript thereof in tbe auditor’s office, and that the same became a lien, generally, upon his real estate under § 321 of the code; that after said lien attached said James McMillan, with his family, moved upon the land which appellant petitioned the probate court to set aside as such homestead; that the family has since continued to reside thereon; and that no claim of a homestead had been made prior to the filing of said petition.\nAppellees filed objections to the allowance of such homestead, setting up their judgment lien, and maintaining that as the lien was obtained before McMillan moved upon the land, or took any step to claim the same as a homestead, that the lien takes precedence of appellant’s claim. The probate court sustained this view, and refused to set the same aside. An appeal was taken to the district court, where the decision of the probate court was sustained, and an appeal was then taken to this court.\nWe think that under the laws relating to the selection of homesteads, the action of the probate and district courts was erroneous; that the obtaining of a general judgment lien does not cut off the subsequent selection of a homestead at any time before sale.\nTherefore the judgment is reversed, and the cause remanded for further proceedings in accordance with this opinion.\nAndebs, C. J., and Hoyt, Stiles and Dunbar, JJ., concur.",
+        "type": "majority",
+        "author": "Scott, J."
+      }
+    ],
+    "attorneys": [
+      "J'udson, Sharpstein & Sullivan, for appellant.",
+      "G. M. Haller, G. D. Young and Andrew Woods, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 596.\nDecided January 28, 1890.]\nMary J. McMillan v. Othelia Mau and Herman J. Saddler.\nHOMESTEAD — JUDGMENT MEN — NOTICE OF APPEAR.\nNotice of appeal given in open court within the time allowed by law, but at a term of court subsequent to the term when judgment was rendered, is sufficient, though appellees were not present, nor had notice been served on them to appear.\nUnder the laws relating to the selection of homesteads (Code Wash. T., § 1460; Acts 1885-6, p. 170), the obtaining of a general judgment lien does not cut off the subsequent selection of a homestead, at any time before sale to satisfy the judgment.\nAppeal from District Court, Fierce County.\nThe facts are fully stated in the opinion.\nJ'udson, Sharpstein & Sullivan, for appellant.\n\"Where the deceased was at the time of his death residing with his family on the premises, the probate court bad no discretion but to set aside the homestead. Code Wash. T., H 1460-1; Acts 1883, p. 44; Acts 1885-6, p. 170-1; In re Estate of James Ballentine, 45 Cal. 696; In re Estate-of Bridget Davis, 69 Cal. 458; In re Estate of II. S. Burton, 63 Cal. 36; In re Estate of W. H. Moore, 57 Cal. 437.\nUpon an application to set asideahome.stead, the probate court has no jurisdiction to determine the title, or w'hether or not any liens exist; the only question the court can determine is as to the value of the property sought to be set aside as a homestead. In re Estate of James, 23 Cal. 415; Rich v. Tubbs, 41 Cal. 34; In re Estate of Tompkins, 12 Cal. 114.\nThe homestead is to be set apart in pursuance of the statute in force at the time when the order is made, and the interest therein which the widow will take is to be determined by the same statute. Sulzberger v. Sulzberger, 35 Cal. 385.\nNot only is the judgment debtor entitled to a homestead after judgment, but he may select it even after levy and before sale. Code Wash. T., § 342; Glose v. Sinclair, 38 Ohio St. 530; Tomlinson v. Swinney, 22 Ark. 400; Nevada Bank of San Francisco v. Treadway, 17 Fed. Bep. 887; Hawthorne v. Smith, 3 Nev. 182.\nThe homestead law should be liberally construed in favor of the debtor; it is not in derogation of the common law, while the law allowing creditors to sell a debtor’s land is. 3 Black Com. 418; Riggs v. Sterling, 60 Mich. 643 (27 N. W. Bep. 705).\nG. M. Haller, G. D. Young and Andrew Woods, for appellees.\nAs to service of notice of intention to appeal, counsel cited Code Wash. T., §§ 746, 72, 2140; Melville v. Ghe-halis County, 13 Pac. Bep. 904; Parker v. J)'Acres, 13 Pac. Bep. 903.\nHad James McMillan any right of homestead in this property, as against the attaching creditors? His only claim rests upon § 342 of the code, but the land is only “ exempt from attachment, which is occupied by him as a homestead.” It must, therefore, be occupied in fact as a home at the time of the attachment or it is not exempt. It is conceded that if at the time of the attachment it was not so occupied, the attachment lien became impressed upon the property and held it for the satisfaction of the judgment afterwards recovered. (Code, 174.) Nothing that the defendant could do would divest the lien or destroy or impair the security. 1 Wade, Attachment, $ 211; Waples, Attachment, p. 168; Thomp. Homestead Ex. §§ 317, 318, *648-650, 654; Freemau, Executions, § 249; Tuttle v. Hoive, 14 Minn. 147; McCauley’s Estate, 50 Cal. 544; Kelly v. Dill, 23 Minn. 435; Hannah v. Felt, 15 Iowa, 141; Ryan v. Wessels, 15 Iowa, 145; Bidlene v. Hiatt, 12 Kan. 98; Broolcs v. Chatham, 57 Tex. 31; Baird v. Trice, 51 Tex. 559; 44 Tex. 236 and 598; 46 Tex. 478; 14 Iowa, 438; 14 Ind. 523; 16 Ind. 457; 18 Ind. 580; 20 Ind. 510; 23 Ind. 208; 27 Ill. 393."
+  },
+  "file_name": "0026-01",
+  "first_page_order": 54,
+  "last_page_order": 57
+}

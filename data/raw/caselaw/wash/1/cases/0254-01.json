@@ -1,0 +1,77 @@
+{
+  "id": 8530661,
+  "name": "Charles Q. Martin v. Whitman County",
+  "name_abbreviation": "Martin v. Whitman County",
+  "decision_date": "1890-05-28",
+  "docket_number": "No. 45",
+  "first_page": "254",
+  "last_page": "257",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 254"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "20 Pac. Rep. 599",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    }
+  ],
+  "analysis": {
+    "cardinality": 330,
+    "char_count": 5528,
+    "ocr_confidence": 0.482,
+    "sha256": "612b16ef70c7ec41e1b250161b8e2ae36e42eddfe768110c6a0ed295c0a59d84",
+    "simhash": "1:5eee9f8e6f526481",
+    "word_count": 987
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Akdebs, O. J., and Scott,' J., concur.",
+      "Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "Charles Q. Martin v. Whitman County."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nStiles, J.\nAppellant brought suit against Whitman county upon a contract made with him by the board of county commissioners by an order spread upon its minutes in the following words: “It is hereby ordered that C. Q. Martin make a tax list of all taxes delinquent in Whitman county, and that he receive therefor five per cent, on the total amount of said tax list. That said five per cent, is to be paid out of the tax due Whitman county on said tax list as it is collected.” The supreme court of the territory in Martin v. Whitman County, 20 Pac. Rep. 599, held the making of this contract to have been within the power of the board of commissioners. This, therefore, is the law of the case. See O. R. & N. Co. v. Dacres, ante, p. 195. Thecause was tried upon its merits, in accordance with that opinion, upon a complaint alleging the list to have been, made by plaintiff, showing $68,576.25 delinquent taxes due the county, and the sum of $2,000 thereof actually collected. The truth of these allegations, and others showing the refusal of the board to allow more than five per cent, of the money collected, was admitted. The answer of the defendant alleged that the list prepared by the plaintiff was so carelessly and negligently prepared that it wras useless for the purpose for which it was designed, viz.: the collection of the taxes delinquent; but no proof seems to have been offered to sustain these averments, and the case was submitted to the.jury, after a refusal of the court to direct a verdict for the plaintiff for $2,000, and upon the court’s direction to find for plaintiff for $100 and costs.\nThe request to charge necessarily involved a construction of the terms of the contract by the court on the question whether the services of the plaintiff were to be compensated by the payment of an amount equal to five per cent, of the total amount of delinquent taxes discovered and listed by him, out of the first money derived from that source, or five per cent, of the money collected without regard to the gross delinquency. The court, as has been observed, instructed that only five per cent, of the amount collected had been stipulated for, and plaintiff appealed. We are well satisfied that the construction given to the contract was wrong. Indeed, as we view it, it was not subject to construction at all, but was plainly such an agreement as the plaintiff contends it to be. Upon a retrial of the case, therefore, unless the defendant can show the truth of the matters alleged in its answer, judgment must be entered for plaintiff for the amount collected up to five per cent, of $68,576.25. Upon so plain a case it would be within the power, and it would ordinarily be the inclination of this court, without ordering a new trial, to amend the judgment of the court below; but in the case at bar the contract made, in view of the short time occupied by the plaintiff in the performance of the work (barely three months), seems to have been so recklessly improvident and unbusinesslike a transaction on the part of the commissioners, that we think that justice requires that the county have an opportunity to avail itself of the alleged worthlessness of plaintiff's work, as shown in its answer.\nThe judgment is reversed, and a new trial ordered in accordance herewith.\nAkdebs, O. J., and Scott,' J., concur.\nDunbar, J., not sitting.",
+        "type": "majority",
+        "author": "Stiles, J."
+      },
+      {
+        "text": "Hoyt, J.\n(dissenting). — I am unable to agree with the majority of the court in their conclusions as to this case. The order relied upon as a contract was made by a body representing the county, which is a necessary part of the government of the state, and, therefore, in the strictest sense, a public body. The rule is well settled that any and all acts of such a public body, when alleged as the foundation of a claim by a private person against such body, must be construed in favor of the public and against such private person. It follows that if the order in question is capable of two constructions, that one must be given it that will best protect the rights of the public. I think the order in question might well be construed as it has been by the majority of the court; but I also think it capable of the construction contended for by the defendant; that the compensation of five per cent, attached to the entire amount of the tax list, but became due and payable only upon such portion of said amount as was, from time to time, collected; and this construction, being in the interest of the public and being also reasonable and just as between the parties, while the other construction makes it unreasonable and oppressive to the public, and I think it ought to be adopted by the court.\nIn my opinion the judgment appealed from should be affirmed.",
+        "type": "dissent",
+        "author": "Hoyt, J."
+      }
+    ],
+    "attorneys": [
+      "P. G. Sullivan, Frank II. Brown and D. J. Croivley, for appellant.",
+      "W. G. Jones, Attorney General, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 45.\nDecided May 28, 1890.]\nCharles Q. Martin v. Whitman County.\nCONTRACT — CONSTRUCTION — COLLECTION OF DELINQUENT TAXES.\nWhere plaintiff contracted with a county to “ make a tax list of all taxes delinquent ” in the county, for which he was to receive “ five per cent, on the total amount of said tax list, to be paid out of the tax due the county on said tax list as it is collected,” plaintiff is entitled to receive five per cent of the total amount of the delinquent list out of the taxes first collected, and not merely five per cent, of the amount collected.\nAppeal from District Court, Whitman County.\nThe facts are fully stated in the opinion.\nP. G. Sullivan, Frank II. Brown and D. J. Croivley, for appellant.\nW. G. Jones, Attorney General, for appellee."
+  },
+  "file_name": "0254-01",
+  "first_page_order": 282,
+  "last_page_order": 285
+}

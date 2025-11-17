@@ -1,0 +1,153 @@
+{
+  "id": 8530522,
+  "name": "J. A. Silsby v. Clayton Aldridge, R. B. Hoy and James Brewer",
+  "name_abbreviation": "Silsby v. Aldridge",
+  "decision_date": "1890-02-13",
+  "docket_number": "No. 26",
+  "first_page": "117",
+  "last_page": "120",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 117"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "3 Wash. T. 107",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        286982
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wash-terr/3/0107-01"
+      ]
+    },
+    {
+      "cite": "36 Cal. 414",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2207115
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/36/0414-01"
+      ]
+    },
+    {
+      "cite": "35 Cal. 404",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2305320
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/35/0404-01"
+      ]
+    },
+    {
+      "cite": "14 Cal. 85",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2238202
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/14/0085-01"
+      ]
+    },
+    {
+      "cite": "22 Cal. 140",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "8 Wash. T. 318",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "20 Pac. Rep. 578",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "13 Pac. Rep. 715",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "3 Wash. T. 318",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        287859
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-terr/3/0318-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 337,
+    "char_count": 5241,
+    "ocr_confidence": 0.507,
+    "pagerank": {
+      "raw": 6.341732104498043e-07,
+      "percentile": 0.9587240414402538
+    },
+    "sha256": "04c370c327954dd55e57bbace52d5e62d6a5babce00a07ca8cd50933acc5962f",
+    "simhash": "1:2bc3da7b071edaab",
+    "word_count": 883
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Andebs, C. J., and Hoyt, Scott and Dunbae, JJ., concur."
+    ],
+    "parties": [
+      "J. A. Silsby v. Clayton Aldridge, R. B. Hoy and James Brewer."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nStiles, J.\nPlaintiffs in the court below alleged that they were the owners of two oxen and their yoke, which property the defendant had taken into his possession unlawfully and without plaintiffs’ consent, and they demanded the return of the property. Defendant denied the ownership of the property by plaintiffs, and the unlawfulness of the taking, and alleged title in himself. At the trial, plaintiffs, to sustain their allegation of ownership produced, and, over the objection of the defendant, were allowed to put in evidence a chattel mortgage executed by certain third parties to the plaintiffs, covering the. oxen in question and other property. The testimony on the part of the plaintiffs showed that the mortgage debt was not yet due, and that the mortgage had not been foreclosed. It did not appear that the mortgaged property had ever been in the possession of the plaintiffs, but it had remained in the possession of the mortgagors until a short time previous to the commencement of the action, when, upon the written request of one of the mortgagors, it had been delivered by the other mortgagor to the defendants The mortgage contained the usual provisions against removal and disposition by the mortgagors. A motion for a nonsuit was made by the defendant and denied by the court, and there was a verdict for the plaintiffs. There were other matters complained of by the plaintiff in error, but they grew out of the value accorded to the chattel mortgage, and need not be touched upon.\nIn our judgment, the chattel mortgage, under the statutes of Washington, did not convey to the holders any title to the property in question. Chapter 141 of the code provides ample means for the creditor when his security is threatened, and the common-law right of possession seems to be completely abrogated in that regard. Therefore, proof of the existence of the mortgage did not tend to support the allegation 'of ownership, and the motion for a nonsuit should have been granted.\nWe are urged to hold that under § 108 of the code there was an immaterial variance which could have been cured by amendment; but it was not a mere variance but a failure of proof; indeed, had the facts been pleaded, instead of the mere conclusion of ownership, under our view of the chattel mortgage act, plaintiffs would have no cause of action. While the mortgage was not foréelos d the mortgagors could have recovered the possession, or if the possession of the defendant endangered the security of the plaintiffs, they could, under the statutes, have the property taken into possession and held for disposal according to the provisions of § 1989, et seq. Byrd v. Forbes, 3 Wash. T. 318 (13 Pac. Rep. 715); Marsh v. Wade, 20 Pac. Rep. 578.\nThe judgment is reversed, with directions to the successor of the court below to sustain the defendant’s motion for a nonsuit, and dismiss the action.\nAndebs, C. J., and Hoyt, Scott and Dunbae, JJ., concur.",
+        "type": "majority",
+        "author": "Stiles, J."
+      }
+    ],
+    "attorneys": [
+      "Charles H. Ayer, for plaintiff in error.",
+      "Root & Mitchell, and B. F. Dennison, for defendants in error."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 26.\nDecided February 13, 1890.]\nJ. A. Silsby v. Clayton Aldridge, R. B. Hoy and James Brewer.\nREPLEVIN —■ CHATTEL MORTGAGE — VARIANCE.\nIn an action of replevin, where personal property had been mortgaged to plaintiffs by third parties, and afterwards, but prior to the maturity of the debt, delivered by the mortgagors to defendant, it is a failure of proof, and not a mere variance curable by amendment, to prove the existence of the mortgage in support of the allegation of plaintiff’s ownership.\nError to District Court, Thurston County.\nAction of replevin by Aldridge and others against Silsby to recover two oxen and their yoke, mortgaged to plaintiffs by third persons, and afterwards delivered by mortgagors to defendant, though the debt was not yet due, and the mortgage contained the usual provision against removal and disposition by the mortgagors.\nCharles H. Ayer, for plaintiff in error.\nThe mortgagee is not in a position to maintain replevin. His remedy is by foreclosure, which is an equitable action, admirably fitted for trying the rights of all parties who claim an interest in the subject-matter. Code Wash. T., H 1986, 1989, 1995 and 1998; Byrd v. Forbes, 8 Wash. T. 318; Marsh v.Wade, 20 Pac. Eep. 578.\nRoot & Mitchell, and B. F. Dennison, for defendants in error.\nWhether defendants in error were owners of the property, or owners of a special property therein as mortgagees, is immaterial. Code Wash. T., ?¿?¿ 1810, 105, 106, 108 and 118.\nA right to immediate possession will sustain suit in re-plevin. Wells on Replevin, 32, 95-7, 102, 107; hazard v. Wheeler, 22 Cal. 140.\nThe moment mortgagor gave defendant an order for the mortgaged property the mortgagees became, by express-terms of the mortgage, entitled to immediate possession of said property. The title immediately vested in mortgagees, subject only to the right of mortgagor to have same sold, and absolute against all others. Wells on Replevin, 222cs, 228; Boone on Mortgages, §§ 256, 258; Hachett v. Manlove, 14 Cal. 85; Heyland v. Badger, 35 Cal. 404; Wright v. Ross, 36 Cal. 414.\nUnder our statutes alleging ownership, but proving special property, is not a material variation. The defendant was not misled. Code Wash. T., 105-107; Chambers v. Hoover, 3 Wash. T. 107."
+  },
+  "file_name": "0117-01",
+  "first_page_order": 145,
+  "last_page_order": 148
+}

@@ -1,0 +1,267 @@
+{
+  "id": 8530441,
+  "name": "The Tacoma Lumber and Manufacturing Company v. The City of Tacoma",
+  "name_abbreviation": "Tacoma Lumber & Manufacturing Co. v. City of Tacoma",
+  "decision_date": "1890-01-23",
+  "docket_number": "No. 592",
+  "first_page": "12",
+  "last_page": "15",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 12"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "22 Barb. 622",
+      "category": "reporters:state",
+      "reporter": "Barb.",
+      "case_ids": [
+        4983148
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/barb/22/0622-01"
+      ]
+    },
+    {
+      "cite": "8 Johns. 421",
+      "category": "reporters:state",
+      "reporter": "Johns.",
+      "case_ids": [
+        2134248
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/johns/8/0421-01"
+      ]
+    },
+    {
+      "cite": "4 N. Y. 195",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        2005574
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ny/4/0195-01"
+      ]
+    },
+    {
+      "cite": "76 Am. Dec. 237",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "8 Wis. 255",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8712336
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wis/8/0255-01"
+      ]
+    },
+    {
+      "cite": "45 Wis. 222",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8705301
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wis/45/0222-01"
+      ]
+    },
+    {
+      "cite": "5 Hun, 499",
+      "category": "reporters:state",
+      "reporter": "Hun,",
+      "opinion_index": -1
+    },
+    {
+      "cite": "95 Am. Dec. 504",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "47 Ill. 497",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5269287
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/47/0497-01"
+      ]
+    },
+    {
+      "cite": "71 Am. Dec. 268",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "65 Tex. 443",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "case_ids": [
+        2204545
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/tex/65/0443-01"
+      ]
+    },
+    {
+      "cite": "68 Me. 552",
+      "category": "reporters:state",
+      "reporter": "Me.",
+      "case_ids": [
+        8845602
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/me/68/0552-01"
+      ]
+    },
+    {
+      "cite": "48 Ill. 77",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "3 Ohio St. 172",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "case_ids": [
+        505186
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ohio-st/3/0172-01"
+      ]
+    },
+    {
+      "cite": "31 Gratt. 812",
+      "category": "reporters:state",
+      "reporter": "Gratt.",
+      "case_ids": [
+        6717781
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/va/72/0573-01"
+      ]
+    },
+    {
+      "cite": "29 Iowa, 55",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2281494
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/29/0055-01"
+      ]
+    },
+    {
+      "cite": "44 Iowa, 134",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        103814
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/44/0134-01"
+      ]
+    },
+    {
+      "cite": "58 Am. Dec. 622",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "4 Ind. 95",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1450651
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/4/0095-01"
+      ]
+    },
+    {
+      "cite": "26 Wis. 231",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "opinion_index": -1
+    }
+  ],
+  "analysis": {
+    "cardinality": 445,
+    "char_count": 6290,
+    "ocr_confidence": 0.495,
+    "pagerank": {
+      "raw": 4.03580807328026e-08,
+      "percentile": 0.2056417188801355
+    },
+    "sha256": "e01ba2dcdfe978bdd5aff9b4a19d8097fd52df6e498c4b55d55adf17f4eed103",
+    "simhash": "1:bcc026f49059cc45",
+    "word_count": 1152
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "ÁNDees, C. J., and Dunbae, Scott, and Stiles, JJ., «concur."
+    ],
+    "parties": [
+      "The Tacoma Lumber and Manufacturing Company v. The City of Tacoma."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nHoít, J.\nPlaintiff in error sued the defendant in error to recover the sum of seven hundred dollars as damages for burning of saw logs alleged to have been caused by the negligence of defendant in kindling fires, in the opening of Pacific avenue, a street in the city of Tacoma.\nIssues were joined, trial had, and verdict and judgment for defendant.\n- The court instructed the jury upon the subject of contributory negligence by plaintiff, and the only question presented by the record and argued here is as to the propriety of such instructions.\nThe only evidence upon that subject was to the effect that plaintiff had cut the logs in question upon lands adjoining said street in the month of February,- and had left' them on the ground where cut until they were destroyed in August following; that the logs were in the midst of thick brush and weeds, which extended to the limits of the street in question.\nDid this testimony tend to show such negligence on the part of the plaintiff as could be held to have contributed to the destruction of said logs by the fire set by the defendant in the opening of said street?\nIf it did, the action of the court below was correct, as it is the province of the jury to pass upon the sufficiency of the evidence; but if it did not, then the action of such •court was wrong, as it is error to submit to a jury an issue in regard to which no evidence has been introduced.\nWe are of the opinion that the latter proposition is true, .and that the testimony did not, in the least degree, show such negligence on the part of the plaintiff, as, under the law, could be held to have contributed to the loss.\nIn fact, it seems to us that the plaintiff was guilty of no negligence whatever, as we think he had a perfect right to cut the logs and leave them upon the premises as he did, and was entitled, at any and all times, to have them projected from the wrongful, or negligent, acts of any and all persons.\nIn this view of the undisputed evidence in the case, it follows that there was no question of the negligence of the plaintiff having contributed to the loss for the jury to ■decide, and that the giving of the instruction complained of was error, for which the judgment must be reversed, and the cause remanded for a new trial; and it is so ordered.\nÁNDees, C. J., and Dunbae, Scott, and Stiles, JJ., «concur.",
+        "type": "majority",
+        "author": "Hoít, J."
+      }
+    ],
+    "attorneys": [
+      "Judson v. Sharp stein <& Sullivan, for plaintiff in error.",
+      "Thomas Carroll and W. H. Snell, for defendant in error."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 592.\nDecided January 23, 1890.]\nThe Tacoma Lumber and Manufacturing Company v. The City of Tacoma.\nCONTRIBUTORY NEGLIGENCE — INSTRUCTIONS.\nIn an action for damages for the destruction of logs by fire, negligently set by defendant in opening a street, the fact that plaintiff had cut the logs, upon lands adjoining the street, in the month of February, and had left them upon the ground where cut, lying in the midst of thick brush and weeds, which extended to the limits of said street, until their destruction in August, does not constitute contributory negligence on the part of plaintiff.\nUnder such circumstances, an instruction by the court that it was a question for the jury to decide whether the negligence of plaintiff contributed to the loss, is erroneous.\nError to District Court, Pierce County.\nThe southern end of Pacific avenue, in the city of Tacoma, for a distance of about one-fourth of a mile, had been opened as a narrow road through standing timber.. The land adjoining was the property of the Tacoma Land Company, who gave appellant the privilege of cutting the timber thereon, and taking the logs. The trees had been cut by appellant about the month of February, 1887, and allowed to remain where they fell all summer. About the month of August, 1887, the city of Tacoma ordered said narrow road in Pacific avenue to be opened to a width of twenty-four feet, and cleared from stumps, logs and brush. In doing this fire escaped to the adjoining lands, and destroyed a part of appellant’s logs.\nOn the trial of the cause the court, among other instructions, gave the following: “ If you shall find thatplaintiffs permitted their logs to remain an unreasonable time laying upon the ground surrounded by brush, grass and combustible material, and that his doing so amounts to negligence on the part of plaintiff, and that this directly contributed to the injuries sustained by plaintiff, then your verdict should be for defendant.”\nThe appellant assigned as errors the giving of the instruction above, and the insufficiency of the evidence to justify the verdict in favor of defendant.\nJudson v. Sharp stein <& Sullivan, for plaintiff in error.\nThe doctrine of contributory negligence has no application to the facts proved in this case. Kellogg v. Chicago, etc.,Ry. Co., 26 Wis. 231, et seq.; Weymire v. Wolfe, 3 N. W. Eep. 541; Wright v. Brown, 4 Ind. 95 (58 Am. Dec. 622); Austin v. New Jersey, etc., Co., 43 N. T. 75; Davis v. Mann, 10 Mees. & W. 545; Williams v. K. P. 11. R. Co., 14 N. W. Eep. 97; Cooper v. Central Railroad, 44 Iowa, 134-8; Spencer v. Illinois, etc., R. R. Co., 29 Iowa, 55; McKean v. B. C. R. & N. Ry. Co., 7 N. W. Eep. 505; Richmond, etc., Co., v. Anderson's Adm’rs, 31 Gratt. 812; Kerwhacker v. Cleveland, etc., Co. ,3 Ohio St. 172-184; Beems v. Chicago, etc., R. R. Co., 12 N. W. Eep. 222; Toledo, etc.. By. Co. v. Bray, 57111. 514; Illinois, etc. B. B. Co. v. Wren, 48 Ill. 77; O'Brien v. McGlinchy, 68 Me. 552; Missouri Pacific By. Co. v. Weisen, 65 Tex. 443; Shearm. & Red. Neg. (2d ed.) \\ 25; Whart. Neg. §§ 823, 324, 328, 335; 2 Thomp. Neg. pp. 1154, 1157.\nThomas Carroll and W. H. Snell, for defendant in error.\nOwners of property contiguous to a street or railroad are equally chargeable with the company for want of care. Stone v. Gardner, 71 Am. Dec. 268; Ohio, etc., B. B. Co. v. Slmnefielt, 47 Ill. 497 (S. 0. 95 Am. Dec. 504); Collins v. Neto York, etc., ■ R. B. Co., 5 Hun, 499; Murphy v. Chicago, etc., B. R. Co., 45 Wis. 222 (S. 0. 32 Am. Rep. 72l); Pero v. Buffalo, etc., II. B. Co., 22 N. T. 214.\nAppellee had a right to build fires to open up the street. It was impossible to clear the land in any other way, and an action will not lie for doing a lawful act in a careful manner. Fahn v. Richart, 8 Wis. 255 (S. 0. 76 Am. Dec. 237); Badclff v. Brooklyn, 4 N. Y. 195; Clark v. loot, 8 Johns. 421; Stewart v. Hawley, 22 Barb. 622."
+  },
+  "file_name": "0012-02",
+  "first_page_order": 40,
+  "last_page_order": 43
+}

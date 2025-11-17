@@ -1,0 +1,64 @@
+{
+  "id": 8530981,
+  "name": "E. L. Derrickson v. J. W. Griffiths and Edward Metcalfe",
+  "name_abbreviation": "Derrickson v. Griffiths",
+  "decision_date": "1890-12-10",
+  "docket_number": "No. 61",
+  "first_page": "446",
+  "last_page": "446",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 446"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 65,
+    "char_count": 561,
+    "ocr_confidence": 0.535,
+    "sha256": "07d6c2476588566755758858cd6fecd2d41e0d51f9edbae129264b866a616767",
+    "simhash": "1:744ad6740bd76ccf",
+    "word_count": 95
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Scott, Hoyt and Stiles, JJ., concur."
+    ],
+    "parties": [
+      "E. L. Derrickson v. J. W. Griffiths and Edward Metcalfe."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nDunbar, J.\nFor the reasons given in the case of William Ritchie v. J. W. Griffiths and Edward Metcalfe, ante, p. 429, the judgment of the lower court is reversed, and the case is remanded to said court with instructions to proceed in accordance with this opinion.\nAnders, C. J., and Scott, Hoyt and Stiles, JJ., concur.",
+        "type": "majority",
+        "author": "Dunbar, J."
+      }
+    ],
+    "attorneys": [
+      "Bush & Noyes, for appellant.",
+      "Johnson & Moody, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 61.\nDecided December 10, 1890.]\nE. L. Derrickson v. J. W. Griffiths and Edward Metcalfe.\nAppeal from Superior Court, Clallam County.\nBush & Noyes, for appellant.\nJohnson & Moody, for appellees."
+  },
+  "file_name": "0446-01",
+  "first_page_order": 474,
+  "last_page_order": 474
+}

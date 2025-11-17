@@ -1,0 +1,65 @@
+{
+  "id": 8530890,
+  "name": "Fabien S. Potvin v. John E. McCorvey",
+  "name_abbreviation": "Potvin v. McCorvey",
+  "decision_date": "1890-11-19",
+  "docket_number": "No. 101",
+  "first_page": "389",
+  "last_page": "389",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 389"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 72,
+    "char_count": 620,
+    "ocr_confidence": 0.502,
+    "sha256": "f004ac392bffa4da4d6fca826faed3e418c4302944f768004737b537de193790",
+    "simhash": "1:954d904caeacbc1c",
+    "word_count": 106
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Scott, Stiles and Hoyt, JJ., concur.",
+      "Anders, C. J., not sitting."
+    ],
+    "parties": [
+      "Fabien S. Potvin v. John E. McCorvey."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nDunbar, J.\nThe record in this case shows that there was no judgment rendered in the court below, and that the appeal was taken from the order of the court sustaining the demurrer to the intervenor’s complaint. An appeal cannot be taken to this court from such an order. The appeal will be dismissed, with costs to appellee.\nScott, Stiles and Hoyt, JJ., concur.\nAnders, C. J., not sitting.",
+        "type": "majority",
+        "author": "Dunbar, J."
+      }
+    ],
+    "attorneys": [
+      "Palmer & Easly, for appellant.",
+      "Neagle De Steiguer & Ryan, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 101.\nDecided November 19, 1890.]\nFabien S. Potvin v. John E. McCorvey.\nAppeal from Superior Court, King County.\nPalmer & Easly, for appellant.\nNeagle De Steiguer & Ryan, for appellee."
+  },
+  "file_name": "0389-01",
+  "first_page_order": 417,
+  "last_page_order": 417
+}

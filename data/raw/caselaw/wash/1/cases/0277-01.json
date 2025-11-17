@@ -1,0 +1,93 @@
+{
+  "id": 8530701,
+  "name": "J. E. Terry v. The State of Washington",
+  "name_abbreviation": "Terry v. State",
+  "decision_date": "1890-05-31",
+  "docket_number": "No. 48",
+  "first_page": "277",
+  "last_page": "279",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 277"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "90 Mo. 163",
+      "category": "reporters:state",
+      "reporter": "Mo.",
+      "case_ids": [
+        456841
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mo/90/0163-01"
+      ]
+    },
+    {
+      "cite": "83 Ky. 95",
+      "category": "reporters:state",
+      "reporter": "Ky.",
+      "case_ids": [
+        4398486
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ky/83/0095-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 262,
+    "char_count": 4218,
+    "ocr_confidence": 0.503,
+    "pagerank": {
+      "raw": 7.393646428796957e-08,
+      "percentile": 0.4425061074989314
+    },
+    "sha256": "72e9c2d461e228c5b39af66fc160609cda68e7615199403b76265ed33d4bccf0",
+    "simhash": "1:dce8c340cc461f9a",
+    "word_count": 745
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Hoyt, Scott and Stiles, <JJ., concur."
+    ],
+    "parties": [
+      "J. E. Terry v. The State of Washington."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nDunbar, J.\nThe indictment under which the appellant was convicted of larceny was under § 835 of the code, and, omitting the formal parts, was as follows:\n“The said J. E. Terry, on the 25th day of May, A. D. 1889, in the county of King, in the district aforesaid, then and there being the agent of one W. H. Gleason for sale of a certain horse, then and there the personal property of said W. H. Gleason, did then and there sell the said horse to one F. E. Scott for the sum and price of one hundred and ninety dollars, and did then and there by virtue of said employment receive from said E. E. Scott as the purchase price of said horse, and as the personal property of said Gleason, the sum of one hundred and fifty dollars lawful money of the United States, and the promissory note of said Scott for forty dollars; and did then and there willfully, fraudulently and feloniously take and secrete the whole of said money with the intent thereby to embezzle and fraudulently convert the same to his own use. Contrary to the form of the statute,” etc.\nSeveral points are raised by the appellant, but the one to which the court will address itself as being decisive of the case is, “ that the omission to charge in the indictment that the defendant was an agent for hire” is fatal. The court below held that the words ‘ ‘ for hire ” did not apply to “any officer, agent, clerk or servant,” but only to any one included in the word person, and that the word “person” as used in that statute meant any person other than an officer, agent, clerk, or servant, and that the words “for hire ” only applied to such other persons. This construction of § 835, as an independent section, is not in harmony ■with the rule of ejusdem generis, that, in the construction of statutes, contracts and other instruments, where an enumeration of specific things is followed by a general word or phrase, the latter is held to refer to things.of the same kind as those specified. But outside of this rule of construction, the enactment of § 836, which must be construed in connection with § 835, by its terms included in the proviso, expressly covers cases of embezzlement by the same classes of persons mentioned in § 835, “without hire,” showing conclusively that in the legislative mind the words “ for hire ” were intended to apply to all persons mentioned-in § 835. On any other theory the proviso would be meaningless.\nWe are, therefore, of the opinion that the omission to charge in the indictment, that the defendant was an agent for hire, is fatal. The legislature not having provided any punishment for crimes specified in the proviso in § 836, that portion of the law is inoperative.\nThe cause will be remanded to the court below with instructions to discharge the defendant, appellant.\nAnders, C. J., and Hoyt, Scott and Stiles, <JJ., concur.",
+        "type": "majority",
+        "author": "Dunbar, J."
+      }
+    ],
+    "attorneys": [
+      "Bonald, Piles & Relfe, for plaintiff in error.",
+      "W. C. Jones, Attorney General, and W. D. Fenton, for The State."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 48.\nDecided May 31, 1890.]\nJ. E. Terry v. The State of Washington.\nINDICTMENT — EMBEZZLEMENT — CONSTRUCTION OF STATUTE.\nAn indictment for embezzlement by an agent which does not allege that the defendant was an agent for hire, is fatally defective under the provisions of Code Wash. T., § 835, as the words “for hire,” in said section, qualify each of the classes of persons enumerated therein.\nError to Superior Court, King County.\nIndictment against J. E. Terry for larceny. The facts sufficiently appear in the opinion.\nBonald, Piles & Relfe, for plaintiff in error.\nThe omission to charge in the indictment that the defendant was an agent “ for hire ” is fatal. The court below held that the words “ for hire ” did not apply to “ any officer, agent, clerk or servant,” but only any one included in the word “person,” and that the word “person” as used in that statute meant any person other than an officer, agent, clerk or servant, and that the words “for hire ” only applied to such persons. The familiar rule of ejusdem generis not only settles this, but that the word “person ” used in such a connection can only include those of the class described in preceding clause. Endlich, In-terp. St., §§ 405-7; Barbour v. Louisville, 83 Ky. 95; State v. Crisham, 90 Mo. 163.\nW. C. Jones, Attorney General, and W. D. Fenton, for The State."
+  },
+  "file_name": "0277-01",
+  "first_page_order": 305,
+  "last_page_order": 307
+}

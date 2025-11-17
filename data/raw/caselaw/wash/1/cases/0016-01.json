@@ -1,0 +1,111 @@
+{
+  "id": 8530445,
+  "name": "George Lewis Gower v. Lillian Norton Gower",
+  "name_abbreviation": "Gower v. Gower",
+  "decision_date": "1890-01-23",
+  "docket_number": "No. 593",
+  "first_page": "16",
+  "last_page": "17",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 16"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "2 Wash. T. 308",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "1 Wash. T. 51",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "33 Cal. 323",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2264227
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/33/0323-01"
+      ]
+    },
+    {
+      "cite": "67 Pa. St. 36",
+      "category": "reporters:state",
+      "reporter": "Pa.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "51 Iowa, 534",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2323981
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/51/0534-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 254,
+    "char_count": 3368,
+    "ocr_confidence": 0.492,
+    "pagerank": {
+      "raw": 2.982330158572608e-07,
+      "percentile": 0.8511073425516313
+    },
+    "sha256": "f602a04bead7619545502614f649840ca83ac27d20c335fb65016790db3bc766",
+    "simhash": "1:b6d07b61d20d1df2",
+    "word_count": 588
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Stiles, Hoyt, Dunbar and Scott, JJ., concur."
+    ],
+    "parties": [
+      "George Lewis Gower v. Lillian Norton Gower."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nAnders, C. J.\nThe court below rendered an affirmative decree in this cause in favor of appellant, the defendant therein.\nAfter the term of the district court at which said decree was entered, but within five months subsequent to its adjournment, the plaintiff (appellee herein) applied to the court, in the usual manner, to vacate said decree, which was accordingly done. From this order of the district court defendant appeals.\nAppellee moves to dismiss the appeal for the reason that the order appealed from was not a final judgment or decision, and, therefore, not reviewable in this court.\nIn the case of Lilienthal v. Wright, recently decided by this court, ante, p. 1, we held that an order of the district court vacating a judgment at the same term at which it was rendered, was not subject to review in this court. And as we are of the opinion that § 109 of the code extends the time during which the court or judge may grant relief from the effects of judgments, for the period of five mouths after the adjournment of the term when rendered, the motion must be governed by that opinion and decided accordingly.\nIt follows, therefore, that the motion must be sustained and the appeal dismissed; and it is so ordered.\nStiles, Hoyt, Dunbar and Scott, JJ., concur.",
+        "type": "majority",
+        "author": "Anders, C. J."
+      }
+    ],
+    "attorneys": [
+      "G. H. Hanford, for appellant.",
+      "Campbell & Poiuell, Carroll & Coiner, and Mitchell, Ash-ton & Chapman, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 593.\nDecided January 23, 1890.]\nGeorge Lewis Gower v. Lillian Norton Gower.\nJUDGMENT — VACATING — APPEALABLE ORDER.\nUnder § 109, Code Wash. T., an order of the district court vacating a judgment within five months subsequent to the adjournment of the term when rendered, is not subject to review in the supreme-court, and therefore not appealable.\nAppeal from District Court, Pierce County.\nAction by appellee in tbe district court, bolding terms at. Tacoma, to recover certain real estate. On tbe 20tb day May, 1888, tbe case came on regularly for trial before the judge at bis chambers. No proof to sustain the allegations-of tbe complaint was offered, and tbe court made its findings, and decree in favor of appellant. On the 6tb day of October, 1888, appellee filed a petition and motion to set aside-tbe findings and decree and to reopen tbe case, filing affidavits therewith. The judge, after hearing on tbe petition, made an order on November 3, 1888, granting the prayer-of tbe petition. To reverse tbe decision of tbe court in. granting said petition, this appeal has been taken.\nG. H. Hanford, for appellant.\nThe order vacating tbe judgment, being tbe conclusion of a special proceeding, is a final decision, and is reviewable in this court. Code Wash. T., §§ 445, 446; Dryden v. Wyllis,. 51 Iowa, 534.\nCampbell & Poiuell, Carroll & Coiner, and Mitchell, Ash-ton & Chapman, for appellee.\nTne action of the court in granting a motion to set aside a judgment is discretionary, and not to be reviewed in any appellate court. Code Wash. T., §§ 109, 436; Whitesidesv. Logan, 17 Pac. Pep. 34; Bolton v. McKinley, 22 111. 203;-. Breden v. Gilliland 67 Pa. St. 36; Kelly v. High, IS. E. Pep. 561; Francis v. Cox, 33 Cal. 323.\nThe order of the district court allowing a trial of this cause upon its merits is not a final decision within the meaning of the organic act, authorizing appeal to the supreme court. Rev. Stat. U. S. § 1869; McCormick v. Walla Walla, etc., R. R. Co., 1 Wash. T. 51‘2; N. P. R. R. Co. v. Wells, Fargo & Co., 2 Wash. T. 308."
+  },
+  "file_name": "0016-01",
+  "first_page_order": 44,
+  "last_page_order": 45
+}

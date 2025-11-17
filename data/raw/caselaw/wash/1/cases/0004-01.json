@@ -1,0 +1,117 @@
+{
+  "id": 8530420,
+  "name": "Ira Cogswell, W. E. Wilson and Thomas Forrest v. Charles H. Hogan, John Northover and F. J. Johnson",
+  "name_abbreviation": "Cogswell v. Hogan",
+  "decision_date": "1890-01-22",
+  "docket_number": "No. 18",
+  "first_page": "4",
+  "last_page": "5",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 4"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "2 Wash. T. 109",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        1826022
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wash-terr/2/0109-01"
+      ]
+    },
+    {
+      "cite": "22 How. 290",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        1137369
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/us/63/0290-01"
+      ]
+    },
+    {
+      "cite": "38 Cal. 286",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2246120
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/38/0286-01"
+      ]
+    },
+    {
+      "cite": "1 Wash. T. 421",
+      "category": "reporters:state",
+      "reporter": "Wash. Terr.",
+      "case_ids": [
+        784364
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wash-terr/1/0421-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 242,
+    "char_count": 3240,
+    "ocr_confidence": 0.52,
+    "pagerank": {
+      "raw": 4.03580807328026e-08,
+      "percentile": 0.2056411396957892
+    },
+    "sha256": "a3dbe83bb428793e263ea4932f9d3c57b4ab68d9d5419fbbccbb6a62d826ffe7",
+    "simhash": "1:3612f92c22068058",
+    "word_count": 594
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Soott, DuNbar and Stiles, JJ., concur."
+    ],
+    "parties": [
+      "Ira Cogswell, W. E. Wilson and Thomas Forrest v. Charles H. Hogan, John Northover and F. J. Johnson."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nHoyt, J.\nThe notice of appeal in this cause was not filed or served until long after the expiration of the time provided by statute in which an appeal can be taken. And the question presented by the motion to dismiss is as to whether or not an appeal thus taken can avail the parties thereto.\nThat the notice of appeal is the essential step in bringing a case to this court is not questioned, but it is claimed by counsel for plaintiff in error, that the limitation as to time of appeal can be waived by the parties, and that there has been such waiver in this case. It is not necessary for us to decide as to said alleged waiver, as, in our opinion, it could not, if expressly made, give this court jurisdiction of a cause that was not brought here within the time prescribed by statute.\nWe agree with the conclusions of the supreme court of the territory as expressed by Justice GREENE in the case of Stark v. Jenkins, 1 Wash. T. 421, that the limitation of the time of appeal “ is in the interest of the commonwealth, that there be an end of litigation, and is mandatory on the courts.”\nAt the expiration of the time limited the cause of action is an adjudicated matter, and no consent of parties nor willingness of courts can recall a controversy thus wisely, by limitation of law, passed into the realm of ended suits. That such is the universal construction of such statutes is abundantly proved by the authorities. See Fairchild v. Daten, 38 Cal. 286; Yturbide v. U. S., 22 How. 290. If this limitation was one that could be waived by the parties at all, then it could be waived at any time, and, if the parties should desire, this court would have to review causes in which final judgments had been rendered five, twenty-five, or one hundred years, and, as the legislature of course never intended this result, we must hold that it intended that there could be no extension of the limited time.\nThe motion filed in this cause is broader than it should be, but, in the view we have taken, this is immaterial.\nThe motion to dismiss the appeal must be granted, and it is so ordered.\nAnders, C. J., and Soott, DuNbar and Stiles, JJ., concur.",
+        "type": "majority",
+        "author": "Hoyt, J."
+      }
+    ],
+    "attorneys": [
+      "F. Campbell and John V Evans for plaintiffs in error.",
+      "Parsons & Cadwell, for defendants in error."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 18.\nDecided January 22, 1890.]\nIra Cogswell, W. E. Wilson and Thomas Forrest v. Charles H. Hogan, John Northover and F. J. Johnson.\nAPPEAR •— TIME — WAIVER.\nThe limitation as to time of appeal from the district to the supreme court cannot be waived by parties to a suit; and no such waiver, express or implied, will give the supreme court jurisdiction of a cause that is not appealed within the time prescribed by statute.\nError to District Court, Pierce County.\nOn the 21st day of March, 1888, final judgment was entered in favor of defendants in error, and it was not until the 3d day of June, 1889, that notice of appeal was served and filed in this cause, by plaintiffs in error.\nF. Campbell and John V Evans for plaintiffs in error.\nParsons & Cadwell, for defendants in error.\nNo appeal having been taken in the time allowed by law, consent of parties, or willingness of judge to hear, can not give the supreme court jurisdiction. Stark v. Jenkins, 1 Wash. T. 421j Blinn v. Crosby, 2 Wash. T. 109; Code Wash. T., H 458-461; Acts 1883, p. 59."
+  },
+  "file_name": "0004-01",
+  "first_page_order": 32,
+  "last_page_order": 33
+}

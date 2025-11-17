@@ -1,0 +1,69 @@
+{
+  "id": 8530696,
+  "name": "State of Washington v. So Ho Me",
+  "name_abbreviation": "State v. So Ho Me",
+  "decision_date": "1890-05-31",
+  "docket_number": "No. 43",
+  "first_page": "276",
+  "last_page": "276",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 276"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 69,
+    "char_count": 564,
+    "ocr_confidence": 0.487,
+    "pagerank": {
+      "raw": 4.518461695170957e-08,
+      "percentile": 0.28305086512765804
+    },
+    "sha256": "e8363c5b683e740b53fb5e87c3ac69d3bf7ddb1b941fa57cf87874e8974e2ad9",
+    "simhash": "1:4903d0a86185f83a",
+    "word_count": 100
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Stiles, J., concurs.",
+      "Hovt, J., concurs in the result.",
+      "Anders, O. J., and Dunbar, J., not sitting."
+    ],
+    "parties": [
+      "State of Washington v. So Ho Me."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nSoott, J.\nThis ease is in the same condition as State v. So Ho Ge, just decided.\nThe order sustaining the motion in arrest of judgment is reversed, and the court below is directed to sentence the defendant for manslaughter.\nStiles, J., concurs.\nHovt, J., concurs in the result.\nAnders, O. J., and Dunbar, J., not sitting.",
+        "type": "majority",
+        "author": "Soott, J."
+      }
+    ],
+    "attorneys": [
+      "Wellington M, Ciarle, Thomas H. Brents, and W. C. Jones, Attorney General, for The State."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 43.\nDecided May 31, 1890.]\nState of Washington v. So Ho Me.\nError to Superior Court, Walla Walla County.\nWellington M, Ciarle, Thomas H. Brents, and W. C. Jones, Attorney General, for The State."
+  },
+  "file_name": "0276-01",
+  "first_page_order": 304,
+  "last_page_order": 304
+}

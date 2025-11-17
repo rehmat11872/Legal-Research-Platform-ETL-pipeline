@@ -1,0 +1,64 @@
+{
+  "id": 8530975,
+  "name": "A. J. Andressen v. J. W. Griffiths and Edward Metcalfe",
+  "name_abbreviation": "Andressen v. Griffiths",
+  "decision_date": "1890-12-10",
+  "docket_number": "No. 60",
+  "first_page": "445",
+  "last_page": "445",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 445"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 65,
+    "char_count": 561,
+    "ocr_confidence": 0.526,
+    "sha256": "4e1440447b025549f8dfc92354d87cc57363d49a4cdbb97f2b3ad53a8fc60cff",
+    "simhash": "1:5c4ad6c60ec7edca",
+    "word_count": 95
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Anders, C. J., and Scott, Hoyt and Stiles, JJ., concur."
+    ],
+    "parties": [
+      "A. J. Andressen v. J. W. Griffiths and Edward Metcalfe."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nDunbar, J.\nFor the reasons given in the case of William Ritchie v. J. W. Griffiths and Edward Metcalfe, ante, p. 429, the judgment of the lower court is reversed, and the cause is remanded to said court with instructions to proceed in accordance with this opinion.\nAnders, C. J., and Scott, Hoyt and Stiles, JJ., concur.",
+        "type": "majority",
+        "author": "Dunbar, J."
+      }
+    ],
+    "attorneys": [
+      "Bush & Noyes, for appellant.",
+      "Johnson & Moody, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 60.\nDecided December 10, 1890.]\nA. J. Andressen v. J. W. Griffiths and Edward Metcalfe.\nAppeal from Superior Court, Clallam County.\nBush & Noyes, for appellant.\nJohnson & Moody, for appellees."
+  },
+  "file_name": "0445-01",
+  "first_page_order": 473,
+  "last_page_order": 473
+}

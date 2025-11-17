@@ -1,0 +1,68 @@
+{
+  "id": 8531040,
+  "name": "John F. Terry and J. B. Alexander, Jr., v. Harrison Clothier and J. E. Smith, Administrators, et al.",
+  "name_abbreviation": "Terry v. Clothier",
+  "decision_date": "1890-12-19",
+  "docket_number": "No. 117",
+  "first_page": "475",
+  "last_page": "476",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 475"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 210,
+    "char_count": 2763,
+    "ocr_confidence": 0.508,
+    "pagerank": {
+      "raw": 1.0535543514741648e-07,
+      "percentile": 0.5547255843873523
+    },
+    "sha256": "145b412837311e576858926ff615d6fad7035f05d73537f88ad86d35bd49c7d8",
+    "simhash": "1:39b7ac737c4682d8",
+    "word_count": 461
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "ÁNDers, 0. J., and Hoyt, Stiles and Scott, JJ., concur."
+    ],
+    "parties": [
+      "John F. Terry and J. B. Alexander, Jr., v. Harrison Clothier and J. E. Smith, Administrators, et al."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nDurbar, J.\nIt appears from the complaint in this case that the plaintiffs were not parties interested in the estate. No one else has a right to object to a confirmation of sale. This being true, the complaint did not state facts to constitute a cause of action, and the demurrer was properly sustained. Other questions were raised in the case, but as the judgment of this court sustaining the demurrer on this point disposes of the case, it is not necessary to enter into their discussion.\nThe judgment of the court below is affirmed, with costs.\nÁNDers, 0. J., and Hoyt, Stiles and Scott, JJ., concur.",
+        "type": "majority",
+        "author": "Durbar, J."
+      }
+    ],
+    "attorneys": [
+      "Sinclair, Waugh & Payne, and Strudwiclc, Peters & Gollins, for appellants.",
+      "Ronald & Piles, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 117.\nDecided December 19, 1890.]\nJohn F. Terry and J. B. Alexander, Jr., v. Harrison Clothier and J. E. Smith, Administrators, et al.\nDECEDENT'S ESTATE — SETTING- ASIDE SALE — PARTIES.\nObjections to the confirmation of sale of a decendent’s real estate can be made only by parties interested in the estate.\nAppeal from Superior Court, Skagit County.\nThis was an action originally brought by Caroline Ball, personally, and as guardian of her infant children, together with J. F. Terry and J. B. Alexander, Jr., as co-plaintiffs, against Harrison Clothier and J. E. Smith, administrators of the estate of Jesse B. Ball, deceased, the husband of said Caroline, and J. E. Millett and Charles yon Pressentin, as defendants, to set aside and vacate the sale of the land of said intestate, made under the order of the probate court by the said Clothier and Smith, administrators, as fraudulent and void. After said original complaint was filed, Caroline Ball directed that her name and that of her wards be dropped from the suit; whereupon the other plaintiffs, J. F. Terry and J. B. Alexander,'filed an amended complaint, making Caroline Ball and her wards co-defendants with those previously joined. The amended complaint alleged that the attorneys of plaintiffs attended at the probate court, within the time limited by law for the purpose of putting on an increased bid of ten per cent., exclusive of expenses of a new sale, upon the price bid at the fraudulent sale of the land, and for the purpose of objecting- to the confirmation of said sale, and were prevented from so doing by the probate judge purposely absenting himself from his office, to prevent such objection to the fraudulent sale being made; and that plaintiffs were able, ready and willing at the time last mentioned to pay said increased sum for said land. Demurrer to the amended complaint sustained, and Iilaintiffs electing to stand upon the complaint, the court gave judgment dismissing the action, from which judgment plaintiffs appeal.\nSinclair, Waugh & Payne, and Strudwiclc, Peters & Gollins, for appellants.\nRonald & Piles, for appellees."
+  },
+  "file_name": "0475-01",
+  "first_page_order": 503,
+  "last_page_order": 504
+}

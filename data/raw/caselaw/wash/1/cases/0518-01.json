@@ -1,0 +1,363 @@
+{
+  "id": 8531131,
+  "name": "Van Buren Clark v. Lincoln County",
+  "name_abbreviation": "Clark v. Lincoln County",
+  "decision_date": "1889-01-29",
+  "docket_number": "No. 588",
+  "first_page": "518",
+  "last_page": "520",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 518"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "44 Am. Rep. 185",
+      "category": "reporters:state_regional",
+      "reporter": "Am. Rep.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "30 Minn. 96",
+      "category": "reporters:state",
+      "reporter": "Minn.",
+      "case_ids": [
+        8875291
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/minn/30/0096-01"
+      ]
+    },
+    {
+      "cite": "25 Am. Rep. 730",
+      "category": "reporters:state_regional",
+      "reporter": "Am. Rep.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "54 Ala. 639",
+      "category": "reporters:state",
+      "reporter": "Ala.",
+      "case_ids": [
+        5611181
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ala/54/0639-01"
+      ]
+    },
+    {
+      "cite": "35 Am. Rep. 151",
+      "category": "reporters:state_regional",
+      "reporter": "Am. Rep.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "95 Ill. 148",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        2721035
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill/95/0148-01"
+      ]
+    },
+    {
+      "cite": "4 Am. Rep. 450",
+      "category": "reporters:state_regional",
+      "reporter": "Am. Rep.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "21 Mich. 84",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1315424
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich/21/0084-01"
+      ]
+    },
+    {
+      "cite": "47 Am. Rep. 534",
+      "category": "reporters:state_regional",
+      "reporter": "Am. Rep.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "90 N. C. 437",
+      "category": "reporters:state",
+      "reporter": "N.C.",
+      "case_ids": [
+        8696709
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/nc/90/0437-01"
+      ]
+    },
+    {
+      "cite": "23 Am. Rep. 332",
+      "category": "reporters:state_regional",
+      "reporter": "Am. Rep.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "122 Mass. 344",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        2134634
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mass/122/0344-01"
+      ]
+    },
+    {
+      "cite": "8 Am. Rep. 653",
+      "category": "reporters:state_regional",
+      "reporter": "Am. Rep.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "55 Ill. 346",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5272364
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill/55/0346-01"
+      ]
+    },
+    {
+      "cite": "63 Am. Dec. 345",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "17 Ill. 143",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        2591593
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill/17/0143-01"
+      ]
+    },
+    {
+      "cite": "20 Mich. 148",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1939935
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich/20/0148-01"
+      ]
+    },
+    {
+      "cite": "11 Am. Dec. 161",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "1 Pick. 179",
+      "category": "reporters:state",
+      "reporter": "Pick.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "103 Mass. 129",
+      "category": "reporters:state",
+      "reporter": "Mass.",
+      "case_ids": [
+        2146285
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mass/103/0129-01"
+      ]
+    },
+    {
+      "cite": "47 Vt. 386",
+      "category": "reporters:state",
+      "reporter": "Vt.",
+      "case_ids": [
+        4442297
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/vt/47/0386-01"
+      ]
+    },
+    {
+      "cite": "41 Ga. 225",
+      "category": "reporters:state",
+      "reporter": "Ga.",
+      "case_ids": [
+        849099
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ga/41/0225-01"
+      ]
+    },
+    {
+      "cite": "49 Ala. 110",
+      "category": "reporters:state",
+      "reporter": "Ala.",
+      "case_ids": [
+        5479515
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ala/49/0110-01"
+      ]
+    },
+    {
+      "cite": "45 Ala. 176",
+      "category": "reporters:state",
+      "reporter": "Ala.",
+      "case_ids": [
+        3003112
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ala/45/0176-01"
+      ]
+    },
+    {
+      "cite": "28 Am. Dec. 352",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "54 Miss. 363",
+      "category": "reporters:state",
+      "reporter": "Miss.",
+      "case_ids": [
+        11260822
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/miss/54/0363-01"
+      ]
+    },
+    {
+      "cite": "6 Cent. Law J. 434",
+      "category": "journals:journal",
+      "reporter": "N.C. Cent. L.J.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "36 Mo. 555",
+      "category": "reporters:state",
+      "reporter": "Mo.",
+      "case_ids": [
+        988073
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mo/36/0555-01"
+      ]
+    },
+    {
+      "cite": "21 Cal. 426",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2260823
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/cal/21/0426-01"
+      ]
+    },
+    {
+      "cite": "82 Am. Dec. 63",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "11 Mich. 88",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1918121
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich/11/0088-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 434,
+    "char_count": 5161,
+    "ocr_confidence": 0.522,
+    "pagerank": {
+      "raw": 8.146316005029315e-08,
+      "percentile": 0.474417813548203
+    },
+    "sha256": "99637886e3636da3cced38acbe9b4a63158599e67b2cb9712471a8f668dcfe3f",
+    "simhash": "1:2023ad8e2245ea3b",
+    "word_count": 893
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Bubke, C. J., and Allyn, J., concur."
+    ],
+    "parties": [
+      "Van Buren Clark v. Lincoln County."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nNash, J.\nThis action was brought by appellant to recover from defendant the sum of $15,100 for damages suffered by him from injuries received as alleged in the complaint. Defendant demurred to the complaint, the demurrer was sustained, and exception taken. Plaintiff declining to amend, the action was dismissed. Plaintiff appeals, assigning as errors the order sustaining the demurrer and the order dismissing the action. The questions raised by demurrer were, (1) that no cause of action can be maintained against a county of this kind and character; (2) that, even if an action does exist, the claimant, before bringing suit or action, must make out his claim of demand and present the same to the board of county commissioners for their allowance or rejection, and that suit must be brought within three months thereafter.\nThere is some conflict of authority at common law as to whether a county is ever liable in this class of cases; but the decided weight — we might add, the overwhelming weight — of authority is against this right. Bee 1 Thomp. Keg. 616, and notes following, and a great number of cases there cited, including decisions from most of our states.\nJudge Dillon, in his work on Municipal Corporations, says: “It is almost universally considered that they [meaning quasi municipal corporations,such as counties, etc.] are not liable to a civil action for damages occasioned by defective roads and bridges under their control as public agents, unless so declared by statute.” Dill. Mun. Corp. (2d ed.), 785. And Judge Cooley, in his work on Torts, p. 622, makes a much broader statement when he says: “It is well settled that at common law a municipal corporation is not liable to an individual for neglect to keep a highway in repair, whereby he suffers an injury in using it.” We think, however, that this is too broad as applied to a municipal corporation, but not too broad as applied to a county. It may, however, be broadly stated that American courts have agreed that counties are not liable to a private action for damages sustained by any one in consequence of failing to keep in repair their highways and bridges. Larkin v. Saginaw Co., 11 Mich. 88; 82 Am. Dec. 63; Hedges v. Madison Co., 1 Gilman, 567; Huffman v. San Joaquin Co., 21 Cal. 426; Reardon v. St. Louis Co., 36 Mo. 555; Swineford v. Franklin Co., 6 Cent. Law J. 434; Brabham v. Hinds Co., 54 Miss. 363; 28 Am. Dec. 352; Covington Co. v. Kinney, 45 Ala. 176; Sims v. Butler Co., 49 Ala. 110; Scales v. Chattahoochee Co., 41 Ga. 225.\nIn New England, towns and cities, which includes villages, are charged with the duty of repairing both highways and bridges, but are not held liable at common law to pay damages to individuals injured by their negligence in not keeping their highways and bridges in repair. Brown v. Fairhaven,47 Vt. 386; Com. v. Newburyport, 103 Mass. 129; Com. v. Charlestown, 1 Pick. 179; 11 Am. Dec. 161. Michigan holds the same. Leoni v. Taylor, 20 Mich. 148. Counties partake of the immunities of states, and are not subject to liabilities of this character. Browning v. City of Spring field, 17 Ill. 143; 63 Am. Dec. 345, and note; Town of Waltham v. Kemper, 55 Ill. 346; 8 Am. Rep. 653; Hill v, Boston, 122 Mass. 344-351; 23 Am. Rep. 332; White v. Commissioners, 90 N. C. 437; 47 Am. Rep. 534; Detroit v. Blackeby, 21 Mich. 84; 4 Am. Rep. 450; Hollenbeck v. Winnebago County, 95 Ill. 148; 35 Am. Rep. 151; Askew v. Hale County, 54 Ala. 639; 25 Am. Rep. 730; Dosdall v. Olmsted County, 30 Minn. 96; 44 Am. Rep. 185. This last-named case is strikingly like the one now under consideration, and it was held that an action like this would not lie.\nThe rights of the individual are held to yield to the public benefit, and his losses are damnum absque injuria. To permit suits of this kind to be brought against counties would be productive of frequent, vexatious, and interminable litigation; and, while this should not stand in the way of anyone’s legal right, it ought not to be permitted, unless clearly warranted by law expressly provided by statute. While some courts in this country seem inclined to hold the right to bring suits of this character, the courts in England are wholly against the right, and the great majority of our states having similar provisions in their statutes to our own are against it. In harmony with the great weight of authority in this country, this court holds that the action cannot be maintained.\nIt is wholly unnecessary to pass upon the remaining point raised by the demurrer. Judgment of the court below is affirmed.\nBubke, C. J., and Allyn, J., concur.",
+        "type": "majority",
+        "author": "Nash, J."
+      }
+    ],
+    "attorneys": [
+      "Allen & Crowley, for appellant.",
+      "N. T. Gaton, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 588.\nDecided January 29, 1889.]\nVan Buren Clark v. Lincoln County.\nCOUNTIES — LIABILITIES — DEFECTIVE SIDEWALKS.\nA county is not liable for personal injuries caused by a defective sidewalk under its control.\nAppeal from District Gourt, Walla Walla Gounty.\nAction by Yan Burén Clark against Lincoln County for personal injuries sustained by stepping upon an alleged defective sidewalk. A demurrer to the complaint was sustained, and plaintiff appeals.\nAllen & Crowley, for appellant.\nN. T. Gaton, for appellee."
+  },
+  "file_name": "0518-01",
+  "first_page_order": 546,
+  "last_page_order": 548
+}

@@ -1,0 +1,323 @@
+{
+  "id": 8530519,
+  "name": "R. A. McNair, Marshal and Tax Collector of the City of Olympia, v. N. Ostrander and Elizabeth Ostrander",
+  "name_abbreviation": "McNair v. Ostrander",
+  "decision_date": "1890-02-13",
+  "docket_number": "No. 23",
+  "first_page": "110",
+  "last_page": "117",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 110"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "31 Cal. 240",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2222605
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/31/0240-01"
+      ]
+    },
+    {
+      "cite": "32 Md. 471",
+      "category": "reporters:state",
+      "reporter": "Md.",
+      "case_ids": [
+        1772560
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/md/32/0471-01"
+      ]
+    },
+    {
+      "cite": "51 Tex. 302",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "case_ids": [
+        2148928
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/tex/51/0302-01"
+      ]
+    },
+    {
+      "cite": "30 Ark. 435",
+      "category": "reporters:state",
+      "reporter": "Ark.",
+      "case_ids": [
+        1881156
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ark/30/0435-01"
+      ]
+    },
+    {
+      "cite": "66 N. Y. 395",
+      "category": "reporters:state",
+      "reporter": "N.Y.",
+      "case_ids": [
+        2163440
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ny/66/0395-01"
+      ]
+    },
+    {
+      "cite": "42 Iowa, 489",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "opinion_index": -1
+    },
+    {
+      "cite": "20 Ill. 252",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        2598252
+      ],
+      "weight": 2,
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/20/0252-01"
+      ]
+    },
+    {
+      "cite": "36 Cal. 67",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2207149
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/36/0067-01"
+      ]
+    },
+    {
+      "cite": "31 Cal. 480",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2222569
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/31/0480-01"
+      ]
+    },
+    {
+      "cite": "18 Cal. 643",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2300981
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/18/0643-01"
+      ]
+    },
+    {
+      "cite": "20 Iowa, 396",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        343482
+      ],
+      "weight": 2,
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/20/0396-01"
+      ]
+    },
+    {
+      "cite": "2 Or. 81",
+      "category": "reporters:state",
+      "reporter": "Or.",
+      "case_ids": [
+        2291384
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/or/2/0081-01"
+      ]
+    },
+    {
+      "cite": "22 Iowa, 246",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2287308
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/22/0246-01"
+      ]
+    },
+    {
+      "cite": "5 Cal. 169",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2275641
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/5/0169-01"
+      ]
+    },
+    {
+      "cite": "12 Tex. 399",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "case_ids": [
+        2052190
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/tex/12/0399-01"
+      ]
+    },
+    {
+      "cite": "14 B. Mon. 266",
+      "category": "reporters:state",
+      "reporter": "B. Mon.",
+      "case_ids": [
+        2337710
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ky/53/0266-01"
+      ]
+    },
+    {
+      "cite": "36 Pa. St. 29",
+      "category": "reporters:state",
+      "reporter": "Pa.",
+      "case_ids": [
+        992221
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/pa/36/0029-01"
+      ]
+    },
+    {
+      "cite": "24 Ill. 496",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        5283816
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill/24/0496-01"
+      ]
+    },
+    {
+      "cite": "2 Mich. 660",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "opinion_index": 0
+    },
+    {
+      "cite": "21 Barb. 484",
+      "category": "reporters:state",
+      "reporter": "Barb.",
+      "case_ids": [
+        2422778
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/barb/21/0484-01"
+      ]
+    },
+    {
+      "cite": "40 Ill. 165",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        426101
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ill/40/0165-01"
+      ]
+    },
+    {
+      "cite": "22 Iowa, 246",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2287308
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/iowa/22/0246-01"
+      ]
+    }
+  ],
+  "analysis": {
+    "cardinality": 679,
+    "char_count": 13173,
+    "ocr_confidence": 0.49,
+    "pagerank": {
+      "raw": 7.503459360989951e-08,
+      "percentile": 0.44660943553079735
+    },
+    "sha256": "6de12f02586f9fd26ffee267510832f79aa2ea0d77e28dec7b0dfc3dc9b06c3d",
+    "simhash": "1:b70f94f646374783",
+    "word_count": 2276
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Andees, C. J., and Hoyt, Scott and Dunbar, JJ., concur."
+    ],
+    "parties": [
+      "R. A. McNair, Marshal and Tax Collector of the City of Olympia, v. N. Ostrander and Elizabeth Ostrander."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nStiles, J.\nThe appellant was tax collector of the city of Olympia, in the county of Thurston, and this action was brought to restrain him from selling a block of land fronting on Adams street for the amount of a special tax levied upon the block by the city authorities for the expense of grading the street. The complaint alleged certain acts of the common council, preceding and leading up to the levy and threatened sales, against the regularity of which no complaint was made. The ground of the action was, that under the act of the legislature approved November 28, 1883, incorporating the city of Olympia, no authority was given to the municipal corporation to levy special taxes for grading streets upon abutting property. A demurrer was interposed by the collector, but it was overruled by the court below, and upon his declining to plead further, judgment finally restraining him was entered. By this appeal we are asked to review the judgment and say whether or not the contested power exists.\nIt would naturally be expected that a legislative act which purported to confer upon a municipal corporation, created by its own terms, any power to levy special taxes for the improvement of streets would clearly cover the matter of grading, which must be the beginning of all street improvement. But in the act befoi’e us the genius of legislation seems to have been invoked to aid confusion and uncertainty rather than order and precision. Section 7 provides generally that the city ‘ ‘ shall have power to provide for clearing, opening, grading, graveling, improving and repairing streets,” etc., which clearly goes no further than that the city may, out of its own treasury, procured from general taxation, do those things at the pleasure of its mayor and council. Section 8 gives the city power “to construct and repair sidewalks, and to curb, pave, grade, gravel and gutter any street, . . . and to levy and collect a special tax or assessment on the lots and parcels of land fronting on such street, . . . sufficient to pay the expense of construction of said sidewalks and graveling or paving said streets,” etc. Further along, after providing for assessment districts, the section reads: “ But unless the owners of more than one-half the property subject to assessment for such improvement petition the council to make the same, such improvement shall not be made until two-thirds of all the members of the council by vote authorize the making of the same.”\nAppellee maintains (and it was apparently so held by the district court) that the provision here made for the levy of special taxes must be taken to apply strictly to the particular kinds of improvement named in that connection, viz., “construction of sidewalks, and graveling or paving streets,” to the exclusion of repairing sidewalks, and curbing, grading and guttering streets. This view is claimed to be further strengthened by reference to § 96, providing for the details of special assessments, where it is enacted that in all cases when the council shall order the “ improvement of any street or alley by the construction of sidewalks or graveling said streets,” etc., there shall be certain proceedings designated and leading to the levy of a special assessment therefor. On the other hand, § 93, which is the first of the sections providing specifically for the manner of levying these special taxes (chapter 8), enacts that whenever the city council deems it expedient “ to establish or order the grade of any street or alley of the city, or to malee any improvement thereof, as authorized by 5, 6, 7, 8, 9 and 10 of this act,” it shall cause a survey, diagram and estimate of the cost thereof to be made, and filed with the city clerk “ for the inspection of the persons interested therein;” and by § 94, if two-thirds in number of the persons owning property on the street, and representing one-half of the property thereof, do not remonstrate within ten days, the council is authorized to proceed and “ make the improvement.” Section 96 provides for an assessment of lots and an apportionment of the whole cost of “planlcing” or “graveling,” pro rata, although no previous mention has been made in the entire act of any “planking” whatever. Section 99, however, returns to the general term and speaks merely of the “ cost of improvements,” and requires the council to provide, by ordinance, for its payment as apportioned; so, also, do §§ 106,107, 108 and 109. It is the duty of this court to give to the statute that force which its provisions on the subject of street improvements will fairly sustain, although in all its expressions it may not be entirely clear.\nCounsel for the appellee has presented us with numerous authorities to the effect that the power to levy special assessments must be plainly and explicitly given, or it cannot be exercised; and to them we yield ready assent. But here the power to levy is most explicitly given; and the question to be answered is, whether the language used in §§ 8 and 96 is to be construed by itself, or with reference to that of other sections of the act upon the same subject. In § 8 the provision -with regard to sidewalks is, first, to “construct and repair,” and secondly, “\"construction.” These terms are synonymous. Gurnee v. Chicago, 40 Ill. 165; People v. Brooklyn, 21 Barb. 484. With regard to streets and alleys the power is to “curb, pave, grade, gravel and gutter;” while the special assessment mentioned is for “graveling or paving.” The last clause of the section, which seems to qualify all that precedes it, gives to owners of abutting property the right to petition for such “ improvement,” and requires a two-thirds vote of the council to order it, in the absence of such petition. There would seem to be no propriety in this rule as to anything but the construction of sidewalks and the graveling of streets, if the appellee’s construction of the section were the correct one. Again, do the terms “graveling” and “paving” fairly include the other things, “curb,” “grade’’and “gutter”? We think they do; and this view is sustained by authority. Dillon on Municipal Corporations (3d ed.), § 797, says: “ The power to pave streets includes the power to furnish and do all that is necessary, usual or fit for paving;” and on this ground it has been held that the expense of grading a street preparatory to paving,, is incident to paving, and the expense properly-included in tbe assessment. Williams v. Detroit, 2 Mich. 660. In Illinois tbe power to pave is held to include the power to grade streets. Burnham v. Chicago, 24 Ill. 496. The power to pave was held to include the power to curb with stones. Schenley v. Commonwealth, 36 Pa. St. 29. And so, also, the power to macadamize was held to include trimming and guttering. McNamara v. Estes, 22 Iowa, 246. The definition of the term “pavement ” was thus stated in Burnham v. Chicago: “A pavement is not limited to uniformly arranged masses oí solid material, as blocks of wood, brick or stone, but it may be as well formed of pebbles, or gravel, or other hard substance, which will make a compact, even, hard way or floor. ” In criticism of this definition it may be said that paving is the generic term, under which “graveling” is the specific; and that while the generic includes the specific, as the greater the less, the reverse does not follow; but the use of exact terms in this act is so entirely disregarded that we must have recourse to a telescopic rather than a microscopic view of it, and we therefore hold that to the average reader of all the sections upon the subject of street improvements, it must appear that the intention of the legislature was to permit the city of Olympia to “improve ” its streets, in any of the particulars named in § 8, with money derived from special taxes on abutting property. The system provided for making special assessments in chapter 8 starts out in § 93 with permission to the city council, whenever it deems it expedient, to “make any improvement'1'' of a street, of the kiud authorized by § 8 and other sections enumerated, to proceed in a certain way, which, according to the contention of the appellee, would lead toa special assessment for “ graveling,” but would leave the city itself to pay for the grading which must precede the graveling; which we do not consider to be a reasonable interpretation of the act.\nThe judgment of the court below will be reversed, with instructions to the successor of that court to overrule the demurrer, and proceed with the case in accordance with this opinion. Costs to the appellant.\nAndees, C. J., and Hoyt, Scott and Dunbar, JJ., concur.",
+        "type": "majority",
+        "author": "Stiles, J."
+      }
+    ],
+    "attorneys": [
+      "Gharles H. Ayer, City Attorney, for appellant.",
+      "J. W. Robinson, for appellees."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 23.\nDecided February 13, 1890.]\nR. A. McNair, Marshal and Tax Collector of the City of Olympia, v. N. Ostrander and Elizabeth Ostrander.\nMUNICIPAI. CORPORATIONS — ASSESSMENTS FOR. STREET IMPROVEMENTS — CONSTRUCTION OF CHARTER.\nThe act incorporating the city of Olympia gives the city power in § 8, “ to construct and repair sidewalks, and to curb, pave, grade, gravel and gutter any street, and to levy and collect a special tax or assessment on the lots and parcels of land fronting on such street, sufficient to pay the expense of construction of said sidewalks, and graveling or paving said streets,” and further provides that “ unless the owners of more than one-half the property subject to assessment for such improvement petition the council to make the same, such improvement shall not be made until two-thirds of all the members of the council, by vote, authorize the making of the same;” and § 96 provides for an assessment of lots and an apportionment of the whole cost of ‘‘planking” or “graveling,” pro rata; § 93 provides that whenever the city council deems it expedient to “ establish or order the grade of any street or alley of the city, or to make any improvement thereof, as authorized by §§ 5, 6, 7, 8, 9 and 10 of this act,” it shall cause a survey, diagram and estimate of the cost thereof to be made and filed “for the inspection of the persons interested therein;” § 94 provides that under certain circumstances the council is authorized to proceed and “ make the improvement;” and other sections speak of the “ cost of improvements,” and require the council to provide, by ordinance, for its payment as apportioned. IIeld, that all the sections of the charter upon the subject of street improvements must be construed together, and that authority is thereby conferred upon the city of ■Olympia to levy special assessments to pay for grading streets, as well as for graveling and paving them.\nAppeal from District Gourt, Thurston County.\nThe facts are stated fully in the opinion.\nGharles H. Ayer, City Attorney, for appellant.\n“ The meaning of a law is ascertained from its words. Where these are obscure, regard is to be had to its (1). context, (2) subject-matter, (3) effect and consequences, (4) reason and spirit.” Robinson’s Elementary Law (1st ed.), p. 2; Blackstone, Com. (Cooley’s 3d ed.),vol. 1, p. 59.\nThe meaning intended to be conveyed by the words used in 7, 8, 96, et seq., of the charter of the city of Olympia being obscure, it will be necessary to apply the lights thus provided. Under the head of context we. have the rule that effect and force must be given to each part of the statute if possible. 14 B. Mon. 266; Gannon v. Vaughn, 12 Tex. 399; San Francisco v. Hagen, 5 Cal. 169.\nThe power to pave and gravel at the expense of the property owners carries with it the power to grade at their expense, that being necessary or incidental to graveling or paving. 2 Dill. Mnn. Corp. (3d ed.), p. 794, and cases cited; McNamara v. Estes, 22 Iowa, 246.\nJ. W. Robinson, for appellees.\nThe powers of the city must be measured by its charter, and having been given authority to levy a special tax or assessment for certain improvements, naming them, and mating such assessments a lien against the abutting property therefor, it is a limitation on the city’s power and prohibits the levying of special taxes or assessments on abutting property for any other improvement not therein named. Charter of Olympia, chap. 2, and chap. 8, p. 20; Dill. Mun. Corp. (3d ed.), 50, 391, 763-5, 769, 770, 782 and 606; Cooley, Const. Lim. (5th ed.), §§ 192, 194, 195 and 203; Desty, Taxation, vol. 2, p. 1241; Navigation Co. v. Portland, 2 Or. 81; Trustees v. Osborn, 9. Ind. 459; Fair-field v. Ratcliff, 20 Iowa, 396; Douglass v. Placerville, 18 Cal. 643; Taylor v. Donner, 31 Cal. 480; Buchwell v. Story, 36 Cal. 67; Wilson v. Chileott, 21 Pac. Hep. 901; Wright v. Chicago, 20 Ill. 252; Jeffries v. Lawrence, 42 Iowa, 489; In re M. E. Church, 66 N. Y. 395; Vance v. City of Little Rock, 30 Ark. 435; Allen v. City of Galveston, 51 Tex. 302.\nThe power to make improvements does not carry with it the power to levy special assessments upon the property benefited to pay for the improvements. Assessments exercise different powers from that of taxes; it cannot be exorcised as an independent power, but only as incidental. Wright v. Chicago, 20 Ill. 252; City of Fairfield v. Rat-cliff, 20 Iowa, 396; Annapolis v. Maryland, 32 Md. 471; Taylor v. Palmer, 31 Cal. 240."
+  },
+  "file_name": "0110-01",
+  "first_page_order": 138,
+  "last_page_order": 145
+}

@@ -1,0 +1,634 @@
+{
+  "id": 8530585,
+  "name": "The Oregon Railway and Navigation Company v. George Dacres",
+  "name_abbreviation": "Oregon Railway & Navigation Co. v. Dacres",
+  "decision_date": "1890-03-08",
+  "docket_number": "No. 31",
+  "first_page": "195",
+  "last_page": "202",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 195"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [
+    {
+      "cite": "40 Ill. 143",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        425889
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/40/0143-01"
+      ]
+    },
+    {
+      "cite": "20 Ill. 624",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "17 How. 30",
+      "category": "reporters:scotus_early",
+      "reporter": "How.",
+      "case_ids": [
+        5678725
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/58/0030-01"
+      ]
+    },
+    {
+      "cite": "53 Am, Rep. 809",
+      "category": "reporters:state_regional",
+      "reporter": "Am. Rep.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "18 Neb. 215",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        4405139
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/neb/18/0215-01"
+      ]
+    },
+    {
+      "cite": "47 Am. Rep. 227",
+      "category": "reporters:state_regional",
+      "reporter": "Am. Rep.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "59 N. H. 564",
+      "category": "reporters:state",
+      "reporter": "N.H.",
+      "case_ids": [
+        4473253
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/nh/59/0564-01"
+      ]
+    },
+    {
+      "cite": "13 Wis. 637",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8709967
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wis/13/0637-01"
+      ]
+    },
+    {
+      "cite": "25 Ala. 229",
+      "category": "reporters:state",
+      "reporter": "Ala.",
+      "case_ids": [
+        11255354
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ala/25/0229-01"
+      ]
+    },
+    {
+      "cite": "63 Ill. 405",
+      "category": "reporters:state",
+      "reporter": "Ill.",
+      "case_ids": [
+        2611259
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ill/63/0405-01"
+      ]
+    },
+    {
+      "cite": "45 Iowa, 196",
+      "category": "reporters:state",
+      "reporter": "Iowa",
+      "case_ids": [
+        2312812
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/iowa/45/0196-01"
+      ]
+    },
+    {
+      "cite": "22 Cal. 379",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2240394
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/22/0379-01"
+      ]
+    },
+    {
+      "cite": "2 Pet. 492",
+      "category": "reporters:scotus_early",
+      "reporter": "Pet.",
+      "case_ids": [
+        11338825
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/us/27/0492-01"
+      ]
+    },
+    {
+      "cite": "72 Tex. 509",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "case_ids": [
+        2190675
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/tex/72/0509-01"
+      ]
+    },
+    {
+      "cite": "37 Cal. 100",
+      "category": "reporters:state",
+      "reporter": "Cal.",
+      "case_ids": [
+        2224999
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/cal/37/0100-01"
+      ]
+    },
+    {
+      "cite": "17 Neb. 33",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        4410149
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/neb/17/0033-01"
+      ]
+    },
+    {
+      "cite": "110 Ind. 225",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1311952
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/110/0225-01"
+      ]
+    },
+    {
+      "cite": "19 Neb. 546",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        8521680
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/neb/19/0546-01"
+      ]
+    },
+    {
+      "cite": "111 Ind. 266",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1353758
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/111/0266-01"
+      ]
+    },
+    {
+      "cite": "2 Wis. 112",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8712502
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wis/2/0112-01"
+      ]
+    },
+    {
+      "cite": "2 N. W. Rep. 1054",
+      "category": "reporters:state_regional",
+      "reporter": "N.W.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "20 Pac. Rep. 601",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "61 Wis. 114",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8703645
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wis/61/0114-01"
+      ]
+    },
+    {
+      "cite": "96 Ind. 450",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1331681
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/96/0450-01"
+      ]
+    },
+    {
+      "cite": "93 Ind. 245",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1342212
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/93/0245-01"
+      ]
+    },
+    {
+      "cite": "91 Ind. 295",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1343846
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/91/0295-01"
+      ]
+    },
+    {
+      "cite": "79 Mo., 432",
+      "category": "reporters:state",
+      "reporter": "Mo.",
+      "case_ids": [
+        942012
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mo/79/0432-01"
+      ]
+    },
+    {
+      "cite": "79 Mo. 196",
+      "category": "reporters:state",
+      "reporter": "Mo.",
+      "case_ids": [
+        941991
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mo/79/0196-01"
+      ]
+    },
+    {
+      "cite": "32 Ind. 107",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "38 Ind. 447",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1424446
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/38/0447-01"
+      ]
+    },
+    {
+      "cite": "28 Ind. 40",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "opinion_index": -1
+    },
+    {
+      "cite": "30 Ind. 324",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1503794
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ind/30/0324-01"
+      ]
+    },
+    {
+      "cite": "32 Barb. 568",
+      "category": "reporters:state",
+      "reporter": "Barb.",
+      "case_ids": [
+        5051525
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/barb/32/0568-01"
+      ]
+    },
+    {
+      "cite": "79 Pa.- St. 164",
+      "category": "reporters:state",
+      "reporter": "Pa.",
+      "case_ids": [
+        438424
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/pa/79/0164-01"
+      ]
+    },
+    {
+      "cite": "14 Mich. 276",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1948370
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mich/14/0276-01"
+      ]
+    },
+    {
+      "cite": "28 Wis. 541",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8708779
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wis/28/0541-01"
+      ]
+    },
+    {
+      "cite": "13 Wis. 398",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8709137
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/wis/13/0398-01"
+      ]
+    },
+    {
+      "cite": "23 Ohio St. 22",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "case_ids": [
+        421479
+      ],
+      "pin_cites": [
+        {
+          "page": "84"
+        }
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ohio-st/23/0022-01"
+      ]
+    },
+    {
+      "cite": "8 Gray, 329",
+      "category": "reporters:state",
+      "reporter": "Gray",
+      "case_ids": [
+        2079235
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mass/74/0329-01"
+      ]
+    },
+    {
+      "cite": "5 Ohio St. 497",
+      "category": "reporters:state",
+      "reporter": "Ohio St.",
+      "case_ids": [
+        509794
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/ohio-st/5/0497-01"
+      ]
+    },
+    {
+      "cite": "5 Gray, 482",
+      "category": "reporters:state",
+      "reporter": "Gray",
+      "case_ids": [
+        1993093
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mass/71/0482-01"
+      ]
+    },
+    {
+      "cite": "61 Am. Dec. 381",
+      "category": "reporters:federal",
+      "reporter": "Am. Dec.",
+      "weight": 2,
+      "opinion_index": -1
+    },
+    {
+      "cite": "1 Gray, 1",
+      "category": "reporters:state",
+      "reporter": "Gray",
+      "case_ids": [
+        1973978
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mass/67/0001-01"
+      ]
+    },
+    {
+      "cite": "2 Gray, 84",
+      "category": "reporters:state",
+      "reporter": "Gray",
+      "case_ids": [
+        1998292
+      ],
+      "opinion_index": -1,
+      "case_paths": [
+        "/mass/68/0084-01"
+      ]
+    },
+    {
+      "cite": "71 Mich. 35",
+      "category": "reporters:state",
+      "reporter": "Mich.",
+      "case_ids": [
+        1366345
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/mich/71/0035-01"
+      ]
+    },
+    {
+      "cite": "17 Or. 299",
+      "category": "reporters:state",
+      "reporter": "Or.",
+      "case_ids": [
+        2279594
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/or/17/0299-01"
+      ]
+    },
+    {
+      "cite": "72 Tex. 565",
+      "category": "reporters:state",
+      "reporter": "Tex.",
+      "case_ids": [
+        2190668
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/tex/72/0565-01"
+      ]
+    },
+    {
+      "cite": "17 Neb. 33",
+      "category": "reporters:state",
+      "reporter": "Neb.",
+      "case_ids": [
+        4410149
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/neb/17/0033-01"
+      ]
+    },
+    {
+      "cite": "110 Ind. 225",
+      "category": "reporters:state",
+      "reporter": "Ind.",
+      "case_ids": [
+        1311952
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/ind/110/0225-01"
+      ]
+    },
+    {
+      "cite": "2 Wis. 112",
+      "category": "reporters:state",
+      "reporter": "Wis.",
+      "case_ids": [
+        8712502
+      ],
+      "opinion_index": 0,
+      "case_paths": [
+        "/wis/2/0112-01"
+      ]
+    },
+    {
+      "cite": "20 Pac. Rep. 601",
+      "category": "reporters:state_regional",
+      "reporter": "P.",
+      "opinion_index": 0
+    }
+  ],
+  "analysis": {
+    "cardinality": 715,
+    "char_count": 13666,
+    "ocr_confidence": 0.482,
+    "pagerank": {
+      "raw": 8.593685391668907e-08,
+      "percentile": 0.48935575008427135
+    },
+    "sha256": "8f85128904b53fd8598316e48633d7b491fe3b74425d8728ef6622415a7d80b1",
+    "simhash": "1:d42bdca0ca071e30",
+    "word_count": 2442
+  },
+  "last_updated": "2024-02-27T22:25:12.386566+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Hoyt and Stiles, JJ., concur.",
+      "Dunbar and Scott, JJ., concur in the result."
+    ],
+    "parties": [
+      "The Oregon Railway and Navigation Company v. George Dacres."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of tbe court was delivered by\nAnders, C. J.\nTbis action was brought by appellee to recover tbe value of a bull alleged to have been killed by defendant’s train.\nThe complaint alleges “that at all the times hereinafter mentioned, the defendant was and is a corporation duly incorporated, and engaged in operating a line of railroad in \"Washington Territory and elsewhere. That on the 3d day of May, 1883, and for a long time prior thereto, the plaintiff was the owner of, and in the possession of a certain farm situated-in sections 19 and 20, township 7 north, of range 38 east of the Willamette meridian, in Walla Walla county; and that on said Bd day of May, plaintiff was the owner of a certain short-horned Durham bull of the value of $500, which bull was kept and pastured by plaintiff on said farm. That the track and railroad of the defendant cross over and through the farm of plaintiff aforesaid, and said track and railroad is and was on said 3d day of May, 1888, and for a long time prior thereto, wholly unfenced. That on or about said day plaintiff’s said bull strayed and went upon the said defendant’s said track, from plaintiff’s said farm, without plaintiffs fault, and was then and there killed by defendant’s train then passing over said road, to the damage of plaintiff in the sum of $500.”\nTo the complaint a general demurrer was interposed, which was overruled by the court, after which the defendant answered as follows: “The defendant by its answer admits that at the time mentioned in the complaint the defendant was a corporation, and was the owner of the lines of railroad in Washington Territory, and of the immediate road in the complaint mentioned, but denies that it was then or there operating said railroad or any railroad owned by defendant, in Washington Territory or elsewhere. Admits that the plaintiff was the owner of the bull in said complaint described, but denies that he was of the value of $500, or of any greater value than $200. Alleges that plaintiff’s bull strayed upon the track of said railroad through the fault of plaintiff. Admits that said bull was struck by a locomotive running on said railroad track and was killed, but denies that said locomotive or train on said railroad was then or there operated by the defendant or defendant’s servants, agents, or employes, or that it had anything whatever to do with said railroad, or any locomotive or train thereon, and denies that by any act whatever of the defendant, its servants, agents or employes, or either or any of them, that said bull was killed, or that plaintiff was damaged by the defendant in the sum of §500, or any other sum.” The plaintiff replied, denying each and every allegation of the answer. Judgment, upon the verdict of a jury, was rendered for plaintiff for the sum of $430.45 and costs, from which defendant appeals to this court.\nSeveral errors are assigned by appellant as grounds of reversal of the judgment of the court below. The first to which our attention is directed by the brief and argument of counsel for appellant is, that the court erred in overruling the defendant’s motion for a continuance. But it does not appear that the defendant used such diligence in endeavoring to secure the attendance or deposition of absent witnesses as it might or should have done. And as we cannot say that the trial court was guilty of an abuse of its discretion in that regard, its ruling will not be disturbed.\nIt is next urged that the act of the legislature of the Territory of Washington, approved November 28, 1883, under which this action was brought, is unconstitutional and void. We would be inclined to adopt the view of counsel for appellant as to the invalidity of this statute, were it an open question in this case. But the supreme court of the territory, upon a former appeal of this action, sustained ?¿?¿ 1 and 8 of the statute upon which this action is founded, but declared the remainder invalid. See Dacres v. Oregon R. & N. Co., 20 Pac. Rep. 601 And we are, therefore, constrained to accept that decision of the court as the law of this case. See Parker v. Pomeroy, 2 Wis. 112; Pittsburg, etc.. Ry. Co. v. Hixon, 110 Ind. 225; Hiatt v. Brooks, 17 Neb. 33; Galveston County v. Galveston Gas Co., 72 Texas, 509; Willis v. Smith, 72 Tex. 565; Applegate v. Dowell, 17 Or. 299.\nIt is also contended bj appellant that the complaint fails to state a cause of action, and that its demurrer should, therefore, have been sustained. But we can predicate no error upon the ruling of the court upon the demurrer.\n\"We think it fairly appears from the complaint that the railroad track was, at the time of the accident, unfenced, and that the animal killed went upon the track from the plaintiff’s field, and at a place unfenced. It is doubtless true that the complaint is not as specific in its allegation as, perhaps, it should have been, but we think it not insufficient on demurrer.\nAppellant further insists that the court below erred in instructing the jury that “the only questions for the jury to determine are whether the defendant was operating the railroad trains, at the time plaintiff’s bull was killed, which killed the bull, and the value of the bull,” and that “there is no evidence that there was a lease, by the defendant, and if there was it would make no difference, for if, at the time the bull was killed, the defendant was operating the road through its lessees, it is as liable as it would be if it operated the road through its employes. ”\nThis instruction must be considered in the light of the facts before the court, and of the statute above referred to, the first section of which is as follows: “ That all railroad companies owning or operating lines of railway within the Territory of Washington shall be liable to the owners of all live stock for the full value of all such live stock killed or maimed by their passing trains”. Section 8 of this act provides that “no railroad company shall be liable for stock killed upon their roads, when the same is fenced by such company with a good lawful fence.”\nIt would seem from this statute, that if a railroad company either owns or operates a railroad, it is liable for live stock killed, unless its track is fenced as specified in the eighth section. And if this is so, appellant was liable as owner of the road, even although it had proved that it had previously leased it to some other company or corporation. It therefore follows that the instruction was not erroneous and must be sustained. Under the statute, therefore, as previously construed in this case, all that was necessary to entitle plaintiff to recover was to show the value of the animal killed and that the road was unfenced — the ownership of the road and of the bull being admitted in the pleadings. See Redfield on Law of Railways (4th ed.), 490; Lafferty v. Chicago, etc., Ry. Co., 71 Mich. 35.\nException is urged to the admission in evidence of defendant’s original answer in the case, in which it was, in effect, admitted that defendant owned and operated the train which killed the bull in question. But we have no doubt of its admissibility. And the admission therein Is so far binding upon the defendant as to be conclusive of the fact admitted, unless shown to have been made under a mistake; and no such showing was attempted by defendant.\nAnd it being thus admitted by the defendant that it was operating the road, the court was justified in saying to the jury that it would make no difference if the road was leased. We do not think that the oral evidence introduced to establish a lease was, under the circumstances, competent for the purpose. Counsel for appellant claims that under the laws of Washington railroad companies may lease their roads. But the only law brought to the attention of the court is that found on pages 62 and 63 of the laws of 1883, and that statute requires such leases to be in writing, and are not valid against any subsequent judgment creditor’, unless recorded in the office of the county auditor in the county in which the principal office of the lessee may be. We do not now decide that this statute applies to the alleged lease of the defendant’s road; but if it does, defendant should have complied with its requirements.\nObjection is also made to the refusal of the court to give to the jury the instructions asked by appellant. But as the court charged the jury in accordance with the established law of the case, we are of the opinion that appellant was not prejudiced by the refusal. We would not be understood, however, as saying that we would so hold were the case now up for review for the first time.\nFinding no substantial error in the record, the judgment of the court below must be affirmed, with costs; and it is so ordered.\nHoyt and Stiles, JJ., concur.\nDunbar and Scott, JJ., concur in the result.",
+        "type": "majority",
+        "author": "Anders, C. J."
+      }
+    ],
+    "attorneys": [
+      "W. W. Cotton, for appellant.",
+      "B. L. & J. L. Sharpstein, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 31.\nDecided March 8, 1890.]\nThe Oregon Railway and Navigation Company v. George Dacres.\nRAILROADS — KILLING STOCK — PLEADING — EVIDENCE.\nThe ruling of a trial court denying a motion for a continuance will not be disturbed on appeal, where it appears that defendant did not use due diligence in endeavoring to secure the attendance or depositions of absent witnesses.\nSections 1 and 8 of act of Nov. 28, 1883 (Laws Wash. T. 1883, p. 51), held constitutional, and the remainder of the act invalid, following Dacres v. O. B. & N. Go., which decision is accepted as the law of this case.\nUnder the valid sections of the above mentioned act a railroad company is liable for killing live stock, unless its track is fenced, whether it owns or operates the railroad; and it is liable as owner, although it may have previously leased the road to some other company or corporation.\nWhere it appears from the complaint that defendant’s railroad track crossing plaintiff’s farm was unfenced, and that plaintiff’s bull went upon the track from said farm, without plaintiff’s fault, and was killed, a cause of action is stated.\nIn an action against a railroad company for killing a bull, defendant’s original answer, admitting, in effect, that defendant owned and operated the train that killed the bull, is admissible in evidence, and the admission therein is conclusive of the fact admitted, unless shown to have been made under a mistake.\nAppeal from District Court, Walla Walla County.\nThe facts sufficiently appear in tbe opinion.\nW. W. Cotton, for appellant.\nThe act relating to fencing of railroad tracks, approved November 28, 1883, is unconstitutional. If the purpose of a statute is to accomplish a single object only, and some of its provisions are void, the whole must fail unless sufficient remains to effect the object without the aid of the invalid portions. Cooley, Const. Lim. 178-9; Warren v. Charleston, 2 Gray, 84; Fisher v.McGirr, 1 Gray, 1; 61 Am. Dec. 381; Com. v. Hitchings, 5 Gray, 482; Fíate v. Ferry Coimty, 5 Ohio St. 497; Jones v. Robbins, 8 Gray, 329; Taylor v. Ross County, 23 Ohio St. 22, 84; Slauson v. Racine, 13 Wis. 398; State v. Dousman, 28 Wis. 541; Campau v. Detroit, 14 Mich. 276; Com. v. Potts, 79 Pa.- St. 164.\nThe complaint does not state facts sufficient to constitute a cause of action. It is necessary to aver in the complaint and to prove that the cattle came upon the track at a point where the railroad company was bound to fence and failed to do so. Morrison v. Railroad Co., 32 Barb. 568; Railroad Co. v. Brevort, 30 Ind. 324; Belfontaine R. R. Co. v. Schuman, 28 Ind. 40; Toledo R. R. Co. v. Howell, 38 Ind. 447; Jeffersonville R. R. Co. v. Lyon, 32 Ind. 107; Nance v. St. Louis, etc., Ry. Co., 79 Mo. 196; Asher v. St. Louis, etc., Ry. Co., 79 Mo., 432; Louisville Ry. Co. v. Quade, 91 Ind. 295; Louisville Ry. Co. v. Hall, 93 Ind. 245; Wabash R. R. Co. v. Tretts, 96 Ind. 450; Bremmer v. Creen River, etc., R. R. Co., 61 Wis. 114 (S. C. 19 Am. and Eng. By. Cases, 575).\nB. L. & J. L. Sharpstein, for appellee.\nThe decision of the court relating to the constitutionality of tbe act of November 28, 1883, on tbe former appeal (20 Pac. Rep. 601) establishes tbe rule of lawfor tbis court, and neither tbe parties nor tbe court can depart therefrom. Adams County v. Burlington, etc., R. R. Co., 2 N. W. Rep. 1054; Parlcer v. Pomeroy, 2 Wis. 112; Continental Life Ins. Co. v. Houser, 111 Ind. 266; Leighton v. Stuart, 19 Neb. 546; Pittsburgh, etc., R. R. Co. v. Hixon, 110 Ind. 225; Hiatt v. Brooles, 17 Neb. 33; Pager. Fowler, 37 Cal. 100; Galveston County v. Galveston Gas Co., 72 Tex. 509.\nNo more of tbe act should be held unconstitutional than is plainly so; tbe parts not repugnant to tbe constitution should stand and be given full force and effect. Tiernan v. Rinker, 102 U. 8. 123; BanJcv. Dudley's Lessee, 2 Pet. 492; Robinson v. Bidiuell, 22 Cal. 379; Fisher v. McGirr, 1 Cray, 1 (61 Am. Dec. 381); Keokuk v. Keokuk, etc., Packet Co., 45 Iowa, 196; Knox County v. Davis, 63 Ill. 405.\nUnder our statute railroad companies are made liable for cattle killed by them without reference to their negligence. Nashville, etc., Ry. v. Peacock, 25 Ala. 229; Williams v. Neto Albany, etc.,R. R. Co., 5Ind. Ill; 1 Redf. Railways-(4thed.)490; International, etc., Ry. Co. v. Cocke, 64Tex. 151; McCall v. Chamberlain, 13 Wis. 637; Conuin v. New York, etc., R. R. Co., 13 N. T. 42; Cressey v. Northern R. R. Co., 59 N. H. 564 (47 Am. Rep. 227); Burlington, etc., R. R. Co. v. Webb, 18 Neb. 215 (53 Am, Rep. 809).\nA railroad company cannot lease its road and thus relieve itself of liability. New York, etc., R. R. Co., v. Winans, 17 How. 30; Ohio, etc., R. R. Co. v. Dunbar, 20 Ill. 624; Abbottv. Johnstown, etc., R.R. (7o.,80N.Y. 27; Toled,o,etc., Ry. Co. v. Rumbold, 40 Ill. 143."
+  },
+  "file_name": "0195-01",
+  "first_page_order": 223,
+  "last_page_order": 230
+}

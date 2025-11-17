@@ -1,0 +1,65 @@
+{
+  "id": 8530607,
+  "name": "Clinton Going v. Charles A. Cook",
+  "name_abbreviation": "Going v. Cook",
+  "decision_date": "1890-03-08",
+  "docket_number": "No. 7",
+  "first_page": "224",
+  "last_page": "226",
+  "citations": [
+    {
+      "type": "official",
+      "cite": "1 Wash. 224"
+    }
+  ],
+  "court": {
+    "name_abbreviation": "Wash.",
+    "id": 9029,
+    "name": "Washington Supreme Court"
+  },
+  "jurisdiction": {
+    "id": 38,
+    "name_long": "Washington",
+    "name": "Wash."
+  },
+  "cites_to": [],
+  "analysis": {
+    "cardinality": 310,
+    "char_count": 5437,
+    "ocr_confidence": 0.461,
+    "sha256": "6206febf6b01c58e37bf501871af221dc428061f3713ed13bce882c9f908b982",
+    "simhash": "1:dbc8d07a0c04900f",
+    "word_count": 1009
+  },
+  "last_updated": "2023-07-14T21:05:02.579858+00:00",
+  "provenance": {
+    "date_added": "2019-08-29",
+    "source": "Harvard",
+    "batch": "2018"
+  },
+  "casebody": {
+    "judges": [
+      "Hoyt, Stiles and Scott, JJ., concur.",
+      "Dunbae, J., dissents."
+    ],
+    "parties": [
+      "Clinton Going v. Charles A. Cook."
+    ],
+    "opinions": [
+      {
+        "text": "The opinion of the court was delivered by\nAnders, C. J.\nThis action was brought by appellee, against appellant, to recover one hundred and fifty dollars, alleged to be due him as commission, for selling certain real estate in the city of Tacoma, placed in his hands for sale by appellant.\nThere was no written contract between the parties; but appellee contends that be and appellant made the contract verbally, on the street, daring a casual conversation there had between themselves alone.\nIn support of this contention, plaintiff testified as follows:\n“ Along about the 6th day of February I met Mr. Going on Pacific avenue, and I asked him if he had any property to sell, and he said he thought he had, and I told him if he had any I would like to sell it for him, and he said, I have a lot with a building on it on “C” street, lot 12, block 1806; and I asked him what he wanted to realize from the property? The consideration was I could put it on the market at $3,000. I said, you will pay the commissions of course. He wanted to know what the commission was, and I said five per cent., and he said that would be satisfactory; and I took a card out of my pocket and made a note of the matter, and I asked him if there was any in-cumbrance on the property, and he said there was a mortgage on it of one thousand dollars, and that the parties who purchased it should assume that, and that whatever interest accumulated would be a consideration, and that I should go ahead and make the sale; and I asked him what time he would give me to make the sale, and he said 60 days’ time to sell it.”\nThe defendant, Going, testified that “some time in the early part of February, 1888, I crossed the street nearly opposite Chilberg’s. I was going to the Tacoma hotel, and Mr. Cook was coming down the street and we shook hands, and, while talking about the future prospects of Tacoma, he said, ‘I am going into business.’ I had never known before what his business was, and he said he was in the real-estate business. It was night time, and he said, ‘ If you wish to buy property, or your friends, bring them around;’ and he said in the course of the conversation, ‘ Have you any property to sell ?’ and I said yes, I had a piece in the hands of Sawyer, and I mentioned this property on C street of Mr. Goldsmith’s. He asked me particularly about this property, and I told him it was in the hands of Sawyer and I had given him option dates to sell it in, 30 days or 60 days, and I didn’t know whether it was sold or not; that I was told by Mr. Goldsmith to place that piece of property in Mr. Sawyer’s hands. Mr. Oook said he would like to handle that property, and I told him it,was then in the hands of Sawyer, and, so far as this property was concerned, if the time had expired, he was at liberty to handle it, and we went on, and I thought nothing more about it until I received a telegram from Portland that he had sold the property on 0 street, and when I received that telegram from Mr. Cook, I answered that it was sold.\nAt the trial in the district court the defendant offered to show, as matter of fact, that the property in question was in the hands of Sawyer for sale at the time of the conversation between plaintiff and defendant in regard thereto, but the court refused to permit the evidence to go to the jury, and this refusal is assigned as error.\nWe think the court should have permitted the defendant to show the fact. It was some evidence as to whether a contract was or was not made between the parties such as alleged by the plaintiff. The defendant’s relation to the subject-matter was material to the determination of the question in dispute. The weight to be given to the evidence was a question for the jury.\nAppellant also complains of the charge of the court to the jury. But we cannot see wherein he could have been prejudiced thereby.\nFor the error above indicated the judgment of the court below is reversed, and the cause remanded for a new trial.\nHoyt, Stiles and Scott, JJ., concur.\nDunbae, J., dissents.",
+        "type": "majority",
+        "author": "Anders, C. J."
+      }
+    ],
+    "attorneys": [
+      "Elwood Evans, for appellant.",
+      "A. A. Knight, for appellee."
+    ],
+    "corrections": "",
+    "head_matter": "[No. 7.\nDecided March 8, 1890.]\nClinton Going v. Charles A. Cook.\nPAROL CONTRACT — EVIDENCE.\nIn an action upon a verbal contract for commission on the sale of real estate, where plaintiff testified that the property was placed in his hands by defendant for sixty days for the purpose of sale, and defendant testified that he told plaintiff the property was in the hands of another real-estate agent for either thirty or sixty days, but that if the time had expired he was at liberty to handle it, it was error to exclude evidence that the property was in the hands of the other agent for sale at the time of the conversation between plaintiff and defendant, as such evidence would be relevant as to whether or not a contract was made as alleged. (Dunbar, J., dissents.)\nAppeal from District Gourt, Pierce County.\nAction by Charles A. Cook to recover the sum of 1150 as commission due him for effecting the sale for Clinton Going of a certain lot in the city of Tacoma. The lot belonged to one Goldsmith, of the city of Portland, who had directed the defendant, Going, to place the lot in the hands of Sawyer & Co., real-estate agents in Tacoma, for sale, which direction had been complied with. The alleged employment of plaintiff is found in the evidence of conversation between plaintiff and defendant, which is fully set forth in the opinion.\nElwood Evans, for appellant.\nA. A. Knight, for appellee."
+  },
+  "file_name": "0224-01",
+  "first_page_order": 252,
+  "last_page_order": 254
+}
