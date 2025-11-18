@@ -48,6 +48,7 @@ class Settings(BaseSettings):
     HIGH_CONFIDENCE_THRESHOLD: float = 0.95
     MEDIUM_CONFIDENCE_THRESHOLD: float = 0.80
     LOW_CONFIDENCE_THRESHOLD: float = 0.60
+    REQUIRE_COURT_MATCH: bool = False  # Set to False to ignore court matching (useful for state vs federal)
     
     # Logging
     LOG_LEVEL: str = "INFO"

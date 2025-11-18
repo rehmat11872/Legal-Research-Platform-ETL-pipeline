@@ -15,6 +15,7 @@ from data_sources.caselaw_downloader import CaselawDownloader
 from etl.extractors import CaselawExtractor, FJCExtractor
 from etl.matchers import JudgeMatcher
 from etl.csv_writer import CSVWriter
+from etl.comprehensive_csv_writer import ComprehensiveCSVWriter
 
 
 # Configure logging
@@ -109,8 +110,8 @@ class LegalResearchETL:
         # Initialize judge matcher
         matcher = JudgeMatcher(fjc_df)
         
-        # Initialize CSV writer
-        csv_writer = CSVWriter(output_path=output_csv)
+        # Initialize CSV writer (use comprehensive writer for full data)
+        csv_writer = ComprehensiveCSVWriter(output_path=output_csv)
         
         # Process each case file
         case_generator = CaselawExtractor.load_cases_from_directory(caselaw_dir)
@@ -165,15 +166,37 @@ class LegalResearchETL:
             logger.info(f"Date matches: {stats['date_matches']}")
             logger.info(f"Average confidence: {stats['avg_confidence']:.2%}")
         
-        # Print CSV statistics
-        csv_stats = csv_writer.get_statistics()
-        logger.info("=" * 60)
-        logger.info("CSV OUTPUT STATISTICS")
-        logger.info("=" * 60)
-        logger.info(f"Total records: {csv_stats['total_records']}")
-        logger.info(f"Unique cases: {csv_stats['unique_cases']}")
-        logger.info(f"Unique judges: {csv_stats['unique_judges']}")
-        logger.info(f"Output file: {output_path}")
+            # Print CSV statistics
+            csv_stats = csv_writer.get_statistics()
+            logger.info("=" * 60)
+            logger.info("CSV OUTPUT STATISTICS")
+            logger.info("=" * 60)
+            logger.info(f"Total records: {csv_stats['total_records']}")
+            logger.info(f"Unique cases: {csv_stats['unique_cases']}")
+            logger.info(f"Unique judges: {csv_stats['unique_judges']}")
+            logger.info(f"Average confidence: {csv_stats.get('avg_confidence', 0):.2%}")
+            logger.info(f"Output file: {output_path}")
+            
+            # Print data availability
+            if 'data_availability' in csv_stats:
+                logger.info("=" * 60)
+                logger.info("DATA AVAILABILITY STATUS")
+                logger.info("=" * 60)
+                avail = csv_stats['data_availability']
+                logger.info(f"✅ Case type inferred: {avail.get('case_type_available', 0)}/{csv_stats['total_records']}")
+                logger.info(f"✅ Citations outgoing: {avail.get('citations_outgoing_available', 0)}/{csv_stats['total_records']}")
+                logger.info(f"❌ Citations incoming: {avail.get('citations_incoming_available', 0)}/{csv_stats['total_records']} (requires reverse lookup)")
+                logger.info(f"❌ Legal principles: {avail.get('legal_principles_available', 0)}/{csv_stats['total_records']} (requires AI/NLP)")
+                logger.info(f"❌ Judge analytics: {avail.get('judge_analytics_available', 0)}/{csv_stats['total_records']} (requires calculation)")
+                logger.info(f"❌ Case outcomes: {avail.get('case_outcome_available', 0)}/{csv_stats['total_records']} (requires text analysis)")
+                logger.info(f"❌ AI predictions: {avail.get('ai_prediction_available', 0)}/{csv_stats['total_records']} (requires AI)")
+            
+            if 'case_types' in csv_stats:
+                logger.info("=" * 60)
+                logger.info("CASE TYPE DISTRIBUTION")
+                logger.info("=" * 60)
+                for case_type, count in csv_stats['case_types'].items():
+                    logger.info(f"  {case_type}: {count}")
         
         logger.info(f"Case processing complete: {cases_processed} cases processed")
     

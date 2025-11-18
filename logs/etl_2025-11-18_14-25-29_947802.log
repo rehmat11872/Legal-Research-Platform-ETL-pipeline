@@ -1,0 +1,330 @@
+2025-11-18 14:25:29.952 | INFO     | __main__:process_cases:95 - ============================================================
+2025-11-18 14:25:29.952 | INFO     | __main__:process_cases:96 - STEP 3: PROCESSING CASES AND MATCHING JUDGES
+2025-11-18 14:25:29.952 | INFO     | __main__:process_cases:97 - ============================================================
+2025-11-18 14:25:30.034 | INFO     | etl.extractors:load_judges_csv:340 - Loaded 4041 judges from /Users/paras/Desktop/TK/Legal Research Platform ETL pipeline/data_sources/judges.csv
+2025-11-18 14:25:30.073 | INFO     | etl.matchers:_prepare_matching_index:45 - Prepared matching index with 4041 FJC judges
+2025-11-18 14:25:30.091 | INFO     | etl.extractors:load_cases_from_directory:310 - Found 124 JSON files in /Users/paras/Desktop/TK/Legal Research Platform ETL pipeline/data/raw/caselaw/wash
+2025-11-18 14:25:30.675 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:30.959 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:32.338 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:32.889 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbae
+2025-11-18 14:25:33.426 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:33.690 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:35.017 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:35.546 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:36.612 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:37.140 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:37.933 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:38.194 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:38.478 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hott
+2025-11-18 14:25:39.003 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:39.534 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:40.061 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DuNbaR
+2025-11-18 14:25:40.579 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:40.835 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: J-J
+2025-11-18 14:25:41.932 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:25:42.191 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:25:42.711 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:43.226 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DüNBAr
+2025-11-18 14:25:43.491 | INFO     | __main__:process_cases:144 - Processed 10 cases, 27 matches...
+2025-11-18 14:25:44.054 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:44.616 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:45.664 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DunbaR
+2025-11-18 14:25:46.236 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:46.757 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hoit
+2025-11-18 14:25:47.014 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:47.557 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbaií
+2025-11-18 14:25:48.085 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:48.353 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:49.171 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: AllyN
+2025-11-18 14:25:49.454 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:25:50.847 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:51.118 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:51.662 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:52.189 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:52.742 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Andebs
+2025-11-18 14:25:53.807 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbae
+2025-11-18 14:25:54.076 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:55.312 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:55.577 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:55.846 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Langford
+2025-11-18 14:25:56.105 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:25:56.369 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: AllyN
+2025-11-18 14:25:56.369 | INFO     | __main__:process_cases:144 - Processed 20 cases, 50 matches...
+2025-11-18 14:25:56.632 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Bubke
+2025-11-18 14:25:56.896 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:25:57.157 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:25:57.691 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:58.224 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:59.280 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:25:59.543 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:25:59.917 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Soott
+2025-11-18 14:26:00.458 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Soott
+2025-11-18 14:26:01.069 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DuNbar
+2025-11-18 14:26:01.598 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:02.410 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:02.940 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:03.990 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dcjnbar
+2025-11-18 14:26:04.517 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:04.892 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: ÁNDEits
+2025-11-18 14:26:05.173 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:05.437 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hott
+2025-11-18 14:26:05.696 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:05.963 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:07.018 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:07.546 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:07.810 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DunbaR
+2025-11-18 14:26:08.583 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Andees
+2025-11-18 14:26:09.107 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:09.370 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:09.630 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Soott
+2025-11-18 14:26:10.534 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Durbar
+2025-11-18 14:26:10.798 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:11.331 | INFO     | __main__:process_cases:144 - Processed 30 cases, 73 matches...
+2025-11-18 14:26:12.121 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DtjnbaR
+2025-11-18 14:26:12.386 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:13.172 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Soott
+2025-11-18 14:26:13.431 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:14.141 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbak
+2025-11-18 14:26:15.796 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:16.231 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:16.798 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:17.059 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:18.947 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:19.215 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:19.732 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allvn
+2025-11-18 14:26:20.273 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:26:21.586 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DuNbar
+2025-11-18 14:26:22.638 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:22.901 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:23.162 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:23.689 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:24.209 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:24.734 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:25.256 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:26.039 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:26.560 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:26.823 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: JJ-
+2025-11-18 14:26:27.341 | INFO     | __main__:process_cases:144 - Processed 40 cases, 103 matches...
+2025-11-18 14:26:27.862 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Langford
+2025-11-18 14:26:28.122 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:26:28.404 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DuNbar
+2025-11-18 14:26:29.185 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:29.706 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Akdebs
+2025-11-18 14:26:30.227 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:30.530 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:31.137 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:31.940 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:32.463 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: ÁNDees
+2025-11-18 14:26:32.725 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbae
+2025-11-18 14:26:33.244 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:33.504 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hoít
+2025-11-18 14:26:34.023 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:26:34.279 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: AllyN
+2025-11-18 14:26:34.539 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:26:34.794 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:26:36.088 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:36.351 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:36.871 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:26:37.128 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:26:37.394 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:38.172 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Andees
+2025-11-18 14:26:38.430 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbab
+2025-11-18 14:26:38.430 | INFO     | __main__:process_cases:144 - Processed 50 cases, 121 matches...
+2025-11-18 14:26:39.215 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:39.472 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:39.734 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: AkdeRS
+2025-11-18 14:26:39.996 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: AllyN
+2025-11-18 14:26:40.256 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:26:41.561 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:41.822 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:42.360 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:43.149 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:43.412 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Bueke
+2025-11-18 14:26:43.671 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:26:44.721 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:44.986 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:45.511 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbab
+2025-11-18 14:26:46.034 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:46.818 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:47.620 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:47.886 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:48.411 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Andees
+2025-11-18 14:26:48.931 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DüNBAR
+2025-11-18 14:26:49.846 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stilés
+2025-11-18 14:26:50.109 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:50.372 | INFO     | __main__:process_cases:144 - Processed 60 cases, 144 matches...
+2025-11-18 14:26:51.178 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:51.440 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:52.237 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:52.497 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:53.804 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DuNbar
+2025-11-18 14:26:54.326 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:55.381 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:55.646 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:56.169 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:26:56.430 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:26:56.957 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:57.477 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:58.517 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:26:59.045 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:26:59.567 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:00.094 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:01.491 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:01.771 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:02.599 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: ANDebs
+2025-11-18 14:27:03.115 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:03.641 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:03.641 | INFO     | __main__:process_cases:144 - Processed 70 cases, 171 matches...
+2025-11-18 14:27:04.010 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Langford
+2025-11-18 14:27:04.615 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:27:05.668 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:06.307 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:06.568 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Durbar
+2025-11-18 14:27:07.354 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:08.130 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Soott
+2025-11-18 14:27:08.393 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:08.652 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:09.462 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:09.727 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:11.041 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:11.306 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:11.571 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:11.836 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hovt
+2025-11-18 14:27:12.360 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:12.626 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Soott
+2025-11-18 14:27:12.888 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Andees
+2025-11-18 14:27:13.734 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:13.998 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:14.264 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Andees
+2025-11-18 14:27:14.526 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:15.048 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dukbae
+2025-11-18 14:27:16.347 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:16.609 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:16.609 | INFO     | __main__:process_cases:144 - Processed 80 cases, 193 matches...
+2025-11-18 14:27:16.870 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:17.654 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:18.178 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Burice
+2025-11-18 14:27:18.442 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:27:18.702 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: LaNGEOrd
+2025-11-18 14:27:19.481 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:20.784 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:21.045 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DüNBAR
+2025-11-18 14:27:21.310 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:22.100 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:22.362 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:23.159 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:23.688 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Bunbab
+2025-11-18 14:27:25.035 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:25.301 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:25.838 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:27:26.104 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:27:26.366 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Akdbbs
+2025-11-18 14:27:26.910 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbab
+2025-11-18 14:27:27.465 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:28.529 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:28.794 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:29.626 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:30.153 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:30.153 | INFO     | __main__:process_cases:144 - Processed 90 cases, 220 matches...
+2025-11-18 14:27:30.687 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:31.251 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:31.780 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Amdees
+2025-11-18 14:27:32.303 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:32.575 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:33.645 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:33.912 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:34.181 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Soott
+2025-11-18 14:27:34.987 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:35.513 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Durbar
+2025-11-18 14:27:36.037 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:36.296 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DcNbar
+2025-11-18 14:27:37.082 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Bueee
+2025-11-18 14:27:37.342 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: AllyN
+2025-11-18 14:27:37.599 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Langford
+2025-11-18 14:27:37.866 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allin
+2025-11-18 14:27:38.129 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:27:38.657 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Buree
+2025-11-18 14:27:38.918 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Langeord
+2025-11-18 14:27:39.180 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:27:40.217 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:41.027 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:41.285 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: ANdees
+2025-11-18 14:27:41.541 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:42.063 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:42.321 | INFO     | __main__:process_cases:144 - Processed 100 cases, 239 matches...
+2025-11-18 14:27:42.966 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:27:43.283 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: LaNGEord
+2025-11-18 14:27:43.804 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:27:44.059 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Langford
+2025-11-18 14:27:44.323 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:27:44.580 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: LaNGFORD
+2025-11-18 14:27:45.096 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:45.682 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:46.198 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:46.720 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:47.780 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:48.042 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:48.896 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:49.447 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:50.265 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Allyn
+2025-11-18 14:27:50.522 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:27:51.038 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: AllyN
+2025-11-18 14:27:51.294 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:27:51.558 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:52.160 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:52.858 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Hovt
+2025-11-18 14:27:52.858 | INFO     | __main__:process_cases:144 - Processed 110 cases, 256 matches...
+2025-11-18 14:27:53.499 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:53.799 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:54.097 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Andeks
+2025-11-18 14:27:55.189 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:55.978 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:56.801 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:57.327 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:58.407 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:27:58.667 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:59.192 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:27:59.972 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:28:00.494 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:28:01.290 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:28:02.410 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Andebs
+2025-11-18 14:28:02.936 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:28:03.198 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:28:03.987 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Nash
+2025-11-18 14:28:04.252 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Buekb
+2025-11-18 14:28:05.292 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:28:05.554 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: DüNbar
+2025-11-18 14:28:06.336 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:28:06.859 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:28:06.859 | INFO     | __main__:process_cases:144 - Processed 120 cases, 282 matches...
+2025-11-18 14:28:07.639 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:28:08.160 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:28:09.005 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:28:09.270 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:28:09.798 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:28:10.319 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:28:11.105 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: ÁNDBRS
+2025-11-18 14:28:11.389 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Soott
+2025-11-18 14:28:11.649 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Stiles
+2025-11-18 14:28:11.912 | DEBUG    | etl.matchers:match_judge:77 - No name match found for: Dunbar
+2025-11-18 14:28:12.190 | INFO     | etl.csv_writer:save:169 - Saved 292 matched records to final_results_improved.csv
+2025-11-18 14:28:12.191 | INFO     | __main__:process_cases:156 - ============================================================
+2025-11-18 14:28:12.191 | INFO     | __main__:process_cases:157 - JUDGE MATCHING STATISTICS
+2025-11-18 14:28:12.191 | INFO     | __main__:process_cases:158 - ============================================================
+2025-11-18 14:28:12.191 | INFO     | __main__:process_cases:159 - Total matches: 292
+2025-11-18 14:28:12.191 | INFO     | __main__:process_cases:160 - High confidence: 0
+2025-11-18 14:28:12.191 | INFO     | __main__:process_cases:161 - Medium confidence: 0
+2025-11-18 14:28:12.191 | INFO     | __main__:process_cases:162 - Low confidence: 292
+2025-11-18 14:28:12.191 | INFO     | __main__:process_cases:163 - Exact matches: 0
+2025-11-18 14:28:12.191 | INFO     | __main__:process_cases:164 - Court matches: 0
+2025-11-18 14:28:12.191 | INFO     | __main__:process_cases:165 - Date matches: 0
+2025-11-18 14:28:12.191 | INFO     | __main__:process_cases:166 - Average confidence: 71.42%
+2025-11-18 14:28:12.195 | INFO     | __main__:process_cases:170 - ============================================================
+2025-11-18 14:28:12.195 | INFO     | __main__:process_cases:171 - CSV OUTPUT STATISTICS
+2025-11-18 14:28:12.195 | INFO     | __main__:process_cases:172 - ============================================================
+2025-11-18 14:28:12.196 | INFO     | __main__:process_cases:173 - Total records: 292
+2025-11-18 14:28:12.196 | INFO     | __main__:process_cases:174 - Unique cases: 117
+2025-11-18 14:28:12.196 | INFO     | __main__:process_cases:175 - Unique judges: 5
+2025-11-18 14:28:12.196 | INFO     | __main__:process_cases:176 - Output file: final_results_improved.csv
+2025-11-18 14:28:12.196 | INFO     | __main__:process_cases:178 - Case processing complete: 124 cases processed

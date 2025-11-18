@@ -83,14 +83,21 @@ class JudgeMatcher:
         fjc_record = self.fjc_judges[self.fjc_judges['jid'] == jid].iloc[0]
         
         # Validate with court and date if provided
-        court_match = self._validate_court(fjc_record, case_court_name) if case_court_name else True
+        # Court matching can be disabled via settings (useful when matching state courts with federal judges)
+        if settings.REQUIRE_COURT_MATCH and case_court_name:
+            court_match = self._validate_court(fjc_record, case_court_name)
+        else:
+            # Don't require court match - still check and report, but don't penalize
+            court_match = self._validate_court(fjc_record, case_court_name) if case_court_name else True
+        
         date_overlap = self._validate_date(fjc_record, case_decision_date) if case_decision_date else True
         
         # Calculate overall confidence
         confidence = self._calculate_confidence(
             name_similarity,
             court_match,
-            date_overlap
+            date_overlap,
+            require_court_match=settings.REQUIRE_COURT_MATCH
         )
         
         # Determine match method
@@ -213,7 +220,8 @@ class JudgeMatcher:
         self,
         name_similarity: float,
         court_match: bool,
-        date_overlap: bool
+        date_overlap: bool,
+        require_court_match: bool = False
     ) -> float:
         """
         Calculate overall match confidence score
@@ -222,20 +230,24 @@ class JudgeMatcher:
             name_similarity: Name similarity score (0.0-1.0)
             court_match: Whether courts match
             date_overlap: Whether dates overlap
+            require_court_match: If False, don't penalize for court mismatch
             
         Returns:
             Confidence score (0.0-1.0)
         """
         # Base confidence from name similarity
-        confidence = name_similarity * 0.7  # 70% weight
-        
-        # Boost for court match
-        if court_match:
-            confidence += 0.15
-        
-        # Boost for date overlap
-        if date_overlap:
-            confidence += 0.15
+        if require_court_match:
+            # Original weighting: name 70%, court 15%, date 15%
+            confidence = name_similarity * 0.7
+            if court_match:
+                confidence += 0.15
+            if date_overlap:
+                confidence += 0.15
+        else:
+            # When court matching is disabled: name 80%, date 20%
+            confidence = name_similarity * 0.8
+            if date_overlap:
+                confidence += 0.20
         
         # Cap at 1.0
         return min(confidence, 1.0)

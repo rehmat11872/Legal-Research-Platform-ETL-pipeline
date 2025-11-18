@@ -60,6 +60,53 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
+## ⚡ Quick Reference Commands
+
+### If You Already Have JSON Files
+
+If JSON files exist in `data/raw/caselaw/wash/1/cases/`:
+
+```bash
+# Process and create CSV
+python main.py --process-cases --jurisdiction wash --output-csv final_results.csv
+```
+
+### Download One Volume Then Process
+
+```bash
+# Step 1: Download volume 1
+python main.py --download --jurisdiction wash --limit 1
+
+# Step 2: Process and create CSV
+python main.py --process-cases --jurisdiction wash --output-csv final_results.csv
+```
+
+### Download All Volumes Then Process
+
+```bash
+# Step 1: Download all volumes
+python main.py --download --jurisdiction wash --limit 0
+
+# Step 2: Process and create CSV
+python main.py --process-cases --jurisdiction wash --output-csv final_results.csv
+```
+
+### Download All Volumes for Multiple Jurisdictions
+
+```bash
+# Download all volumes for each jurisdiction
+python main.py --download --jurisdiction wash --limit 0
+python main.py --download --jurisdiction mont --limit 0
+python main.py --download --jurisdiction cal --limit 0
+python main.py --download --jurisdiction us --limit 0
+
+# Then process each
+python main.py --process-cases --jurisdiction wash --output-csv wash_results.csv
+python main.py --process-cases --jurisdiction mont --output-csv mont_results.csv
+python main.py --process-cases --jurisdiction cal --output-csv cal_results.csv
+python main.py --process-cases --jurisdiction us --output-csv us_results.csv
+```
+
 ## 📥 Step 1: Download Case Data (Optional)
 
 **Note:** If you already have JSON files in `data/raw/caselaw/wash/1/cases/`, you can skip this step and go directly to Step 2.
@@ -75,7 +122,7 @@ This downloads volume 1 and saves JSON files to:
 data/raw/caselaw/wash/1/cases/*.json
 ```
 
-### Download All Volumes
+### Download All Volumes for One Jurisdiction
 
 ```bash
 # Download all volumes for Washington
@@ -85,11 +132,29 @@ python main.py --download --jurisdiction wash --limit 0
 python main.py --download --jurisdiction wash --force
 ```
 
+### Download All Volumes for Multiple Jurisdictions
+
+```bash
+# Download all volumes for Washington
+python main.py --download --jurisdiction wash --limit 0
+
+# Download all volumes for Montana
+python main.py --download --jurisdiction mont --limit 0
+
+# Download all volumes for California
+python main.py --download --jurisdiction cal --limit 0
+
+# Download all volumes for US Supreme Court
+python main.py --download --jurisdiction us --limit 0
+```
+
 **What happens:**
-- Connects to `https://static.case.law/wash/`
-- Finds all available volumes
+- Connects to `https://static.case.law/<jurisdiction>/`
+- Finds all available volumes (can be 100-200+ per jurisdiction)
 - Downloads JSON files from each volume's `cases/` directory
-- Saves to: `data/raw/caselaw/wash/<volume>/cases/*.json`
+- Saves to: `data/raw/caselaw/<jurisdiction>/<volume>/cases/*.json`
+
+**Note:** Downloading all volumes can take hours depending on the number of volumes and cases.
 
 ### Download Specific Number of Volumes
 
@@ -272,7 +337,7 @@ python main.py --full --jurisdiction wash --output-csv results.csv
 python main.py --full --jurisdiction wash --limit 0 --output-csv results.csv
 ```
 
-## 🌍 Jurisdiction Codes
+## 🌍 Jurisdiction Codes & Downloading Multiple Jurisdictions
 
 Common jurisdiction codes:
 - `wash` - Washington
@@ -283,15 +348,35 @@ Common jurisdiction codes:
 
 Find more at: https://case.law/caselaw/
 
+### Download All Volumes for Multiple Jurisdictions
+
+```bash
+# Download all volumes for Washington
+python main.py --download --jurisdiction wash --limit 0
+
+# Download all volumes for Montana
+python main.py --download --jurisdiction mont --limit 0
+
+# Download all volumes for California
+python main.py --download --jurisdiction cal --limit 0
+
+# Download all volumes for US Supreme Court
+python main.py --download --jurisdiction us --limit 0
+```
+
+**Note:** Downloading all volumes can take a long time (hours) depending on the number of volumes. Each jurisdiction may have 100-200+ volumes.
+
 ## ⚙️ Configuration
 
 Edit `config/settings.py` to adjust:
 
 ```python
 # Judge matching thresholds
-FUZZY_MATCH_THRESHOLD: float = 0.85      # Minimum name similarity
+FUZZY_MATCH_THRESHOLD: float = 0.75      # Minimum name similarity
 HIGH_CONFIDENCE_THRESHOLD: float = 0.95   # High confidence match
 MEDIUM_CONFIDENCE_THRESHOLD: float = 0.80 # Medium confidence match
+REQUIRE_COURT_MATCH: bool = False        # Set to False to ignore court matching
+                                         # (Recommended when matching state courts with federal judges)
 
 # Processing
 BATCH_SIZE: int = 100
@@ -299,14 +384,31 @@ MAX_WORKERS: int = 4
 REQUEST_TIMEOUT: int = 30
 ```
 
+### Court Matching Setting
+
+**`REQUIRE_COURT_MATCH = False` (Default)** - Recommended for state court cases:
+- Matches based on **name + date** only
+- Court mismatch doesn't reduce confidence
+- Better for matching state court cases with federal judge database
+- Confidence calculation: Name 80% + Date 20%
+- **Average confidence: ~71%** (vs ~62% with court matching)
+
+**`REQUIRE_COURT_MATCH = True`** - Use for federal court cases:
+- Requires court match for full confidence
+- Better for matching federal cases with federal judges
+- Confidence calculation: Name 70% + Court 15% + Date 15%
+
 ## 📝 Important Notes
 
 ### About judges.csv
 
 - Contains **federal judges** from FJC (Federal Judicial Center)
 - **State court judges** are NOT in this database
-- If processing state court cases (like Washington Supreme Court), you may get 0 matches
-- To get matches, you need:
+- If processing state court cases (like Washington Supreme Court), matches will be:
+  - **Name-based only** (fuzzy matching on last names)
+  - **Low confidence** (court and date won't match)
+  - May include false positives (same last name, different person)
+- To get high-confidence matches, you need:
   - Federal court cases, OR
   - State court judge data (not included in judges.csv)
 
@@ -315,6 +417,16 @@ REQUEST_TIMEOUT: int = 30
 - JSON files should be in: `data/raw/caselaw/<jurisdiction>/<volume>/cases/*.json`
 - Example: `data/raw/caselaw/wash/1/cases/0001-01.json`
 - If files already exist, you can skip the download step
+- The pipeline processes **all volumes** found in the directory structure
+
+### About Matching Results
+
+- **Court matching is disabled by default** (`REQUIRE_COURT_MATCH = False`)
+- Matches are based on **name similarity (80%) + date overlap (20%)**
+- Average confidence improved from ~62% to ~71% when court matching is disabled
+- `court_match=False` indicates court didn't match (expected for state vs federal)
+- `date_overlap=False` indicates judge wasn't in office during case date
+- Review matches manually - same last name doesn't guarantee same person
 
 ## 🚨 Troubleshooting
 
